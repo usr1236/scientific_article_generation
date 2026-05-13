@@ -13,12 +13,12 @@ cd sciwiki_article_generator
 ```python
 SOURCE_MODE = "wikidata"   # synthesize stubs from Wikidata
 SOURCE_MODE = "wikipedia"  # translate from MediaWiki XML exports
-SOURCE_MODE = "sciwiki"    # route per-topic across native wiki / wikidata / en->target translation
+SOURCE_MODE = "sciwiki"    # route per-topic across native wiki / wikidata / en->target translation 
 ```
 
 ---
 
-## Modes and when to use them
+## Modes and when to use them 
 
 | Goal | Mode |
 |---|---|
@@ -43,7 +43,7 @@ python3 main.py --help
 
 Use one preset at a time in `config/flags.py`, then run `python3 main.py`.
 
-### Preset A: Wikipedia XML -> translated XML
+### Preset A: Wikipedia XML -> translated XML .
 
 ```python
 SOURCE_MODE = "wikipedia"
