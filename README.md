@@ -1,7 +1,7 @@
 # Unified Article Generation Pipeline
 
 End-to-end pipeline for wiki article generation and translation, selected by
-`SOURCE_MODE` in `config/flags.py` or overridden from CLI.
+`SOURCE_MODE` in `config/flags.py` or overridden from CLI .
 
 Run all commands from the project root directory (the folder that contains
 `main.py`). Example:
