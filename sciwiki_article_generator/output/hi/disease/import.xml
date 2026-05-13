@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" version="0.11" xml:lang="hi">
+  <siteinfo>
+    <sitename>UnifiedArticlePipeline</sitename>
+    <generator>UnifiedArticlePipeline 1.0</generator>
+    <case>first-letter</case>
+  </siteinfo>
+  <page>
+    <title>obesity</title>
+    <ns>0</ns>
+    <id>60000</id>
+    <revision>
+      <id>60002</id>
+      <timestamp>2026-05-13T11:06:51Z</timestamp>
+      <contributor><username>UnifiedArticlePipeline</username><id>0</id></contributor>
+      <comment>Automated article creation</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+obesity
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Identifiers
+|-
+| '''ICD-10''' || E66
+|-
+| '''MeSH''' || D009765&lt;ref name="mesh"&gt;MeSH ID: D009765&lt;/ref&gt;
+|}
+
+'''obesity''' is a recognised pathological condition, medical condition characterised by excess body fat.&lt;ref name="wikidata"&gt;विकिडेटा वस्तु: [http://www.wikidata.org/entity/Q12174 obesity]&lt;/ref&gt;
+
+== Signs and symptoms ==
+The reported signs and symptoms include:
+
+* increased body weight
+* shortness of breath
+
+== Causes ==
+The documented causes are:
+
+* sedentary lifestyle
+* genetic factors
+* diet
+
+== Treatment ==
+Documented treatments include:
+
+* dietary management
+* physical exercise
+
+== References ==
+{{Reflist}}
+
+[[Category:Medical conditions]]</text>
+    </revision>
+  </page>
+  <page>
+    <title>tuberculosis</title>
+    <ns>0</ns>
+    <id>60001</id>
+    <revision>
+      <id>60003</id>
+      <timestamp>2026-05-13T11:06:51Z</timestamp>
+      <contributor><username>UnifiedArticlePipeline</username><id>0</id></contributor>
+      <comment>Automated article creation</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+tuberculosis
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Identifiers
+|-
+| '''ICD-10''' || A15
+|-
+| '''MeSH''' || D014376&lt;ref name="mesh"&gt;MeSH ID: D014376&lt;/ref&gt;
+|}
+
+'''tuberculosis''' is a medical condition, infectious disease caused by Mycobacterium tuberculosis.&lt;ref name="wikidata"&gt;विकिडेटा वस्तु: [http://www.wikidata.org/entity/Q133380 tuberculosis]&lt;/ref&gt;
+
+== Signs and symptoms ==
+The reported signs and symptoms include:
+
+* chronic cough
+* fever
+* weight loss
+
+== Causes ==
+The documented causes are:
+
+* Mycobacterium tuberculosis
+
+== Treatment ==
+Documented treatments include:
+
+* antibiotic therapy
+* isoniazid
+* rifampicin
+
+== References ==
+{{Reflist}}
+
+[[Category:Medical conditions]]</text>
+    </revision>
+  </page>
+</mediawiki>

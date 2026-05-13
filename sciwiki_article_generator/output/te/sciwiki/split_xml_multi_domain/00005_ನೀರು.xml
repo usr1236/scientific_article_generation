@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" version="0.11" xml:lang="te">
+  <siteinfo>
+    <sitename>UnifiedArticlePipeline</sitename>
+    <generator>UnifiedArticlePipeline 1.0</generator>
+    <case>first-letter</case>
+  </siteinfo>
+  <page>
+    <title>ನೀರು</title>
+    <ns>0</ns>
+    <id>60000</id>
+    <revision>
+      <id>60001</id>
+      <timestamp>2026-05-13T13:03:10Z</timestamp>
+      <contributor><username>UnifiedArticlePipeline</username><id>0</id></contributor>
+      <comment>Automated article creation</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">
+{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+நீர்
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | அடையாளங்கள்
+|-
+| '''CAS எண்''' || 7732-18-5&lt;ref name="pubchem"&gt;PubChem CAS lookup: [https://pubchem.ncbi.nlm.nih.gov/#query=7732-18-5 7732-18-5]&lt;/ref&gt;
+|-
+| '''InChI''' || &lt;code&gt;InChI=1S/H2O/h1H2&lt;/code&gt;
+|-
+| '''SMILES''' || &lt;code&gt;O&lt;/code&gt;
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Properties
+|-
+| '''Chemical formula''' || H₂O
+|-
+| '''Molar mass''' || +18.02 g/mol
+|-
+| '''Melting point''' || +0.002519 °C
+|-
+| '''Boiling point''' || +99.9839 °C
+|}
+
+నీటిని రసాయన సమ్మేళనంగా H₂O అనే అణుతత్త్వ రసాయన సూత్రంతో మరియు 18.02 g/mol అనే మాల్క్యులర్ బరువుతో చూపించబడింది.
+== ਭੌਤਿਕ ਗੁਣ ==
+* '''Melting point''': +0.002519 °C
+* '''Boiling point''': +99.9839 °C
+* '''Molar mass''': +18.02 g/mol
+== आईडेंटिफायरस ==
+* '''CAS ಸಂಖ್ಯெ''': 7732-18-5&lt;ref name="pubchem" /&gt;
+* '''InChI''': &lt;code&gt;InChI=1S/H2O/h1H2&lt;/code&gt;
+* '''SMILES''': &lt;code&gt;O&lt;/code&gt;
+== సూచనలు ==
+{{Reflist}}
+
+[[వర్గం:Keemiya kompaawndu]]
+[[వర్గం:SciWiki Articles]]
+[[వర్గం:SciWiki Telugu Articles]]
+[[వర్గం:SciWiki Telugu Chemical Articles]]
+</text>
+    </revision>
+  </page>
+</mediawiki>

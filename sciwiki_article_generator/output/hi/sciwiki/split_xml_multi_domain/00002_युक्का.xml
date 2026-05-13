@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" version="0.11" xml:lang="hi">
+  <siteinfo>
+    <sitename>UnifiedArticlePipeline</sitename>
+    <generator>UnifiedArticlePipeline 1.0</generator>
+    <case>first-letter</case>
+  </siteinfo>
+  <page>
+    <title>युक्का</title>
+    <ns>0</ns>
+    <id>60000</id>
+    <revision>
+      <id>60001</id>
+      <timestamp>2026-05-13T13:03:58Z</timestamp>
+      <contributor><username>UnifiedArticlePipeline</username><id>0</id></contributor>
+      <comment>Automated article creation</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">
+{| class="infobox biota" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#90EE90" |
+''Yucca''
+|-
+| colspan="2" style="text-align:center" |[[File:Yucca baccata whole.jpg|240px]]
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | वैज्ञानिक वर्गीकरण
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | द्विबिम्बीय नाम
+|-
+| colspan="2" style="text-align:center" | '''''Yucca'''''
+|}
+
+Yucca (Yucca) एक मान्यता प्राप्त टैक्सॉन है।
+== जीववैज्ञानिक वर्गीकरण ==
+स्रोत डेटाबेस में विस्तृत वर्गीकरण संबंधी जानकारी उपलब्ध नहीं है।
+== संदर्भ ==
+{{Reflist}}
+
+[[श्रेणी:जाति]]
+[[श्रेणी:SciWiki Articles]]
+[[श्रेणी:SciWiki Hindi Articles]]
+[[श्रेणी:SciWiki Hindi Species Articles]]
+</text>
+    </revision>
+  </page>
+</mediawiki>

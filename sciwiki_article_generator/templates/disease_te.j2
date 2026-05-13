@@ -1,0 +1,62 @@
+{# Disease article - Telugu. Self-contained infobox. #}
+
+{%- macro infobox(rec) -%}
+{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+{{ rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | గుర్తింపులు
+{% if rec.icd10 %}|-
+| '''ICD-10''' || {{ rec.icd10 }}
+{% endif %}
+{% if rec.meshId %}|-
+| '''MeSH''' || {{ rec.meshId }}{{ mesh_ref(rec) }}
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    "'''" ~ rec.itemLabel ~ "''' అనేది ఒక వైద్య పరిస్థితి",
+    "'''" ~ rec.itemLabel ~ "''' ఒక గుర్తింపు పొందిన వ్యాధి",
+    "'''" ~ rec.itemLabel ~ "''' అనేది ఒక రుగ్మత"
+] %}
+{{ random_choice(openers) }}{% if rec.description %}, {{ rec.description }}{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+{% if rec.symptomLabel %}
+== లక్షణాలు ==
+ఈ వ్యాధికి సంబంధించిన లక్షణాలు:
+
+{% for s in (rec.symptomLabel if rec.symptomLabel is not string else [rec.symptomLabel]) %}* {{ s }}
+{% endfor %}
+{% endif %}
+
+{% if rec.causeLabel %}
+== కారణాలు ==
+ఈ వ్యాధి కారణాలు:
+
+{% for c in (rec.causeLabel if rec.causeLabel is not string else [rec.causeLabel]) %}* {{ c }}
+{% endfor %}
+{% endif %}
+
+{% if rec.treatmentLabel %}
+== చికిత్స ==
+గుర్తించబడిన చికిత్సలు:
+
+{% for t in (rec.treatmentLabel if rec.treatmentLabel is not string else [rec.treatmentLabel]) %}* {{ t }}
+{% endfor %}
+{% endif %}
+
+== మూలాలు ==
+{{ reflist_template() }}
+
+[[వర్గం:వ్యాధులు]]

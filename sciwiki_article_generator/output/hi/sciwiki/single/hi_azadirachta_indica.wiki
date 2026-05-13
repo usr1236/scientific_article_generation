@@ -1,0 +1,36 @@
+[hi] {| class="infobox biota" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#90EE90" |
+''Azadirachta indica''
+|-
+| colspan="2" style="text-align:center" | [[File:Neem (Azadirachta indica) in Hyderabad W IMG 6976.jpg|240px]][hi] 
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Conservation status
+|-
+| colspan="2" style="text-align:center" | '''Least Concern''' (LC)<br/><small>IUCN Red List</small>
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Scientific classification
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Binomial name
+|-
+| colspan="2" style="text-align:center" | '''''Azadirachta indica'''''
+|}
+
+'''Azadirachta indica''' (''Azadirachta indica'') is a recognised taxon.<ref name="wikidata">Wikidata item: [http://www.wikidata.org/entity/Q170461 Azadirachta indica]</ref>[hi] 
+Its conservation status is listed as '''Least Concern''' on the IUCN Red List.
+
+== [hi] Taxonomy ==[hi] 
+Detailed taxonomic information is not available in the source databases.
+
+
+== [hi] Conservation status ==[hi] 
+The species is currently classified as '''Least Concern''' (LC) on the IUCN Red List.
+
+
+== [hi] References ==
+{{Reflist}}
+
+[[श्रेणी:जाति]]
+[[श्रेणी:SciWiki Articles]]
+[[श्रेणी:SciWiki Hindi Articles]]
+[[श्रेणी:SciWiki Hindi Species Articles]]

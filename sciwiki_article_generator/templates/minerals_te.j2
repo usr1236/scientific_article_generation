@@ -1,0 +1,59 @@
+{# Mineral article - Telugu. Self-contained infobox. #}
+
+{%- macro infobox(rec) -%}
+{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#cee0f2" |
+{{ rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | సాధారణ
+{% if rec.formula %}|-
+| '''రసాయన సూత్రం''' || {{ rec.formula }}
+{% endif %}
+{% if rec.crystalSystemLabel %}|-
+| '''క్రిస్టల్ వ్యవస్థ''' || {{ rec.crystalSystemLabel }}
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | భౌతిక లక్షణాలు
+{% if rec.hardness %}|-
+| '''Mohs కఠినత''' || {{ rec.hardness }}
+{% endif %}
+{% if rec.density %}|-
+| '''సాంద్రత''' || {{ rec.density }}
+{% endif %}
+{% if rec.colorLabel %}|-
+| '''రంగు''' || {{ rec.colorLabel }}
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    "'''" ~ rec.itemLabel ~ "''' అనేది ఒక ఖనిజం",
+    "'''" ~ rec.itemLabel ~ "''' ఒక సహజ అకర్బన పదార్థం",
+    "'''" ~ rec.itemLabel ~ "''' ఒక గుర్తింపు పొందిన ఖనిజ జాతి"
+] %}
+{{ random_choice(openers) }}{% if rec.formula %}, రసాయన సూత్రం '''{{ rec.formula }}'''{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== లక్షణాలు ==
+{% if rec.crystalSystemLabel %}* '''క్రిస్టల్ వ్యవస్థ''': {{ rec.crystalSystemLabel }}
+{% endif %}
+{% if rec.hardness %}* '''Mohs కఠినత''': {{ rec.hardness }}
+{% endif %}
+{% if rec.density %}* '''సాంద్రత''': {{ rec.density }}
+{% endif %}
+{% if rec.colorLabel %}* '''రంగు''': {{ rec.colorLabel }}
+{% endif %}
+
+== మూలాలు ==
+{{ reflist_template() }}
+
+[[వర్గం:ఖనిజాలు]]

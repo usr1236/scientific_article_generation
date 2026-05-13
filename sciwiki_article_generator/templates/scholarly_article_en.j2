@@ -1,0 +1,77 @@
+{# Scholarly article (article ABOUT a research paper) - English.
+   Self-contained: no {{cite journal}}, no {{Infobox journal article}}.
+   Uses inline <ref> citations collected with {{Reflist}}. #}
+
+{%- macro listify(v) -%}
+{%- if v is string -%}{{ v }}{%- elif v -%}{{ v|join(', ') }}{%- endif -%}
+{%- endmacro -%}
+
+{%- macro infobox(rec) -%}
+{| class="infobox" style="width:24em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:115%;background:#cee0f2" |
+{{ rec.title or rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+{% if rec.authorLabel %}|-
+| '''Author(s)''' || {{ listify(rec.authorLabel) }}
+{% endif %}
+{% if rec.publishedInLabel %}|-
+| '''Journal''' || ''{{ rec.publishedInLabel }}''
+{% endif %}
+{% if rec.publicationDate %}|-
+| '''Published''' || {{ rec.publicationDate }}
+{% endif %}
+{% if rec.doi %}|-
+| '''DOI''' || [https://doi.org/{{ rec.doi }} {{ rec.doi }}]
+{% endif %}
+{% if rec.publisher %}|-
+| '''Publisher''' || {{ rec.publisher }}
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set authors = listify(rec.authorLabel) %}
+{% set openers = [
+    "'''" ~ (rec.title or rec.itemLabel) ~ "''' is a scholarly article",
+    "'''" ~ (rec.title or rec.itemLabel) ~ "''' is a research publication",
+    "'''" ~ (rec.title or rec.itemLabel) ~ "''' is a peer-reviewed paper"
+] %}
+{{ random_choice(openers) }}{% if authors %} authored by {{ authors }}{% endif %}{% if rec.publishedInLabel %}, published in ''{{ rec.publishedInLabel }}''{% endif %}{% if rec.publicationDate %} ({{ rec.publicationDate }}){% endif %}.{{ doi_ref(rec) }}{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+{% if rec.abstract %}
+== Abstract ==
+{{ rec.abstract }}
+{% endif %}
+
+{% if rec.mainSubjectLabel %}
+== Subject ==
+The article addresses the following topics:
+
+{% for s in (rec.mainSubjectLabel if rec.mainSubjectLabel is not string else [rec.mainSubjectLabel]) %}* {{ s }}
+{% endfor %}
+{% endif %}
+
+{% if rec.citation_count %}
+== Reception ==
+{% set phrases = [
+    "The article has been cited " ~ rec.citation_count|string ~ " times according to Crossref records.",
+    "Crossref reports a citation count of " ~ rec.citation_count|string ~ " for this paper.",
+    "The work has accumulated " ~ rec.citation_count|string ~ " citations as tracked by Crossref."
+] %}
+{{ random_choice(phrases) }}
+{% endif %}
+
+== References ==
+{{ reflist_template() }}
+
+[[Category:Scholarly articles]]
+{% if rec.publishedInLabel %}[[Category:Articles published in {{ rec.publishedInLabel }}]]
+{% endif %}

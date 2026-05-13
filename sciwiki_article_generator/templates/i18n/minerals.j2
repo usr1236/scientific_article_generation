@@ -1,0 +1,39 @@
+{# Mineral article - i18n mode #}
+{%- macro infobox(rec) -%}
+{{ '{{Infobox mineral' }}
+| name           = {{ rec.itemLabel }}
+{% if rec.formula %}| formula        = {{ rec.formula }}{% endif %}
+{% if rec.crystalSystemLabel %}| crystal_system = {{ rec.crystalSystemLabel }}{% endif %}
+{% if rec.hardness %}| mohs_scale     = {{ rec.hardness }}{% endif %}
+{% if rec.density %}| density        = {{ rec.density }}{% endif %}
+{% if rec.colorLabel %}| color          = {{ rec.colorLabel }}{% endif %}
+{{ '}}' }}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    _("'''%(name)s''' is a mineral") % {"name": rec.itemLabel},
+    _("'''%(name)s''' is a naturally occurring inorganic substance") % {"name": rec.itemLabel},
+    _("'''%(name)s''' is a recognised mineral species") % {"name": rec.itemLabel}
+] %}
+{{ random_choice(openers) }}{% if rec.formula %}{{ _(" with chemical composition '''%(formula)s'''") % {"formula": rec.formula} }}{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== {% trans %}Properties{% endtrans %} ==
+{% if rec.crystalSystemLabel %}* {{ _("Crystal system") }}: {{ rec.crystalSystemLabel }}
+{% endif %}
+{% if rec.hardness %}* {{ _("Mohs hardness") }}: {{ rec.hardness }}
+{% endif %}
+{% if rec.density %}* {{ _("Density") }}: {{ rec.density }}
+{% endif %}
+{% if rec.colorLabel %}* {{ _("Color") }}: {{ rec.colorLabel }}
+{% endif %}
+
+== {% trans %}References{% endtrans %} ==
+{{ reflist_template() }}
+
+[[{{ _("Category") }}:{{ _("Minerals") }}]]

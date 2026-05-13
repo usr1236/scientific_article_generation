@@ -1,0 +1,24 @@
+[
+  {
+    "item":             "http://www.wikidata.org/entity/Q7251",
+    "itemLabel":        "Alan Turing",
+    "dob":              "1912-06-23",
+    "dod":              "1954-06-07",
+    "birthPlaceLabel":  "London",
+    "citizenshipLabel": "United Kingdom",
+    "occupationLabel":  ["mathematician", "computer scientist", "cryptanalyst"],
+    "genderLabel":      "male",
+    "awardLabel":       ["Smith's Prize", "Order of the British Empire"]
+  },
+  {
+    "item":             "http://www.wikidata.org/entity/Q7186",
+    "itemLabel":        "Marie Curie",
+    "dob":              "1867-11-07",
+    "dod":              "1934-07-04",
+    "birthPlaceLabel":  "Warsaw",
+    "citizenshipLabel": ["Poland", "France"],
+    "occupationLabel":  ["physicist", "chemist"],
+    "genderLabel":      "female",
+    "awardLabel":       ["Nobel Prize in Physics", "Nobel Prize in Chemistry"]
+  }
+]

@@ -1,0 +1,104 @@
+{# Telugu species template - self-contained, no external templates #}
+
+{%- macro infobox(rec) -%}
+{| class="infobox biota" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#90EE90" |
+''{{ rec.itemLabel }}''
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+{% if rec.iucn_label_en %}|-
+! colspan="2" style="text-align:center;background:#cee0f2" | సంరక్షణ స్థితి
+|-
+| colspan="2" style="text-align:center" | '''{{ rec.conservationStatusLabel or rec.iucn_label_en }}''' ({{ rec.iucn_code }})<br/><small>IUCN Red List</small>
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | శాస్త్రీయ వర్గీకరణ
+{% if rec.gbif_kingdom %}|-
+| '''రాజ్యం:''' || ''{{ rec.gbif_kingdom }}''
+{% endif %}
+{% if rec.gbif_phylum %}|-
+| '''వర్గం:''' || ''{{ rec.gbif_phylum }}''
+{% endif %}
+{% if rec.gbif_class %}|-
+| '''తరగతి:''' || ''{{ rec.gbif_class }}''
+{% endif %}
+{% if rec.gbif_order %}|-
+| '''క్రమం:''' || ''{{ rec.gbif_order }}''
+{% endif %}
+{% if rec.gbif_family %}|-
+| '''కుటుంబం:''' || ''{{ rec.gbif_family }}''
+{% endif %}
+{% if rec.gbif_genus %}|-
+| '''ప్రజాతి:''' || ''{{ rec.gbif_genus }}''
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | ద్వినామ నామకరణం
+|-
+| colspan="2" style="text-align:center" | '''''{{ rec.taxonName or rec.itemLabel }}'''''
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    "'''" ~ rec.itemLabel ~ "''' అనేది ఒక జీవ జాతి",
+    "'''" ~ rec.itemLabel ~ "''' (''" ~ (rec.taxonName or rec.itemLabel) ~ "'') ఒక గుర్తింపు పొందిన జాతి",
+    "''" ~ (rec.taxonName or rec.itemLabel) ~ "'' అనే శాస్త్రీయ నామం కలిగిన '''" ~ rec.itemLabel ~ "''' ఒక జీవ జాతి"
+] %}
+{{ random_choice(openers) }}{% if rec.nativeName %}, దీనిని సాధారణంగా {{ rec.nativeName }} అని పిలుస్తారు{% endif %}.{{ wikidata_ref(rec) }}
+{% if rec.gbif_family %}ఇది {{ rec.gbif_family }} కుటుంబానికి చెందినది.{{ gbif_ref(rec) }}{% endif %}
+{% if rec.iucn_label_en %}దీని IUCN సంరక్షణ స్థితి '''{{ rec.conservationStatusLabel or rec.iucn_label_en }}''' ({{ rec.iucn_code }}).{% endif %}
+{%- endmacro -%}
+
+{%- macro taxonomy(rec) -%}
+== వర్గీకరణ ==
+{% set t = [] %}
+{% if rec.gbif_kingdom %}{% set _ = t.append(("రాజ్యం", rec.gbif_kingdom)) %}{% endif %}
+{% if rec.gbif_phylum %}{% set _ = t.append(("వర్గం", rec.gbif_phylum)) %}{% endif %}
+{% if rec.gbif_class %}{% set _ = t.append(("తరగతి", rec.gbif_class)) %}{% endif %}
+{% if rec.gbif_order %}{% set _ = t.append(("క్రమం", rec.gbif_order)) %}{% endif %}
+{% if rec.gbif_family %}{% set _ = t.append(("కుటుంబం", rec.gbif_family)) %}{% endif %}
+{% if rec.gbif_genus %}{% set _ = t.append(("ప్రజాతి", rec.gbif_genus)) %}{% endif %}
+{% if t %}
+GBIF (Global Biodiversity Information Facility) ఆధారంగా ఈ క్రింది వర్గీకరణ ఇవ్వబడింది.{{ gbif_ref(rec) }}
+
+{% for rank, name in t %}* '''{{ rank }}''': ''{{ name }}''
+{% endfor %}
+{% else %}
+ఈ జాతికి సంబంధించిన వివరమైన వర్గీకరణ సమాచారం అందుబాటులో లేదు.
+{% endif %}
+{%- endmacro -%}
+
+{%- macro conservation(rec) -%}
+{% if rec.iucn_label_en %}
+== సంరక్షణ స్థితి ==
+{% set status_text = rec.conservationStatusLabel or rec.iucn_label_en %}
+{% set phrases = [
+    "ఈ జాతి IUCN రెడ్ లిస్ట్‌లో '''" ~ status_text ~ "''' (" ~ rec.iucn_code ~ ") గా వర్గీకరించబడింది.",
+    "IUCN సంరక్షణ అంచనాలు ఈ జాతిని '''" ~ status_text ~ "''' (" ~ rec.iucn_code ~ ") విభాగంలో ఉంచుతాయి.",
+    "దీని సంరక్షణ స్థితి IUCN ప్రకారం '''" ~ status_text ~ "''' (" ~ rec.iucn_code ~ ")."
+] %}
+{{ random_choice(phrases) }}
+{% endif %}
+{%- endmacro -%}
+
+{%- macro references(rec) -%}
+== మూలాలు ==
+{{ reflist_template() }}
+{%- endmacro -%}
+
+{# ===== వ్యాస మూలం ===== #}
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+{{ taxonomy(rec) }}
+
+{{ conservation(rec) }}
+
+{{ references(rec) }}
+
+[[వర్గం:జీవజాతులు]]
+{% if rec.gbif_family %}[[వర్గం:{{ rec.gbif_family }}]]
+{% endif %}

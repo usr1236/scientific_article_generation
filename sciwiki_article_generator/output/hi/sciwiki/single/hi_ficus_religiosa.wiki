@@ -1,0 +1,30 @@
+[hi] {| class="infobox biota" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#90EE90" |
+''Ficus religiosa''
+|-
+| colspan="2" style="text-align:center" | [[File:Bodhi Baum (Ficus religiosa).jpg|240px]][hi] 
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Scientific classification
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Binomial name
+|-
+| colspan="2" style="text-align:center" | '''''Ficus religiosa'''''
+|}
+
+'''Ficus religiosa''' (''Ficus religiosa'') is a recognised taxon.<ref name="wikidata">Wikidata item: [http://www.wikidata.org/entity/Q3071706 Ficus religiosa]</ref>
+
+
+== [hi] Taxonomy ==[hi] 
+Detailed taxonomic information is not available in the source databases.
+
+
+
+
+== [hi] References ==
+{{Reflist}}
+
+[[श्रेणी:जाति]]
+[[श्रेणी:SciWiki Articles]]
+[[श्रेणी:SciWiki Hindi Articles]]
+[[श्रेणी:SciWiki Hindi Species Articles]]

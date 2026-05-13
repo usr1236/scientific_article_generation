@@ -1,0 +1,62 @@
+{# Chemical compound article - Telugu. Self-contained infobox. #}
+
+{%- macro infobox(rec) -%}
+{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+{{ rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | గుర్తింపులు
+{% if rec.cas %}|-
+| '''CAS సంఖ్య''' || {{ rec.cas }}{{ pubchem_cas_ref(rec) }}
+{% endif %}
+{% if rec.inchi %}|-
+| '''InChI''' || <code>{{ rec.inchi }}</code>
+{% endif %}
+{% if rec.smiles %}|-
+| '''SMILES''' || <code>{{ rec.smiles }}</code>
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | లక్షణాలు
+{% if rec.formula %}|-
+| '''రసాయన సూత్రం''' || {{ rec.formula }}
+{% endif %}
+{% if rec.molarMass %}|-
+| '''అణు భారం''' || {{ rec.molarMass }} g/mol
+{% endif %}
+{% if rec.meltingPoint %}|-
+| '''ద్రవీభవన ఉష్ణోగ్రత''' || {{ rec.meltingPoint }} °C
+{% endif %}
+{% if rec.boilingPoint %}|-
+| '''బాష్పీభవన ఉష్ణోగ్రత''' || {{ rec.boilingPoint }} °C
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    "'''" ~ rec.itemLabel ~ "''' అనేది ఒక రసాయన సమ్మేళనం",
+    "'''" ~ rec.itemLabel ~ "''' ఒక రసాయన పదార్థం"
+] %}
+{{ random_choice(openers) }}{% if rec.formula %}, దీని అణు సూత్రం '''{{ rec.formula }}'''{% endif %}{% if rec.molarMass %}, అణు భారం {{ rec.molarMass }} g/mol{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== భౌతిక లక్షణాలు ==
+{% if rec.meltingPoint %}* '''ద్రవీభవన ఉష్ణోగ్రత''': {{ rec.meltingPoint }} °C
+{% endif %}
+{% if rec.boilingPoint %}* '''బాష్పీభవన ఉష్ణోగ్రత''': {{ rec.boilingPoint }} °C
+{% endif %}
+{% if rec.molarMass %}* '''అణు భారం''': {{ rec.molarMass }} g/mol
+{% endif %}
+
+== మూలాలు ==
+{{ reflist_template() }}
+
+[[వర్గం:రసాయన సమ్మేళనాలు]]

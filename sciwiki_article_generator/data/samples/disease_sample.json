@@ -1,0 +1,22 @@
+[
+  {
+    "item":           "http://www.wikidata.org/entity/Q12174",
+    "itemLabel":      "obesity",
+    "description":    "medical condition characterised by excess body fat",
+    "icd10":          "E66",
+    "meshId":         "D009765",
+    "symptomLabel":   ["increased body weight", "shortness of breath"],
+    "causeLabel":     ["sedentary lifestyle", "genetic factors", "diet"],
+    "treatmentLabel": ["dietary management", "physical exercise"]
+  },
+  {
+    "item":           "http://www.wikidata.org/entity/Q133380",
+    "itemLabel":      "tuberculosis",
+    "description":    "infectious disease caused by Mycobacterium tuberculosis",
+    "icd10":          "A15",
+    "meshId":         "D014376",
+    "symptomLabel":   ["chronic cough", "fever", "weight loss"],
+    "causeLabel":     ["Mycobacterium tuberculosis"],
+    "treatmentLabel": ["antibiotic therapy", "isoniazid", "rifampicin"]
+  }
+]

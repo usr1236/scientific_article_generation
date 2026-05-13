@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" version="0.11" xml:lang="te">
+  <siteinfo>
+    <sitename>UnifiedArticlePipeline</sitename>
+    <generator>UnifiedArticlePipeline 1.0</generator>
+    <case>first-letter</case>
+  </siteinfo>
+  <page>
+    <title>ಯುಕಾ</title>
+    <ns>0</ns>
+    <id>60000</id>
+    <revision>
+      <id>60001</id>
+      <timestamp>2026-05-13T12:58:02Z</timestamp>
+      <contributor><username>UnifiedArticlePipeline</username><id>0</id></contributor>
+      <comment>Automated article creation</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">
+{| class="infobox biota" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#90EE90" |
+''Yucca''
+|-
+| colspan="2" style="text-align:center" |[[File:Yucca baccata whole.jpg|240px]]
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | විද්‍යාත්මක පන්තීකරණය
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | බයිනොමියල් නම
+|-
+| colspan="2" style="text-align:center" | '''''Yucca'''''
+|}
+
+Yucca (Yucca) එක බැලීමට ලැබෙන පන්තියක් වන අතර.
+== గణనవ్యవస్థ ==
+Sourcere dëtaşunë taxonomikè mos e gëzojnë në bazat e të dhënave.
+== ఆధారాలు ==
+{{Reflist}}
+
+[[వర్గం:జాతి]]
+[[వర్గం:SciWiki Articles]]
+[[వర్గం:SciWiki Telugu Articles]]
+[[వర్గం:SciWiki Telugu Species Articles]]
+</text>
+    </revision>
+  </page>
+</mediawiki>

@@ -1,0 +1,51 @@
+{# Disease article - i18n mode #}
+{%- macro infobox(rec) -%}
+{{ '{{Infobox medical condition' }}
+| name      = {{ rec.itemLabel }}
+{% if rec.image %}| image     = {{ rec.image }}{% endif %}
+{% if rec.icd10 %}| ICD10     = {{ rec.icd10 }}{% endif %}
+{% if rec.meshId %}| MeSH      = {{ rec.meshId }}{{ mesh_ref(rec) }}{% endif %}
+{{ '}}' }}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    _("'''%(name)s''' is a medical condition") % {"name": rec.itemLabel},
+    _("'''%(name)s''' is a documented disease") % {"name": rec.itemLabel},
+    _("'''%(name)s''' is a recognised pathological condition") % {"name": rec.itemLabel}
+] %}
+{{ random_choice(openers) }}{% if rec.description %}, {{ rec.description }}{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+{% if rec.symptomLabel %}
+== {% trans %}Signs and symptoms{% endtrans %} ==
+{% trans %}The reported signs and symptoms include:{% endtrans %}
+
+{% for s in (rec.symptomLabel if rec.symptomLabel is not string else [rec.symptomLabel]) %}* {{ s }}
+{% endfor %}
+{% endif %}
+
+{% if rec.causeLabel %}
+== {% trans %}Causes{% endtrans %} ==
+{% trans %}The documented causes are:{% endtrans %}
+
+{% for c in (rec.causeLabel if rec.causeLabel is not string else [rec.causeLabel]) %}* {{ c }}
+{% endfor %}
+{% endif %}
+
+{% if rec.treatmentLabel %}
+== {% trans %}Treatment{% endtrans %} ==
+{% trans %}Documented treatments include:{% endtrans %}
+
+{% for t in (rec.treatmentLabel if rec.treatmentLabel is not string else [rec.treatmentLabel]) %}* {{ t }}
+{% endfor %}
+{% endif %}
+
+== {% trans %}References{% endtrans %} ==
+{{ reflist_template() }}
+
+[[{{ _("Category") }}:{{ _("Medical conditions") }}]]

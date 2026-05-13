@@ -1,0 +1,39 @@
+Roe deer, belonging to the species Capreolus capreolus, are small to medium-sized deer native to Europe and parts of Asia. Characterized by their slender bodies and short legs, these animals typically stand around 60 to 100 cm tall at the shoulder and weigh between 15 to 30 kg. Roe deer are distinguished by their reddish-brown fur, which becomes greyish-brown in winter, and they possess a distinctive white patch on their rumps, which is displayed prominently when they are alarmed. One of the most notable aspects of their behavior is their solitary nature, although they can also be found in small groups, especially during the mating season, which occurs from July to August. The gestation period for Roe deer is approximately 10 months, resulting in the birth of one to three fawns each May or June. These deer primarily inhabit deciduous and mixed forests, grasslands, and agricultural areas, where they feed on leaves, shoots, and herbs. Due to their abundance and adaptability, Roe deer have become one of the most widely distributed deer species in Europe, with populations being stable in many regions despite some local declines due to habitat loss and hunting pressures.
+|-
+पानी (H₂O) एक पारदर्शी, निर्गम रसायन है जो जीवन के लिए आवश्यक है। यह दो हाइड्रोजन परमाणुओं और एक ऑक्सीजन परमाणु का यौगिक है। पानी पृथ्वी पर सबसे अधिक मात्रा में पाया जाने वाला तरल है और यह सभी ज्ञात जीवन के लिए एक महत्वपूर्ण घटक है। मानव शरीर का लगभग 60% हिस्सा पानी है, और यह मानव जीवन के लिए अत्यावश्यक है। पानी के मुख्य रूप से तीन अवस्थाएँ हैं: ठोस (बर्फ), तरल और गैसीय (भाप)। यह कई भू-वैज्ञानिक प्रक्रियाओं में भी महत्वपूर्ण भूमिका निभाता है, जैसे कि अपरदन और परिवहन। पानी का अत्यधिक मात्रा में मौजूद होना पृथ्वी के जल चक्र में योगदान करता है, जिसमें वाष्पीकरण, संघनन और अवसादन शामिल हैं। इसके अलावा, पानी का गुणनियान मूर्तिकला के लिए भी महत्वपूर्ण है और यह विद्युत चालन के लिए अच्छा माध्यम है। पानी की भौतिक और रासायनिक विशेषताएँ इसे अन्य तत्वों से अद्वितीय बनाती हैं, जैसे कि इसकी उच्च विशिष्ट गर्मी, घनत्व और विलयन क्षमता।
+|-
+The article presents specific identifiers related to a subject, though the detailed content has not been provided. As such, a comprehensive description cannot be formulated without additional information on the identifiers in question.
+|-
+| '''CAS Number''' || 7732-18-5<ref name="pubchem">PubChem CAS खोज: [https://pubchem.ncbi.nlm.nih.gov/#query=7732-18-5 7732-18-5]</ref>
+|-
+| '''InChI''' || <code>InChI=1S/H2O/h1H2</code>
+|-
+| '''SMILES''' || <code>O</code>
+|-
+The properties of the subject are significant in understanding its characteristics and applications. These properties include a variety of physical and chemical attributes that play essential roles in its functionality and behavior in different environments. The implications of these properties extend to various fields, including biology, chemistry, and material science, highlighting the interconnectedness of scientific disciplines. Comprehensive analysis and evaluation of these properties contribute to advancements in research and technology, reflecting the ongoing importance of this subject in scientific inquiry.
+|-
+| '''Chemical formula''' || H₂O
+|-
+| '''Molar mass''' || +18.02 g/mol
+|-
+| '''Melting point''' || +0.002519 °C
+|-
+| '''Boiling point''' || +99.9839 °C
+|}
+
+पानी is a chemical compound with the molecular formula H₂O and a molar mass of +18.02 g/mol.
+
+== Physical properties ==
+* '''Melting point''': +0.002519 °C
+* '''Boiling point''': +99.9839 °C
+* '''Molar mass''': +18.02 g/mol
+
+== Identifiers ==
+* '''CAS Number''': 7732-18-5<ref name="pubchem" />
+* '''InChI''': <code>InChI=1S/H2O/h1H2</code>
+* '''SMILES''': <code>O</code>
+
+== References ==
+{{Reflist}}
+
+[[Category:Chemical compounds]]

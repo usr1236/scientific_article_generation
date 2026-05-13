@@ -1,0 +1,65 @@
+{# Scholarly article - Telugu. Self-contained infobox. #}
+
+{%- macro listify(v) -%}
+{%- if v is string -%}{{ v }}{%- elif v -%}{{ v|join(', ') }}{%- endif -%}
+{%- endmacro -%}
+
+{%- macro infobox(rec) -%}
+{| class="infobox" style="width:24em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:115%;background:#cee0f2" |
+{{ rec.title or rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+{% if rec.authorLabel %}|-
+| '''రచయిత(లు)''' || {{ listify(rec.authorLabel) }}
+{% endif %}
+{% if rec.publishedInLabel %}|-
+| '''పత్రిక''' || ''{{ rec.publishedInLabel }}''
+{% endif %}
+{% if rec.publicationDate %}|-
+| '''ప్రచురణ తేది''' || {{ rec.publicationDate }}
+{% endif %}
+{% if rec.doi %}|-
+| '''DOI''' || [https://doi.org/{{ rec.doi }} {{ rec.doi }}]
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set authors = listify(rec.authorLabel) %}
+{% set openers = [
+    "'''" ~ (rec.title or rec.itemLabel) ~ "''' అనేది ఒక పరిశోధనా వ్యాసం",
+    "'''" ~ (rec.title or rec.itemLabel) ~ "''' ఒక శాస్త్రీయ పత్రం",
+    "'''" ~ (rec.title or rec.itemLabel) ~ "''' ఒక విద్యాపరమైన ప్రచురణ"
+] %}
+{{ random_choice(openers) }}{% if authors %}, దీనిని {{ authors }} రచించారు{% endif %}{% if rec.publishedInLabel %}, ''{{ rec.publishedInLabel }}'' లో ప్రచురించబడింది{% endif %}{% if rec.publicationDate %} ({{ rec.publicationDate }}){% endif %}.{{ doi_ref(rec) }}{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+{% if rec.abstract %}
+== సారాంశం ==
+{{ rec.abstract }}
+{% endif %}
+
+{% if rec.mainSubjectLabel %}
+== విషయం ==
+ఈ వ్యాసం ఈ క్రింది విషయాలను చర్చిస్తుంది:
+
+{% for s in (rec.mainSubjectLabel if rec.mainSubjectLabel is not string else [rec.mainSubjectLabel]) %}* {{ s }}
+{% endfor %}
+{% endif %}
+
+{% if rec.citation_count %}
+== ప్రభావం ==
+Crossref ప్రకారం ఈ వ్యాసం {{ rec.citation_count }} సార్లు ఉదహరించబడింది.
+{% endif %}
+
+== మూలాలు ==
+{{ reflist_template() }}
+
+[[వర్గం:శాస్త్రీయ వ్యాసాలు]]

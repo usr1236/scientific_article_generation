@@ -1,0 +1,62 @@
+# SciWiki batch input - Wikipedia "List of ..." URLs.
+# One URL per line. Blank lines and # comments OK.
+# topic_collector walks each of these one level deep, extracting all
+# main-namespace article links, resolving QIDs, and writing topics.csv.
+
+# Biology - animals
+https://en.wikipedia.org/wiki/Lists_of_animals
+https://en.wikipedia.org/wiki/Lists_of_amphibians_by_region
+https://en.wikipedia.org/wiki/Lists_of_birds_by_region
+https://en.wikipedia.org/wiki/Lists_of_breeds
+https://en.wikipedia.org/wiki/Lists_of_cats
+https://en.wikipedia.org/wiki/Lists_of_dogs
+https://en.wikipedia.org/wiki/Lists_of_elephants
+https://en.wikipedia.org/wiki/Lists_of_snakes
+https://en.wikipedia.org/wiki/Lists_of_extinct_animals
+https://en.wikipedia.org/wiki/Lists_of_horses
+https://en.wikipedia.org/wiki/Lists_of_insects_of_Great_Britain
+https://en.wikipedia.org/wiki/Lists_of_Lepidoptera_by_region
+https://en.wikipedia.org/wiki/Lists_of_mammals_by_population
+https://en.wikipedia.org/wiki/Lists_of_mammals_by_region
+https://en.wikipedia.org/wiki/Lists_of_moths
+https://en.wikipedia.org/wiki/Lists_of_organisms_by_population
+https://en.wikipedia.org/wiki/Lists_of_pigs
+https://en.wikipedia.org/wiki/Lists_of_reptiles_by_region
+https://en.wikipedia.org/wiki/Lists_of_sponges
+
+# Biology - misc
+https://en.wikipedia.org/wiki/Lists_of_aquarium_life
+https://en.wikipedia.org/wiki/Lists_of_diseases
+https://en.wikipedia.org/wiki/Lists_of_animal_diseases
+https://en.wikipedia.org/wiki/Lists_of_plant_diseases
+https://en.wikipedia.org/wiki/Lists_of_ecoregions
+https://en.wikipedia.org/wiki/Lists_of_forests
+https://en.wikipedia.org/wiki/Lists_of_plants
+https://en.wikipedia.org/wiki/Lists_of_trees
+https://en.wikipedia.org/wiki/Lists_of_species
+https://en.wikipedia.org/wiki/Lists_of_virus_taxa
+https://en.wikipedia.org/wiki/Lists_of_IUCN_Red_List_critically_endangered_species
+https://en.wikipedia.org/wiki/Lists_of_IUCN_Red_List_data_deficient_species
+https://en.wikipedia.org/wiki/Lists_of_IUCN_Red_List_endangered_species
+https://en.wikipedia.org/wiki/Lists_of_IUCN_Red_List_near_threatened_species
+https://en.wikipedia.org/wiki/Lists_of_IUCN_Red_List_vulnerable_species
+
+# Physical sciences - astronomy
+https://en.wikipedia.org/wiki/Lists_of_astronomical_objects
+https://en.wikipedia.org/wiki/Lists_of_comets
+https://en.wikipedia.org/wiki/Lists_of_exoplanets
+https://en.wikipedia.org/wiki/Lists_of_galaxies
+https://en.wikipedia.org/wiki/Lists_of_nebulae
+https://en.wikipedia.org/wiki/Lists_of_planets
+https://en.wikipedia.org/wiki/Lists_of_small_Solar_System_bodies
+https://en.wikipedia.org/wiki/Lists_of_stars
+https://en.wikipedia.org/wiki/Lists_of_stars_by_constellation
+https://en.wikipedia.org/wiki/Lists_of_constellations
+
+# Chemistry
+https://en.wikipedia.org/wiki/Lists_of_metalloids
+
+# Meteorology
+https://en.wikipedia.org/wiki/Lists_of_Atlantic_hurricanes
+https://en.wikipedia.org/wiki/Lists_of_Category_5_hurricanes
+https://en.wikipedia.org/wiki/Lists_of_tornadoes_and_tornado_outbreaks

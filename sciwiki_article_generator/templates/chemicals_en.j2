@@ -1,0 +1,73 @@
+{# Chemical compound article - English. Self-contained infobox. #}
+
+{%- macro infobox(rec) -%}
+{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+{{ rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Identifiers
+{% if rec.cas %}|-
+| '''CAS Number''' || {{ rec.cas }}{{ pubchem_cas_ref(rec) }}
+{% endif %}
+{% if rec.inchi %}|-
+| '''InChI''' || <code>{{ rec.inchi }}</code>
+{% endif %}
+{% if rec.smiles %}|-
+| '''SMILES''' || <code>{{ rec.smiles }}</code>
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Properties
+{% if rec.formula %}|-
+| '''Chemical formula''' || {{ rec.formula }}
+{% endif %}
+{% if rec.molarMass %}|-
+| '''Molar mass''' || {{ rec.molarMass }} g/mol
+{% endif %}
+{% if rec.meltingPoint %}|-
+| '''Melting point''' || {{ rec.meltingPoint }} °C
+{% endif %}
+{% if rec.boilingPoint %}|-
+| '''Boiling point''' || {{ rec.boilingPoint }} °C
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    "'''" ~ rec.itemLabel ~ "''' is a chemical compound",
+    "'''" ~ rec.itemLabel ~ "''' is a substance"
+] %}
+{{ random_choice(openers) }}{% if rec.formula %} with the molecular formula '''{{ rec.formula }}'''{% endif %}{% if rec.molarMass %} and a molar mass of {{ rec.molarMass }} g/mol{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== Physical properties ==
+{% if rec.meltingPoint %}* '''Melting point''': {{ rec.meltingPoint }} °C
+{% endif %}
+{% if rec.boilingPoint %}* '''Boiling point''': {{ rec.boilingPoint }} °C
+{% endif %}
+{% if rec.molarMass %}* '''Molar mass''': {{ rec.molarMass }} g/mol
+{% endif %}
+{% if not rec.meltingPoint and not rec.boilingPoint and not rec.molarMass %}
+Detailed physical property data is not available in the source databases.
+{% endif %}
+
+== Identifiers ==
+{% if rec.cas %}* '''CAS Number''': {{ rec.cas }}{{ pubchem_cas_ref(rec) }}
+{% endif %}
+{% if rec.inchi %}* '''InChI''': <code>{{ rec.inchi }}</code>
+{% endif %}
+{% if rec.smiles %}* '''SMILES''': <code>{{ rec.smiles }}</code>
+{% endif %}
+
+== References ==
+{{ reflist_template() }}
+
+[[Category:Chemical compounds]]

@@ -1,0 +1,58 @@
+{# Astronomy article - English. Self-contained infobox. #}
+
+{%- macro infobox(rec) -%}
+{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#000;color:#fff" |
+{{ rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Observation
+{% if rec.constellationLabel %}|-
+| '''Constellation''' || {{ rec.constellationLabel }}
+{% endif %}
+{% if rec.apparentMagnitude %}|-
+| '''Apparent magnitude''' || {{ rec.apparentMagnitude }}
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Astrometry
+{% if rec.distance %}|-
+| '''Distance''' || {{ rec.distance }}
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Details
+{% if rec.spectralTypeLabel %}|-
+| '''Spectral type''' || {{ rec.spectralTypeLabel }}
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    "'''" ~ rec.itemLabel ~ "''' is a star",
+    "'''" ~ rec.itemLabel ~ "''' is an astronomical object",
+    "'''" ~ rec.itemLabel ~ "''' is a stellar object"
+] %}
+{{ random_choice(openers) }}{% if rec.constellationLabel %} located in the constellation {{ rec.constellationLabel }}{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== Observation ==
+{% if rec.apparentMagnitude %}* '''Apparent magnitude''': {{ rec.apparentMagnitude }}
+{% endif %}
+{% if rec.distance %}* '''Distance''': {{ rec.distance }}
+{% endif %}
+{% if rec.spectralTypeLabel %}* '''Spectral type''': {{ rec.spectralTypeLabel }}
+{% endif %}
+
+== References ==
+{{ reflist_template() }}
+
+[[Category:Stars]]
+{% if rec.constellationLabel %}[[Category:Stars in {{ rec.constellationLabel }}]]
+{% endif %}

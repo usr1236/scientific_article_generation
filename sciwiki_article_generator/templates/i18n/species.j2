@@ -1,0 +1,85 @@
+{# i18n species template - self-contained, no external templates #}
+
+{%- macro infobox(rec) -%}
+{| class="infobox biota" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#90EE90" |
+''{{ rec.itemLabel }}''
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+{% if rec.iucn_label_en %}|-
+! colspan="2" style="text-align:center;background:#cee0f2" | {% trans %}Conservation status{% endtrans %}
+|-
+| colspan="2" style="text-align:center" | '''{{ rec.conservationStatusLabel or rec.iucn_label_en }}''' ({{ rec.iucn_code }})<br/><small>IUCN Red List</small>
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | {% trans %}Scientific classification{% endtrans %}
+{% if rec.gbif_kingdom %}|-
+| '''{{ _("Kingdom") }}:''' || ''{{ rec.gbif_kingdom }}''
+{% endif %}
+{% if rec.gbif_phylum %}|-
+| '''{{ _("Phylum") }}:''' || ''{{ rec.gbif_phylum }}''
+{% endif %}
+{% if rec.gbif_class %}|-
+| '''{{ _("Class") }}:''' || ''{{ rec.gbif_class }}''
+{% endif %}
+{% if rec.gbif_order %}|-
+| '''{{ _("Order") }}:''' || ''{{ rec.gbif_order }}''
+{% endif %}
+{% if rec.gbif_family %}|-
+| '''{{ _("Family") }}:''' || ''{{ rec.gbif_family }}''
+{% endif %}
+{% if rec.gbif_genus %}|-
+| '''{{ _("Genus") }}:''' || ''{{ rec.gbif_genus }}''
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | {% trans %}Binomial name{% endtrans %}
+|-
+| colspan="2" style="text-align:center" | '''''{{ rec.taxonName or rec.itemLabel }}'''''
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    _("'''%(name)s''' is a species") % {"name": rec.itemLabel},
+    _("'''%(name)s''', known scientifically as ''%(latin)s''") % {"name": rec.itemLabel, "latin": rec.taxonName or rec.itemLabel},
+    _("'''%(name)s''' (''%(latin)s'') is a recognised taxon") % {"name": rec.itemLabel, "latin": rec.taxonName or rec.itemLabel}
+] %}
+{{ random_choice(openers) }}{% if rec.nativeName %}, {{ _("commonly called the %(common)s") % {"common": rec.nativeName} }}{% endif %}.{{ wikidata_ref(rec) }}
+{% if rec.gbif_family %}{{ _("It belongs to the family %(family)s.") % {"family": rec.gbif_family} }}{{ gbif_ref(rec) }}{% endif %}
+{% if rec.iucn_label_en %}{{ _("Its conservation status is listed as '''%(status)s''' (%(code)s) on the IUCN Red List.") % {"status": rec.conservationStatusLabel or rec.iucn_label_en, "code": rec.iucn_code} }}{% endif %}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== {% trans %}Taxonomy{% endtrans %} ==
+{% set t = [] %}
+{% if rec.gbif_kingdom %}{% set _x = t.append((_("Kingdom"), rec.gbif_kingdom)) %}{% endif %}
+{% if rec.gbif_phylum %}{% set _x = t.append((_("Phylum"),  rec.gbif_phylum))  %}{% endif %}
+{% if rec.gbif_class %}{% set _x  = t.append((_("Class"),   rec.gbif_class))   %}{% endif %}
+{% if rec.gbif_order %}{% set _x  = t.append((_("Order"),   rec.gbif_order))   %}{% endif %}
+{% if rec.gbif_family %}{% set _x = t.append((_("Family"),  rec.gbif_family))  %}{% endif %}
+{% if rec.gbif_genus %}{% set _x  = t.append((_("Genus"),   rec.gbif_genus))   %}{% endif %}
+{% if t %}
+{% trans %}The following classification is based on the Global Biodiversity Information Facility (GBIF).{% endtrans %}{{ gbif_ref(rec) }}
+
+{% for rank, name in t %}* '''{{ rank }}''': ''{{ name }}''
+{% endfor %}
+{% else %}
+{% trans %}Detailed taxonomic information is not available in the source databases.{% endtrans %}
+{% endif %}
+
+{% if rec.iucn_label_en %}
+== {% trans %}Conservation status{% endtrans %} ==
+{{ _("The species is currently classified as '''%(status)s''' (%(code)s) on the IUCN Red List.") % {"status": rec.conservationStatusLabel or rec.iucn_label_en, "code": rec.iucn_code} }}
+{% endif %}
+
+== {% trans %}References{% endtrans %} ==
+{{ reflist_template() }}
+
+[[{{ _("Category") }}:{{ _("Species") }}]]
+{% if rec.gbif_family %}[[{{ _("Category") }}:{{ rec.gbif_family }}]]
+{% endif %}

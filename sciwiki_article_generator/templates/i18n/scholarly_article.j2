@@ -1,0 +1,47 @@
+{# Scholarly article - i18n mode #}
+{%- macro infobox(rec) -%}
+{{ '{{Infobox journal article' }}
+| title           = {{ rec.title or rec.itemLabel }}
+{% if rec.authorLabel %}| authors         = {{ rec.authorLabel if rec.authorLabel is string else rec.authorLabel|join(', ') }}{% endif %}
+{% if rec.publishedInLabel %}| journal         = {{ rec.publishedInLabel }}{% endif %}
+{% if rec.publicationDate %}| publication_date = {{ rec.publicationDate }}{% endif %}
+{% if rec.doi %}| doi             = {{ rec.doi }}{% endif %}
+{{ '}}' }}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set authors = rec.authorLabel if rec.authorLabel is string else (rec.authorLabel|join(', ') if rec.authorLabel else '') %}
+{% set openers = [
+    _("'''%(title)s''' is a scholarly article") % {"title": rec.title or rec.itemLabel},
+    _("'''%(title)s''' is a research publication") % {"title": rec.title or rec.itemLabel},
+    _("'''%(title)s''' is a peer-reviewed paper") % {"title": rec.title or rec.itemLabel}
+] %}
+{{ random_choice(openers) }}{% if authors %}, {{ _("authored by %(authors)s") % {"authors": authors} }}{% endif %}{% if rec.publishedInLabel %}, {{ _("published in ''%(journal)s''") % {"journal": rec.publishedInLabel} }}{% endif %}{% if rec.publicationDate %} ({{ rec.publicationDate }}){% endif %}.{{ doi_ref(rec) }}{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+{% if rec.abstract %}
+== {% trans %}Abstract{% endtrans %} ==
+{{ rec.abstract }}
+{% endif %}
+
+{% if rec.mainSubjectLabel %}
+== {% trans %}Subject{% endtrans %} ==
+{% trans %}The article addresses the following topics:{% endtrans %}
+
+{% for s in (rec.mainSubjectLabel if rec.mainSubjectLabel is not string else [rec.mainSubjectLabel]) %}* {{ s }}
+{% endfor %}
+{% endif %}
+
+{% if rec.citation_count %}
+== {% trans %}Reception{% endtrans %} ==
+{{ _("Crossref reports a citation count of %(n)s for this paper.") % {"n": rec.citation_count} }}
+{% endif %}
+
+== {% trans %}References{% endtrans %} ==
+{{ reflist_template() }}
+
+[[{{ _("Category") }}:{{ _("Scholarly articles") }}]]

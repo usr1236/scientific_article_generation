@@ -1,0 +1,45 @@
+{# Biography - i18n mode (single template, all languages) #}
+{%- macro infobox(rec) -%}
+{{ '{{Infobox person' }}
+| name        = {{ rec.itemLabel }}
+{% if rec.image %}| image       = {{ rec.image }}{% endif %}
+{% if rec.dob %}| birth_date  = {{ rec.dob }}{% endif %}
+{% if rec.dod %}| death_date  = {{ rec.dod }}{% endif %}
+{% if rec.birthPlaceLabel %}| birth_place = {{ rec.birthPlaceLabel }}{% endif %}
+{% if rec.citizenshipLabel %}| nationality = {{ rec.citizenshipLabel if rec.citizenshipLabel is string else rec.citizenshipLabel|join(', ') }}{% endif %}
+{% if rec.occupationLabel %}| occupation  = {{ rec.occupationLabel if rec.occupationLabel is string else rec.occupationLabel|join(', ') }}{% endif %}
+{{ '}}' }}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set occ = rec.occupationLabel if rec.occupationLabel is string else (rec.occupationLabel|join(', ') if rec.occupationLabel else '') %}
+{% set openers = [
+    _("'''%(name)s''' is a notable individual") % {"name": rec.itemLabel},
+    _("'''%(name)s''' is a documented public figure") % {"name": rec.itemLabel},
+    _("'''%(name)s''' is a recognised personality") % {"name": rec.itemLabel}
+] %}
+{{ random_choice(openers) }}{% if occ %}, {{ _("known for work in %(occ)s") % {"occ": occ} }}{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== {% trans %}Life and work{% endtrans %} ==
+{% if rec.dob or rec.birthPlaceLabel %}
+{% if rec.dob and rec.birthPlaceLabel %}{{ _("%(name)s was born on %(dob)s in %(place)s.") % {"name": rec.itemLabel, "dob": rec.dob, "place": rec.birthPlaceLabel} }}{% elif rec.dob %}{{ _("%(name)s was born on %(dob)s.") % {"name": rec.itemLabel, "dob": rec.dob} }}{% elif rec.birthPlaceLabel %}{{ _("%(name)s was born in %(place)s.") % {"name": rec.itemLabel, "place": rec.birthPlaceLabel} }}{% endif %}
+{% endif %}
+{% if rec.dod %}{{ _("They died on %(dod)s.") % {"dod": rec.dod} }}{% endif %}
+
+== {% trans %}Recognition{% endtrans %} ==
+{% if rec.awardLabel %}
+{% for a in (rec.awardLabel if rec.awardLabel is not string else [rec.awardLabel]) %}* {{ a }}
+{% endfor %}
+{% else %}
+{% trans %}No award data is currently available.{% endtrans %}
+{% endif %}
+
+== {% trans %}References{% endtrans %} ==
+{{ reflist_template() }}
+
+[[{{ _("Category") }}:{{ _("Biographical articles") }}]]

@@ -1,0 +1,62 @@
+{# Disease article - English. Self-contained infobox. #}
+
+{%- macro infobox(rec) -%}
+{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+{{ rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Identifiers
+{% if rec.icd10 %}|-
+| '''ICD-10''' || {{ rec.icd10 }}
+{% endif %}
+{% if rec.meshId %}|-
+| '''MeSH''' || {{ rec.meshId }}{{ mesh_ref(rec) }}
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    "'''" ~ rec.itemLabel ~ "''' is a medical condition",
+    "'''" ~ rec.itemLabel ~ "''' is a documented disease",
+    "'''" ~ rec.itemLabel ~ "''' is a recognised pathological condition"
+] %}
+{{ random_choice(openers) }}{% if rec.description %}, {{ rec.description }}{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+{% if rec.symptomLabel %}
+== Signs and symptoms ==
+The reported signs and symptoms include:
+
+{% for s in (rec.symptomLabel if rec.symptomLabel is not string else [rec.symptomLabel]) %}* {{ s }}
+{% endfor %}
+{% endif %}
+
+{% if rec.causeLabel %}
+== Causes ==
+The documented causes are:
+
+{% for c in (rec.causeLabel if rec.causeLabel is not string else [rec.causeLabel]) %}* {{ c }}
+{% endfor %}
+{% endif %}
+
+{% if rec.treatmentLabel %}
+== Treatment ==
+Documented treatments include:
+
+{% for t in (rec.treatmentLabel if rec.treatmentLabel is not string else [rec.treatmentLabel]) %}* {{ t }}
+{% endfor %}
+{% endif %}
+
+== References ==
+{{ reflist_template() }}
+
+[[Category:Medical conditions]]

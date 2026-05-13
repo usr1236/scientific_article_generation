@@ -1,0 +1,63 @@
+{# i18n chemicals template - self-contained, no external templates #}
+
+{%- macro infobox(rec) -%}
+{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+{{ rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+{% if rec.cas or rec.inchi or rec.smiles %}|-
+! colspan="2" style="text-align:center;background:#cee0f2" | {% trans %}Identifiers{% endtrans %}
+{% endif %}
+{% if rec.cas %}|-
+| '''{{ _("CAS Number") }}''' || {{ rec.cas }}{{ pubchem_cas_ref(rec) }}
+{% endif %}
+{% if rec.inchi %}|-
+| '''InChI''' || <code>{{ rec.inchi }}</code>
+{% endif %}
+{% if rec.smiles %}|-
+| '''SMILES''' || <code>{{ rec.smiles }}</code>
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | {% trans %}Properties{% endtrans %}
+{% if rec.formula %}|-
+| '''{{ _("Chemical formula") }}''' || {{ rec.formula }}
+{% endif %}
+{% if rec.molarMass %}|-
+| '''{{ _("Molar mass") }}''' || {{ rec.molarMass }} g/mol
+{% endif %}
+{% if rec.meltingPoint %}|-
+| '''{{ _("Melting point") }}''' || {{ rec.meltingPoint }} °C
+{% endif %}
+{% if rec.boilingPoint %}|-
+| '''{{ _("Boiling point") }}''' || {{ rec.boilingPoint }} °C
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    _("'''%(name)s''' is a chemical compound") % {"name": rec.itemLabel},
+    _("'''%(name)s''' is a substance") % {"name": rec.itemLabel}
+] %}
+{{ random_choice(openers) }}{% if rec.formula %}{{ _(" with the molecular formula '''%(formula)s'''") % {"formula": rec.formula} }}{% endif %}{% if rec.molarMass %}{{ _(" and a molar mass of %(mw)s g/mol") % {"mw": rec.molarMass} }}{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== {% trans %}Physical properties{% endtrans %} ==
+{% if rec.meltingPoint %}* '''{{ _("Melting point") }}''': {{ rec.meltingPoint }} °C
+{% endif %}
+{% if rec.boilingPoint %}* '''{{ _("Boiling point") }}''': {{ rec.boilingPoint }} °C
+{% endif %}
+{% if rec.molarMass %}* '''{{ _("Molar mass") }}''': {{ rec.molarMass }} g/mol
+{% endif %}
+
+== {% trans %}References{% endtrans %} ==
+{{ reflist_template() }}
+
+[[{{ _("Category") }}:{{ _("Chemical compounds") }}]]

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" version="0.11" xml:lang="hi">
+  <siteinfo>
+    <sitename>UnifiedArticlePipeline</sitename>
+    <generator>UnifiedArticlePipeline 1.0</generator>
+    <case>first-letter</case>
+  </siteinfo>
+  <page>
+    <title>पानी</title>
+    <ns>0</ns>
+    <id>60000</id>
+    <revision>
+      <id>60001</id>
+      <timestamp>2026-05-13T12:57:32Z</timestamp>
+      <contributor><username>UnifiedArticlePipeline</username><id>0</id></contributor>
+      <comment>Automated article creation</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">
+{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+पानी
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | पहचाने जाने वाले
+|-
+| '''CAS संख्या''' || 7732-18-5&lt;ref name="pubchem"&gt;PubChem CAS lookup: [https://pubchem.ncbi.nlm.nih.gov/#query=7732-18-5 7732-18-5]&lt;/ref&gt;पानी एक रासायनिक यौगिक है जिसका आणविक सूत्र H₂O है और मोलर द्रव्यमान +18.02 g/mol है।
+== भौतिक गुणधर्म ==
+* '''पिघलने का बिंदु''': +0.002519 °C
+* '''उबालने का बिंदु''': +99.9839 °C
+* '''मोलर द्रव्यमान''': +18.02 g/mol
+== पहचानकर्ता ==
+* '''CAS संख्या''': 7732-18-5&lt;ref name="pubchem" /&gt;
+* '''InChI''': &lt;code&gt;InChI=1S/H2O/h1H2&lt;/code&gt;
+* '''SMILES''': &lt;code&gt;O&lt;/code&gt;
+== संदर्भ ==
+{{Reflist}}
+
+[[श्रेणी:रासायनिक यौगिक]]
+[[श्रेणी:SciWiki Articles]]
+[[श्रेणी:SciWiki Hindi Articles]]
+[[श्रेणी:SciWiki Hindi Chemical Articles]]
+</text>
+    </revision>
+  </page>
+</mediawiki>

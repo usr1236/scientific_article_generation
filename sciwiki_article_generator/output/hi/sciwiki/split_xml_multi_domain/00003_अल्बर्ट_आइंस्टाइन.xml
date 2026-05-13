@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" version="0.11" xml:lang="hi">
+  <siteinfo>
+    <sitename>UnifiedArticlePipeline</sitename>
+    <generator>UnifiedArticlePipeline 1.0</generator>
+    <case>first-letter</case>
+  </siteinfo>
+  <page>
+    <title>अल्बर्ट आइंस्टाइन</title>
+    <ns>0</ns>
+    <id>60000</id>
+    <revision>
+      <id>60001</id>
+      <timestamp>2026-05-13T13:05:23Z</timestamp>
+      <contributor><username>UnifiedArticlePipeline</username><id>0</id></contributor>
+      <comment>Automated article creation</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">
+{| class="infobox biography" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+अल्बर्ट आइंस्टीन
+|-
+| colspan="2" style="text-align:center" |[[File:Einstein 1921 by F Schmutzer - restoration.jpg|240px]]
+|-
+| '''जन्म''' || +1879-03-14T00:00:00Z&lt;br/&gt;Ulm
+|-
+| '''मौत''' || +1955-04-18T00:00:00Z
+|-
+| '''राष्ट्रीयता''' || वुर्टेम्बर्ग का साम्राज्य, Statelessness, स्विट्ज़रलैंड, सिस्लेइथानिया, वाइमर गणराज्य, जर्मनी, संयुक्त राज्य
+|-
+| '''व्यवसाय''' || सैद्धांतिक भौतिकविद, विज्ञान का दार्शनिक, Q205375, Q3745071, Q1231865, Q1622272, Q169470, Q4964182, Q36180, Q901, Q170790, Q2896489, Q121594, Q16003550
+|}
+
+अल्बर्ट आइंस्टीन, एक सैद्धांतिक भौतिकविद और विज्ञान के दार्शनिक, वुर्टेम्बर्ग के साम्राज्य, Statelessness, स्विट्ज़रलैंड, सिस्लेइथानिया, वाइमर गणराज्य, जर्मनी, और संयुक्त राज्य के मूल में वैज्ञानिक रिकॉर्ड में प्रलेखित हैं।
+== जीवन और काम ==
+अल्बर्ट आइंस्टीन का जन्म 14 मार्च, 1879 को अल्म में हुआ था और उनकी मृत्यु 18 अप्रैल, 1955 को हुई। उनके दस्तावेज़ीकृत पेशों में सैद्धांतिक भौतिक विज्ञानी, विज्ञान के दार्शनिक और विभिन्न अन्य भूमिकाएँ शामिल हैं जिन्हें पहचानकर्ता Q205375, Q3745071, Q1231865, Q1622272, Q169470, Q4964182, Q36180, Q901, Q170790, Q2896489, Q121594, और Q16003550 द्वारा दर्शाया गया है।
+== पहचान ==
+* Q808424
+* Q38104
+* Q753072
+* Q1711648
+* Q1419938
+* Q317038
+* Q3141777
+* Q28003
+* Q15056034
+* Q1522873
+* Q25287226
+* Q28861731
+* Q42309226
+* Q50621171
+* Q14906020
+* Q63315195
+* Q121359767
+* Q156478
+* Q125121451
+* Q126418747
+* Q14705795
+== संदर्भ ==
+{{Reflist}}
+
+[[श्रेणी:जीवनी संबंधी लेख]]
+[[श्रेणी:SciWiki Articles]]
+[[श्रेणी:SciWiki Hindi Articles]]
+[[श्रेणी:SciWiki Hindi Biography Articles]]
+</text>
+    </revision>
+  </page>
+</mediawiki>

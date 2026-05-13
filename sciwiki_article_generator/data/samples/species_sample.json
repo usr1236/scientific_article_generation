@@ -1,0 +1,38 @@
+[
+  {
+    "item": "http://www.wikidata.org/entity/Q156317",
+    "itemLabel": "Azadirachta indica",
+    "taxonName": "Azadirachta indica",
+    "parentTaxonLabel": "Azadirachta",
+    "conservationStatusLabel": "Least Concern",
+    "nativeName": "Neem",
+    "gbif_kingdom": "Plantae",
+    "gbif_phylum": "Tracheophyta",
+    "gbif_class": "Magnoliopsida",
+    "gbif_order": "Sapindales",
+    "gbif_family": "Meliaceae",
+    "gbif_genus": "Azadirachta"
+  },
+  {
+    "item": "http://www.wikidata.org/entity/Q43450",
+    "itemLabel": "Mangifera indica",
+    "taxonName": "Mangifera indica",
+    "parentTaxonLabel": "Mangifera",
+    "conservationStatusLabel": "Data Deficient",
+    "nativeName": "Mango",
+    "gbif_kingdom": "Plantae",
+    "gbif_family": "Anacardiaceae",
+    "gbif_genus": "Mangifera"
+  },
+  {
+    "item": "http://www.wikidata.org/entity/Q11036",
+    "itemLabel": "Ficus religiosa",
+    "taxonName": "Ficus religiosa",
+    "parentTaxonLabel": "Ficus",
+    "conservationStatusLabel": "Least Concern",
+    "nativeName": "Sacred Fig",
+    "gbif_kingdom": "Plantae",
+    "gbif_family": "Moraceae",
+    "gbif_genus": "Ficus"
+  }
+]

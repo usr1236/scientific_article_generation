@@ -1,0 +1,90 @@
+{
+  "species": {
+    "policy": "translate",
+    "value": "जाति"
+  },
+  "kingdom": {
+    "policy": "translate",
+    "value": "जगत"
+  },
+  "phylum": {
+    "policy": "translate",
+    "value": "संघ"
+  },
+  "class": {
+    "policy": "translate",
+    "value": "वर्ग"
+  },
+  "order": {
+    "policy": "translate",
+    "value": "गण"
+  },
+  "family": {
+    "policy": "translate",
+    "value": "कुल"
+  },
+  "genus": {
+    "policy": "translate",
+    "value": "वंश"
+  },
+  "least concern": {
+    "policy": "translate",
+    "value": "संकटमुक्त"
+  },
+  "endangered": {
+    "policy": "translate",
+    "value": "संकटग्रस्त"
+  },
+  "vulnerable": {
+    "policy": "translate",
+    "value": "असुरक्षित"
+  },
+  "neem": {
+    "policy": "translate",
+    "value": "नीम"
+  },
+  "mango": {
+    "policy": "translate",
+    "value": "आम"
+  },
+  "cell": {
+    "policy": "translate",
+    "value": "कोशिका"
+  },
+  "atom": {
+    "policy": "translate",
+    "value": "परमाणु"
+  },
+  "molecule": {
+    "policy": "translate",
+    "value": "अणु"
+  },
+  "dna": {
+    "policy": "transliterate"
+  },
+  "photon": {
+    "policy": "transliterate"
+  },
+  "water": {
+    "policy": "translate",
+    "value": "पानी"
+  },
+  "azadirachta indica": {
+    "policy": "keep"
+  },
+  "mangifera indica": {
+    "policy": "keep"
+  },
+  "wikidata item": {
+    "policy": "translate",
+    "value": "विकिडेटा वस्तु"
+  },
+  "mesh id": {
+    "policy": "translate",
+    "value": "MeSH पहचान"
+  },
+  "pubchem cas lookup": {
+    "policy": "translate",
+    "value": "PubChem CAS खोज"
+  }
+}

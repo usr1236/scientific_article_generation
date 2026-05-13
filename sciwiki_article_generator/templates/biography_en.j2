@@ -1,0 +1,65 @@
+{# Biography article - English. Self-contained infobox. #}
+
+{%- macro listify(v) -%}
+{%- if v is string -%}{{ v }}{%- elif v -%}{{ v|join(', ') }}{%- endif -%}
+{%- endmacro -%}
+
+{%- macro infobox(rec) -%}
+{| class="infobox biography" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+{{ rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+{% if rec.dob %}|-
+| '''Born''' || {{ rec.dob }}{% if rec.birthPlaceLabel %}<br/>{{ rec.birthPlaceLabel }}{% endif %}
+{% endif %}
+{% if rec.dod %}|-
+| '''Died''' || {{ rec.dod }}
+{% endif %}
+{% if rec.citizenshipLabel %}|-
+| '''Nationality''' || {{ listify(rec.citizenshipLabel) }}
+{% endif %}
+{% if rec.occupationLabel %}|-
+| '''Occupation''' || {{ listify(rec.occupationLabel) }}
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set occ = listify(rec.occupationLabel) %}
+{% set openers = [
+    "'''" ~ rec.itemLabel ~ "'''" ~ (" (born " ~ rec.dob ~ ")" if rec.dob else "") ~ " is " ~ ("a " ~ occ if occ else "a notable individual"),
+    "'''" ~ rec.itemLabel ~ "''' is " ~ ("a " ~ occ if occ else "a documented public figure"),
+    "'''" ~ rec.itemLabel ~ "''', " ~ ("a " ~ occ if occ else "a recognised personality") ~ ", is documented in scientific records"
+] %}
+{{ random_choice(openers) }}{% if rec.citizenshipLabel %} of {{ listify(rec.citizenshipLabel) }} origin{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== Life and work ==
+{% if rec.dob and rec.birthPlaceLabel %}{{ rec.itemLabel }} was born on {{ rec.dob }} in {{ rec.birthPlaceLabel }}.
+{% elif rec.dob %}{{ rec.itemLabel }} was born on {{ rec.dob }}.
+{% elif rec.birthPlaceLabel %}{{ rec.itemLabel }} was born in {{ rec.birthPlaceLabel }}.
+{% endif %}
+{% if rec.dod %}They died on {{ rec.dod }}.
+{% endif %}
+{% if rec.occupationLabel %}Their documented occupations include {{ listify(rec.occupationLabel) }}.
+{% endif %}
+
+== Recognition ==
+{% if rec.awardLabel %}
+{% for a in (rec.awardLabel if rec.awardLabel is not string else [rec.awardLabel]) %}* {{ a }}
+{% endfor %}
+{% else %}
+No award data is currently available in the source.
+{% endif %}
+
+== References ==
+{{ reflist_template() }}
+
+[[Category:Biographical articles]]

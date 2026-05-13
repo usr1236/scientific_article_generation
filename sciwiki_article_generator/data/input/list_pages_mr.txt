@@ -1,0 +1,20 @@
+# Marathi Wikipedia list pages. Use these when SOURCE_LANG="mr"
+# and TARGET_LANG="mr" (source-first routing pulls these natively
+# without translation).
+
+# Set in config/flags.py:
+#   SOURCE_LANG = "mr"
+#   TARGET_LANG = "mr"
+#   SCIWIKI_ROUTING = "source_first"
+#   USE_TRANSLATION = False
+#   USE_TRANSLITERATION = False
+
+# Some real Marathi list pages (replace/extend as needed):
+# https://mr.wikipedia.org/wiki/यादी:भारतातील_उभयचर_प्राणी
+# https://mr.wikipedia.org/wiki/यादी:भारतातील_सरपटणारे_प्राणी
+# https://mr.wikipedia.org/wiki/यादी:भारतातील_पक्षी
+# https://mr.wikipedia.org/wiki/यादी:भारतातील_सस्तन_प्राणी
+
+# Note: Marathi list pages on mr.wikipedia are relatively few. For
+# higher coverage you may need to combine source-first with English
+# fallback (set SCIWIKI_FALLBACK_TO_ENGLISH=True).

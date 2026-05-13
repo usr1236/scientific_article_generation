@@ -1,0 +1,12 @@
+# Gujarati Wikipedia list pages. Use these when SOURCE_LANG="gu"
+# and TARGET_LANG="gu" (source-first routing pulls these natively).
+
+# Set in config/flags.py:
+#   SOURCE_LANG = "gu"
+#   TARGET_LANG = "gu"
+#   SCIWIKI_ROUTING = "source_first"
+#   USE_TRANSLATION = False
+
+# Real Gujarati list page examples (replace/extend as needed):
+# https://gu.wikipedia.org/wiki/યાદી:ગુજરાતના_પ્રાણીઓ
+# https://gu.wikipedia.org/wiki/યાદી:ભારતના_પક્ષીઓ

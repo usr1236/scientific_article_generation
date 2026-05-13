@@ -1,0 +1,54 @@
+{# Astronomy article - Telugu. Self-contained infobox. #}
+
+{%- macro infobox(rec) -%}
+{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#000;color:#fff" |
+{{ rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | పరిశీలన
+{% if rec.constellationLabel %}|-
+| '''నక్షత్ర మండలం''' || {{ rec.constellationLabel }}
+{% endif %}
+{% if rec.apparentMagnitude %}|-
+| '''దృశ్య కాంతి''' || {{ rec.apparentMagnitude }}
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | ఖగోళశాస్త్రం
+{% if rec.distance %}|-
+| '''దూరం''' || {{ rec.distance }}
+{% endif %}
+{% if rec.spectralTypeLabel %}|-
+| '''వర్ణపట రకం''' || {{ rec.spectralTypeLabel }}
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    "'''" ~ rec.itemLabel ~ "''' అనేది ఒక నక్షత్రం",
+    "'''" ~ rec.itemLabel ~ "''' ఒక ఖగోళ వస్తువు",
+    "'''" ~ rec.itemLabel ~ "''' ఒక తారా"
+] %}
+{{ random_choice(openers) }}{% if rec.constellationLabel %}, ఇది {{ rec.constellationLabel }} నక్షత్ర మండలంలో ఉంది{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== పరిశీలన ==
+{% if rec.apparentMagnitude %}* '''దృశ్య కాంతి''': {{ rec.apparentMagnitude }}
+{% endif %}
+{% if rec.distance %}* '''దూరం''': {{ rec.distance }}
+{% endif %}
+{% if rec.spectralTypeLabel %}* '''వర్ణపట రకం''': {{ rec.spectralTypeLabel }}
+{% endif %}
+
+== మూలాలు ==
+{{ reflist_template() }}
+
+[[వర్గం:నక్షత్రాలు]]

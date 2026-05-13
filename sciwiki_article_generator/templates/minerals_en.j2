@@ -1,0 +1,59 @@
+{# Mineral article - English. Self-contained infobox. #}
+
+{%- macro infobox(rec) -%}
+{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#cee0f2" |
+{{ rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | General
+{% if rec.formula %}|-
+| '''Chemical formula''' || {{ rec.formula }}
+{% endif %}
+{% if rec.crystalSystemLabel %}|-
+| '''Crystal system''' || {{ rec.crystalSystemLabel }}
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Physical properties
+{% if rec.hardness %}|-
+| '''Mohs hardness''' || {{ rec.hardness }}
+{% endif %}
+{% if rec.density %}|-
+| '''Density''' || {{ rec.density }}
+{% endif %}
+{% if rec.colorLabel %}|-
+| '''Color''' || {{ rec.colorLabel }}
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    "'''" ~ rec.itemLabel ~ "''' is a mineral",
+    "'''" ~ rec.itemLabel ~ "''' is a naturally occurring inorganic substance",
+    "'''" ~ rec.itemLabel ~ "''' is a recognised mineral species"
+] %}
+{{ random_choice(openers) }}{% if rec.formula %} with chemical composition '''{{ rec.formula }}'''{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== Properties ==
+{% if rec.crystalSystemLabel %}* '''Crystal system''': {{ rec.crystalSystemLabel }}
+{% endif %}
+{% if rec.hardness %}* '''Mohs hardness''': {{ rec.hardness }}
+{% endif %}
+{% if rec.density %}* '''Density''': {{ rec.density }}
+{% endif %}
+{% if rec.colorLabel %}* '''Color''': {{ rec.colorLabel }}
+{% endif %}
+
+== References ==
+{{ reflist_template() }}
+
+[[Category:Minerals]]

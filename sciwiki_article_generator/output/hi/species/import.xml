@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" version="0.11" xml:lang="hi">
+  <siteinfo>
+    <sitename>UnifiedArticlePipeline</sitename>
+    <generator>UnifiedArticlePipeline 1.0</generator>
+    <case>first-letter</case>
+  </siteinfo>
+  <page>
+    <title>Azadirachta indica</title>
+    <ns>0</ns>
+    <id>60000</id>
+    <revision>
+      <id>60001</id>
+      <timestamp>2026-05-13T11:25:03Z</timestamp>
+      <contributor><username>UnifiedArticlePipeline</username><id>0</id></contributor>
+      <comment>Automated article creation</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">The genus Cystopsis, belonging to the family Rhamnaceae, is found in the order Rosales. It consists of flowering plants that are distributed primarily in the regions of the Americas. Species within this genus are characterized by their unique floral structures and growth habits, which align with the ecological adaptations of various environments. The classification of Cystopsis contributes to the understanding of the diverse evolutionary relationships among plants within the Rosales order. The natural history and taxonomy of Cystopsis provide valuable insights into the dynamics of plant biodiversity and the ecological significance of its species.
+|-
+''Azadirachta indica'', commonly known as the neem tree, is a fast-growing, evergreen tree that is indigenous to the Indian subcontinent. It typically reaches a height of 15 to 20 meters and features a dense, rounded crown. The leaves of the tree are pinnate and can grow up to 20 centimeters long, with a glossy appearance and a strong odor. The flowers are small, white to yellowish in color and are borne in clusters, while the fruit is a fleshy drupe containing a single seed. Neem trees thrive in tropical and subtropical regions and are highly valued for their various medicinal properties. Historically, different parts of the tree have been used in traditional medicine for their antibacterial, antifungal, and antimalarial properties. In addition to its medicinal uses, ''Azadirachta indica'' is recognized for its role in agriculture as a natural pesticide, and its oil is often extracted and utilized for various industrial applications. The tree is also significant in cultural practices across many communities, serving as a symbol of health and longevity.
+|-
+| colspan="2" style="text-align:center" | [[File:Neem (Azadirachta indica) in Hyderabad W IMG 6976.jpg|240px]]
+|-
+The conservation status of various species is critical for understanding their population trends and ecological needs. Many species are currently facing threats due to habitat loss, climate change, and pollution. Organizations and researchers monitor these changes to develop strategies for their protection and recovery. The International Union for Conservation of Nature (IUCN) provides assessments that categorize species based on their risk of extinction, guiding conservation efforts worldwide. Conservation statuses often reflect a species' ability to adapt to changing environments and the effectiveness of conservation initiatives implemented to protect them.
+|-
+| colspan="2" style="text-align:center" | '''Least Concern''' (LC)&lt;br/&gt;&lt;small&gt;IUCN Red List&lt;/small&gt;
+|-
+The scientific classification of organisms is an essential aspect of biological classification, which organizes living entities into a hierarchical structure based on shared characteristics. This system employs a two-part naming convention known as binomial nomenclature, developed by Carl Linnaeus, where each species is identified by its genus and species names. For example, the domestic cat is classified as Felis catus, while the common house mouse is identified as Mus musculus. This classification system not only facilitates the identification and study of species but also reflects evolutionary relationships among organisms, providing insights into their biodiversity and ecological roles. The hierarchical levels of classification, from the highest rank of domain down to species, include domain, kingdom, phylum, class, order, family, genus, and species, each representing increasingly specific groupings of organisms. Recognizing and understanding these classifications is crucial for the study of biology, ecology, conservation, and related fields.
+|-
+| '''Kingdom:''' || ''Plantae''
+|-
+| '''Phylum:''' || ''Tracheophyta''
+|-
+| '''Class:''' || ''Magnoliopsida''
+|-
+| '''Order:''' || ''Sapindales''
+|-
+| '''Family:''' || ''Meliaceae''
+|-
+| '''Genus:''' || ''Azadirachta''
+|-
+The binomial name is a formal system of naming species, adhering to strict rules established by the International Code of Nomenclature. Each species is given a unique two-part name, with the first part indicating the genus to which the species belongs and the second part identifying the species itself. This nomenclature system facilitates clear communication among scientists and helps avoid confusion when discussing different organisms. The use of Latin names, such as *Homo sapiens* for humans and *Panthera leo* for lions, is a key feature of this taxonomy, reflecting a long-standing tradition in biological classification. Adoption of this naming convention has played a crucial role in the advancement of biological sciences, enabling accurate identification and classification of the vast diversity of life on Earth.
+|-
+| colspan="2" style="text-align:center" | '''''Azadirachta indica'''''
+|}
+
+Azadirachta indica, known by its scientific name Azadirachta indica, is a recognized taxon that belongs to the family Meliaceae. Its conservation status is listed as Least Concern on the IUCN Red List.
+
+== Taxonomy ==
+The classification outlined here is derived from the Global Biodiversity Information Facility (GBIF).
+
+* '''Kingdom''': ''Plantae''
+* '''Phylum''': ''Tracheophyta''
+* '''Class''': ''Magnoliopsida''
+* '''Order''': ''Sapindales''
+* '''Family''': ''Meliaceae''
+* '''Genus''': ''Azadirachta''
+
+
+== Conservation status ==
+The species is currently classified as '''Least Concern''' (LC) on the IUCN Red List.
+
+
+== References ==
+{{Reflist}}
+
+[[Category:Species]]
+[[Category:Meliaceae]]
+[[Category:Plantae]]
+</text>
+    </revision>
+  </page>
+</mediawiki>

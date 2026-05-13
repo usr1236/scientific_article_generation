@@ -1,0 +1,65 @@
+{# Biography - Telugu. Self-contained infobox. #}
+
+{%- macro listify(v) -%}
+{%- if v is string -%}{{ v }}{%- elif v -%}{{ v|join(', ') }}{%- endif -%}
+{%- endmacro -%}
+
+{%- macro infobox(rec) -%}
+{| class="infobox biography" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+{{ rec.itemLabel }}
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+{% if rec.dob %}|-
+| '''జననం''' || {{ rec.dob }}{% if rec.birthPlaceLabel %}<br/>{{ rec.birthPlaceLabel }}{% endif %}
+{% endif %}
+{% if rec.dod %}|-
+| '''మరణం''' || {{ rec.dod }}
+{% endif %}
+{% if rec.citizenshipLabel %}|-
+| '''జాతీయత''' || {{ listify(rec.citizenshipLabel) }}
+{% endif %}
+{% if rec.occupationLabel %}|-
+| '''వృత్తి''' || {{ listify(rec.occupationLabel) }}
+{% endif %}
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set occ = listify(rec.occupationLabel) %}
+{% set openers = [
+    "'''" ~ rec.itemLabel ~ "''' ఒక " ~ (occ ~ "." if occ else "ప్రముఖ వ్యక్తి."),
+    "'''" ~ rec.itemLabel ~ "''' ఒక గుర్తింపు పొందిన " ~ (occ if occ else "ప్రజా వ్యక్తి") ~ ".",
+    "'''" ~ rec.itemLabel ~ "''' గా పేరుగాంచిన ఈ వ్యక్తి " ~ (occ if occ else "ప్రముఖ వ్యక్తులలో") ~ " ఒకరు."
+] %}
+{{ random_choice(openers) }}{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== జీవితం, వృత్తి ==
+{% if rec.dob and rec.birthPlaceLabel %}{{ rec.itemLabel }} {{ rec.dob }} నాడు {{ rec.birthPlaceLabel }} లో జన్మించారు.
+{% elif rec.dob %}{{ rec.itemLabel }} {{ rec.dob }} నాడు జన్మించారు.
+{% elif rec.birthPlaceLabel %}{{ rec.itemLabel }} {{ rec.birthPlaceLabel }} లో జన్మించారు.
+{% endif %}
+{% if rec.dod %}{{ rec.dod }} నాడు మరణించారు.
+{% endif %}
+{% if rec.occupationLabel %}వీరి వృత్తులు: {{ listify(rec.occupationLabel) }}.
+{% endif %}
+
+== గుర్తింపులు ==
+{% if rec.awardLabel %}
+{% for a in (rec.awardLabel if rec.awardLabel is not string else [rec.awardLabel]) %}* {{ a }}
+{% endfor %}
+{% else %}
+ప్రస్తుతం పురస్కారాల సమాచారం అందుబాటులో లేదు.
+{% endif %}
+
+== మూలాలు ==
+{{ reflist_template() }}
+
+[[వర్గం:జీవిత చరిత్రలు]]

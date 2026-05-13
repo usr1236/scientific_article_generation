@@ -1,0 +1,110 @@
+{# ====================================================================
+   SPECIES ARTICLE TEMPLATE - ENGLISH
+   Self-contained: no {{Speciesbox}}, no {{Taxonomy/...}}, no Lua.
+   Uses a plain wikitable infobox that renders on any MediaWiki
+   install without imported templates.
+   ==================================================================== #}
+
+{%- macro infobox(rec) -%}
+{| class="infobox biota" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#90EE90" |
+''{{ rec.itemLabel }}''
+{% if rec.image %}|-
+| colspan="2" style="text-align:center" | [[File:{{ rec.image }}|240px]]
+{% endif %}
+{% if rec.iucn_label_en %}|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Conservation status
+|-
+| colspan="2" style="text-align:center" | '''{{ rec.iucn_label_en }}''' ({{ rec.iucn_code }})<br/><small>IUCN Red List</small>
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Scientific classification
+{% if rec.gbif_kingdom %}|-
+| '''Kingdom:''' || ''{{ rec.gbif_kingdom }}''
+{% endif %}
+{% if rec.gbif_phylum %}|-
+| '''Phylum:''' || ''{{ rec.gbif_phylum }}''
+{% endif %}
+{% if rec.gbif_class %}|-
+| '''Class:''' || ''{{ rec.gbif_class }}''
+{% endif %}
+{% if rec.gbif_order %}|-
+| '''Order:''' || ''{{ rec.gbif_order }}''
+{% endif %}
+{% if rec.gbif_family %}|-
+| '''Family:''' || ''{{ rec.gbif_family }}''
+{% endif %}
+{% if rec.gbif_genus %}|-
+| '''Genus:''' || ''{{ rec.gbif_genus }}''
+{% endif %}
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | Binomial name
+|-
+| colspan="2" style="text-align:center" | '''''{{ rec.taxonName or rec.itemLabel }}'''''
+|}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    "'''" ~ rec.itemLabel ~ "''' is a species" ~ (" of " ~ rec.parentTaxonLabel if rec.parentTaxonLabel else ""),
+    "'''" ~ rec.itemLabel ~ "''', known scientifically as ''" ~ (rec.taxonName or rec.itemLabel) ~ "''",
+    "'''" ~ rec.itemLabel ~ "''' (''" ~ (rec.taxonName or rec.itemLabel) ~ "'') is a recognised taxon"
+] %}
+{{ random_choice(openers) }}{% if rec.nativeName %}, commonly called the {{ rec.nativeName }}{% endif %}.{{ wikidata_ref(rec) }}
+{% if rec.gbif_family %}It belongs to the family {{ rec.gbif_family }}.{{ gbif_ref(rec) }}{% endif %}
+{% if rec.iucn_label_en %}Its conservation status is listed as '''{{ rec.iucn_label_en }}''' on the IUCN Red List.{% endif %}
+{%- endmacro -%}
+
+{%- macro taxonomy(rec) -%}
+== Taxonomy ==
+{% set t = [] %}
+{% if rec.gbif_kingdom %}{% set _ = t.append(("Kingdom", rec.gbif_kingdom)) %}{% endif %}
+{% if rec.gbif_phylum %}{% set _ = t.append(("Phylum", rec.gbif_phylum)) %}{% endif %}
+{% if rec.gbif_class %}{% set _ = t.append(("Class", rec.gbif_class)) %}{% endif %}
+{% if rec.gbif_order %}{% set _ = t.append(("Order", rec.gbif_order)) %}{% endif %}
+{% if rec.gbif_family %}{% set _ = t.append(("Family", rec.gbif_family)) %}{% endif %}
+{% if rec.gbif_genus %}{% set _ = t.append(("Genus", rec.gbif_genus)) %}{% endif %}
+{% if t %}
+The following classification is based on the Global Biodiversity Information Facility (GBIF).{{ gbif_ref(rec) }}
+
+{% for rank, name in t %}* '''{{ rank }}''': ''{{ name }}''
+{% endfor %}
+{% else %}
+Detailed taxonomic information is not available in the source databases.
+{% endif %}
+{%- endmacro -%}
+
+{%- macro conservation(rec) -%}
+{% if rec.iucn_label_en %}
+== Conservation status ==
+{% set phrases = [
+    "The species is currently classified as '''" ~ rec.iucn_label_en ~ "''' (" ~ rec.iucn_code ~ ") on the IUCN Red List.",
+    "Conservation assessments place this species in the IUCN category '''" ~ rec.iucn_label_en ~ "''' (" ~ rec.iucn_code ~ ").",
+    "It carries an IUCN Red List status of '''" ~ rec.iucn_label_en ~ "''' (" ~ rec.iucn_code ~ ")."
+] %}
+{{ random_choice(phrases) }}
+{% endif %}
+{%- endmacro -%}
+
+{%- macro references(rec) -%}
+== References ==
+{{ reflist_template() }}
+{%- endmacro -%}
+
+{# ===== Article body ===== #}
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+{{ taxonomy(rec) }}
+
+{{ conservation(rec) }}
+
+{{ references(rec) }}
+
+[[Category:Species]]
+{% if rec.gbif_family %}[[Category:{{ rec.gbif_family }}]]
+{% endif %}
+{% if rec.gbif_kingdom %}[[Category:{{ rec.gbif_kingdom }}]]
+{% endif %}

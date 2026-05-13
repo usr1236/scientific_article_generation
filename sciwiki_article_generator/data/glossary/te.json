@@ -1,0 +1,110 @@
+{
+  "species": {
+    "policy": "translate",
+    "value": "జాతి"
+  },
+  "kingdom": {
+    "policy": "translate",
+    "value": "రాజ్యం"
+  },
+  "phylum": {
+    "policy": "translate",
+    "value": "వర్గం"
+  },
+  "class": {
+    "policy": "translate",
+    "value": "తరగతి"
+  },
+  "order": {
+    "policy": "translate",
+    "value": "క్రమం"
+  },
+  "family": {
+    "policy": "translate",
+    "value": "కుటుంబం"
+  },
+  "genus": {
+    "policy": "translate",
+    "value": "ప్రజాతి"
+  },
+  "least concern": {
+    "policy": "translate",
+    "value": "అల్ప ఆందోళన"
+  },
+  "endangered": {
+    "policy": "translate",
+    "value": "అంతరించే ప్రమాదం"
+  },
+  "vulnerable": {
+    "policy": "translate",
+    "value": "హాని కలిగే"
+  },
+  "data deficient": {
+    "policy": "translate",
+    "value": "సమాచారం లోపించిన"
+  },
+  "neem": {
+    "policy": "transliterate"
+  },
+  "mango": {
+    "policy": "translate",
+    "value": "మామిడి"
+  },
+  "sacred fig": {
+    "policy": "translate",
+    "value": "రావి"
+  },
+  "cell": {
+    "policy": "translate",
+    "value": "కణం"
+  },
+  "atom": {
+    "policy": "translate",
+    "value": "పరమాణువు"
+  },
+  "molecule": {
+    "policy": "translate",
+    "value": "అణువు"
+  },
+  "dna": {
+    "policy": "transliterate"
+  },
+  "rna": {
+    "policy": "transliterate"
+  },
+  "photon": {
+    "policy": "transliterate"
+  },
+  "enzyme": {
+    "policy": "translate",
+    "value": "ఎంజైమ్"
+  },
+  "water": {
+    "policy": "translate",
+    "value": "నీరు"
+  },
+  "azadirachta indica": {
+    "policy": "keep"
+  },
+  "mangifera indica": {
+    "policy": "keep"
+  },
+  "ficus religiosa": {
+    "policy": "keep"
+  },
+  "h2o": {
+    "policy": "keep"
+  },
+  "wikidata item": {
+    "policy": "translate",
+    "value": "వికీడేటా అంశం"
+  },
+  "mesh id": {
+    "policy": "translate",
+    "value": "MeSH గుర్తింపు"
+  },
+  "pubchem cas lookup": {
+    "policy": "translate",
+    "value": "PubChem CAS శోధన"
+  }
+}

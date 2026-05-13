@@ -1,0 +1,36 @@
+{# Astronomy article - i18n mode #}
+{%- macro infobox(rec) -%}
+{{ '{{Infobox star' }}
+| name          = {{ rec.itemLabel }}
+{% if rec.constellationLabel %}| constellation = {{ rec.constellationLabel }}{% endif %}
+{% if rec.distance %}| dist_ly       = {{ rec.distance }}{% endif %}
+{% if rec.apparentMagnitude %}| appmag_v      = {{ rec.apparentMagnitude }}{% endif %}
+{% if rec.spectralTypeLabel %}| spectral_type = {{ rec.spectralTypeLabel }}{% endif %}
+{{ '}}' }}
+{%- endmacro -%}
+
+{%- macro lead(rec) -%}
+{% set openers = [
+    _("'''%(name)s''' is a star") % {"name": rec.itemLabel},
+    _("'''%(name)s''' is an astronomical object") % {"name": rec.itemLabel},
+    _("'''%(name)s''' is a stellar object") % {"name": rec.itemLabel}
+] %}
+{{ random_choice(openers) }}{% if rec.constellationLabel %}{{ _(" located in the constellation %(c)s") % {"c": rec.constellationLabel} }}{% endif %}.{{ wikidata_ref(rec) }}
+{%- endmacro -%}
+
+{{ infobox(rec) }}
+
+{{ lead(rec) }}
+
+== {% trans %}Observation{% endtrans %} ==
+{% if rec.apparentMagnitude %}* {{ _("Apparent magnitude") }}: {{ rec.apparentMagnitude }}
+{% endif %}
+{% if rec.distance %}* {{ _("Distance") }}: {{ rec.distance }}
+{% endif %}
+{% if rec.spectralTypeLabel %}* {{ _("Spectral type") }}: {{ rec.spectralTypeLabel }}
+{% endif %}
+
+== {% trans %}References{% endtrans %} ==
+{{ reflist_template() }}
+
+[[{{ _("Category") }}:{{ _("Stars") }}]]

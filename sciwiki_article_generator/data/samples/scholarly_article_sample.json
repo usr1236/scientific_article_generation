@@ -1,0 +1,14 @@
+[
+  {
+    "item":             "http://www.wikidata.org/entity/Q1234567",
+    "itemLabel":        "Molecular Structure of Nucleic Acids",
+    "title":            "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+    "authorLabel":      ["James Watson", "Francis Crick"],
+    "publishedInLabel": "Nature",
+    "publicationDate":  "1953-04-25",
+    "doi":              "10.1038/171737a0",
+    "mainSubjectLabel": ["DNA structure", "double helix"],
+    "abstract":         "We wish to suggest a structure for the salt of deoxyribose nucleic acid (D.N.A.). This structure has novel features which are of considerable biological interest.",
+    "citation_count":   16000
+  }
+]

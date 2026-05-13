@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" version="0.11" xml:lang="hi">
+  <siteinfo>
+    <sitename>UnifiedArticlePipeline</sitename>
+    <generator>UnifiedArticlePipeline 1.0</generator>
+    <case>first-letter</case>
+  </siteinfo>
+  <page>
+    <title>पानी</title>
+    <ns>0</ns>
+    <id>60000</id>
+    <revision>
+      <id>60001</id>
+      <timestamp>2026-05-13T12:19:27Z</timestamp>
+      <contributor><username>UnifiedArticlePipeline</username><id>0</id></contributor>
+      <comment>Automated article creation</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">
+{| class="infobox" style="width:22em;text-align:left;font-size:88%"
+|-
+! colspan="2" style="text-align:center;font-size:125%;background:#ddd" |
+पानी
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | पहचानकर्ता
+|-
+| '''CAS संख्या''' || 7732-18-5&lt;ref name="pubchem"&gt;PubChem CAS lookup: [https://pubchem.ncbi.nlm.nih.gov/#query=7732-18-5 7732-18-5]&lt;/ref&gt;
+|-
+| '''InChI''' || &lt;code&gt;InChI=1S/H2O/h1H2&lt;/code&gt;
+|-
+| '''SMILES''' || &lt;code&gt;O&lt;/code&gt;
+|-
+! colspan="2" style="text-align:center;background:#cee0f2" | गुण
+|-
+| '''रासायनिक सूत्र''' || H₂O
+|-
+| '''मोलर द्रव्यमान''' || +18.02 g/mol
+|-
+| '''पिघलने का तापमान''' || +0.002519 °C
+|-
+| '''उबालने का तापमान''' || +99.9839 °C
+|}
+
+पानी एक रासायनिक यौगिक है जिसका आणविक सूत्र H₂O है, जो इसके दो हाइड्रोजन परमाणुओं और एक ऑक्सीजन परमाणु की संरचना को दर्शाता है। यह यौगिक पृथ्वी पर जीवन के लिए अत्यंत महत्वपूर्ण है, क्योंकि यह न केवल विभिन्न जैविक प्रक्रियाओं को समर्थन प्रदान करता है, बल्कि इसकी भौतिक एवं रासायनिक विशेषताओं के कारण यह कई प्रतिक्रियाओं में एक अभिकर्ता के रूप में कार्य करता है। इसका मोलर द्रव्यमान 18.02 g/mol है, जो पानी के अणुओं की द्रव्यमान की माप को व्यक्त करता है, और यह विशेषता विभिन्न रासायनिक प्रक्रियाओं और गर्मी के अंतरण में इसकी भूमिका को समझने में मदद करती है। पानी अपने अद्वितीय गुणों के परिणामस्वरूप न केवल जैविक जीवन के लिए आवश्यक है, बल्कि यह पर्यावरणीय चक्रों और भौतिक प्रक्रियाओं में भी एक केंद्रीय भूमिका निभाता है, जैसे कि जलवायु नियंत्रण और पारिस्थितिकी तंत्र के संतुलन में।
+== भौतिक गुणधर्म ==
+* '''पिघलने का बिंदु''': +0.002519 °C
+* '''उबालने का बिंदु''': +99.9839 °C
+* '''मोलर द्रव्यमान''': +18.02 g/mol
+== पहचानकर्ता ==
+* '''CAS संख्या''': 7732-18-5&lt;ref name="pubchem" /&gt;
+* '''InChI''': &lt;code&gt;InChI=1S/H2O/h1H2&lt;/code&gt;
+* '''SMILES''': &lt;code&gt;O&lt;/code&gt;
+== संदर्भ ==
+{{Reflist}}
+
+[[श्रेणी:रासायनिक यौगिक]]
+[[श्रेणी:SciWiki Articles]]
+[[श्रेणी:SciWiki Hindi Articles]]
+[[श्रेणी:SciWiki Hindi Chemical Articles]]
+</text>
+    </revision>
+  </page>
+</mediawiki>

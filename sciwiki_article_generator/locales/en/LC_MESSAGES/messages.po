@@ -1,0 +1,94 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+# Section headers
+msgid "Taxonomy"
+msgstr ""
+
+msgid "Conservation status"
+msgstr ""
+
+msgid "References"
+msgstr ""
+
+msgid "Physical properties"
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
+# Taxonomic ranks
+msgid "Kingdom"
+msgstr ""
+msgid "Phylum"
+msgstr ""
+msgid "Class"
+msgstr ""
+msgid "Order"
+msgstr ""
+msgid "Family"
+msgstr ""
+msgid "Genus"
+msgstr ""
+
+# Property labels
+msgid "Melting point"
+msgstr ""
+msgid "Boiling point"
+msgstr ""
+msgid "Molar mass"
+msgstr ""
+
+# Categories
+msgid "Species"
+msgstr ""
+msgid "Chemical compounds"
+msgstr ""
+
+# Lead variants (species)
+msgid "'''%(name)s''' is a species"
+msgstr ""
+msgid "'''%(name)s''', known scientifically as ''%(latin)s''"
+msgstr ""
+msgid "'''%(name)s'' (''%(latin)s'') is a recognised taxon"
+msgstr ""
+msgid "commonly called the %(common)s"
+msgstr ""
+msgid "It belongs to the family %(family)s."
+msgstr ""
+msgid "Its conservation status is listed as '''%(status)s'''."
+msgstr ""
+
+# Taxonomy section text
+msgid "The following classification is based on the Global Biodiversity Information Facility (GBIF):"
+msgstr ""
+msgid "Detailed taxonomic information is not available in the source databases."
+msgstr ""
+
+# Conservation status variants
+msgid "The species is currently classified as %(status)s."
+msgstr ""
+msgid "Conservation assessments place this species under the category %(status)s."
+msgstr ""
+msgid "It carries a conservation status of %(status)s."
+msgstr ""
+
+# References
+msgid "GBIF Backbone Taxonomy. Species page on GBIF"
+msgstr ""
+msgid "Wikidata item page"
+msgstr ""
+msgid "PubChem CAS lookup"
+msgstr ""
+
+# Chemicals
+msgid "'''%(name)s''' is a chemical compound"
+msgstr ""
+msgid "'''%(name)s''' is a substance"
+msgstr ""
+msgid " with the molecular formula '''%(formula)s'''"
+msgstr ""
+msgid " and a molar mass of %(mw)s g/mol"
+msgstr ""
