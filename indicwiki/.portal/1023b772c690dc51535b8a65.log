@@ -1,0 +1,79 @@
+Running: make.py --lang te --domain species --count 5 --enrich
+>>> 1/8  trait databases already present
+>>> 2/8  species records already built (14968 species)
+
+>>> 3/8  fetching Wikidata photos and IUCN status
+cache: 14769 species already looked up
+bulk SPARQL lookup for 201 names
+  bulk 150/201 -> 0 matched
+  bulk 201/201 -> 0 matched
+201 still unmatched after bulk
+  50/201
+  100/201
+  150/201
+  200/201
+  201/201
+
+201 had no English Wikipedia article — searching by name
+  search 50/201
+  search 100/201
+  search 150/201
+  search 200/201
+
+matched 14772/14968 species on Wikidata
+  with a photo        : 11727 (78%)
+  with IUCN status    : 13381 (89%)
+wrote /home/kashik/btp2/indicwiki_full/indicwiki/data/raw/animals.jsonl
+
+Set $wgUseInstantCommons = true in LocalSettings.php or the photos will
+not display — the files live on Commons, not on your wiki.
+
+>>> 4/8  selecting the 5 species with the most trait data
+      10 already generated — continuing from there
+      {'Mammalia': 3, 'Aves': 2}
+      with a photo: 5
+
+>>> 5/8  rendering 5 articles in te
+ID blocks for domain 'species'
+  te  Telugu            22000-36999   <--
+  hi  Hindi             52000-66999  
+  ta  Tamil             82000-84499  
+  bn  Bengali           87000-89499  
+  kn  Kannada           92000-94499  
+  gu  Gujarati          97000-99499  
+  mr  Marathi          102000-104499 
+  en  Simple English   107000-109499 
+
+loaded 5 records from /home/kashik/btp2/indicwiki_full/indicwiki/data/raw/te_0_5.jsonl
+
+  ! phrases/te.yaml status=MACHINE_DRAFT_NEEDS_REVIEW  localised≈100% — untranslated keys fall back to English
+  te: 5 articles + 0 category pages, ids 22027-22031, 1 xml file(s); rejected 0 short + 0 duplicate/already-done
+
+total 5 pages -> /home/kashik/btp2/indicwiki_full/indicwiki/output/te/batch3/
+
+pages checked        : 5 across 1 file(s)
+target script        : Telugu
+mean script purity   : 93%
+pages failing        : 0
+
+PASS — no script contamination and no untranslated bodies.
+Note: this proves the text is IN the language. It does not prove the text is
+CORRECT. Only a speaker can tell you that.
+>>> 6/8  language check PASSED
+
+>>> 7/8  1 import file(s) of up to 100 pages
+>>> 8/8  link lists written
+
+==============================================================
+  5 articles = 5 pages
+  in /home/kashik/btp2/indicwiki_full/indicwiki/output/te/batch3
+==============================================================
+
+Import each file at Special:Import, in order, Interwiki prefix BLANK:
+    te_batch_0001.xml
+
+Or with pywikibot:
+    python upload.py --xml "/home/kashik/btp2/indicwiki_full/indicwiki/output/te/batch3/te_batch_*.xml" --live
+
+Links:    /home/kashik/btp2/indicwiki_full/indicwiki/output/te/batch3/te_links.txt
+Manifest: /home/kashik/btp2/indicwiki_full/indicwiki/output/te/batch3/manifest_te.csv

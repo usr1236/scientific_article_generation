@@ -1,0 +1,9 @@
+<!-- Create at: Template:Reflist  on sandbox.indicwiki.org
+
+     Requires the Cite extension: wfLoadExtension( 'Cite' ); in LocalSettings.php.
+     Without Cite, every <ref> tag renders as literal text and all 85,000 articles
+     look broken at once. Check this before the first batch, not after. -->
+<div class="reflist" style="font-size:90%;"><references /></div><noinclude>
+Minimal Reflist for bulk-imported SciWiki articles. Lists every <nowiki><ref></nowiki>
+citation used in the page.
+</noinclude>

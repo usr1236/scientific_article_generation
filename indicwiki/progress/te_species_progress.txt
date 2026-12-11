@@ -1,0 +1,359 @@
+language=te
+domain=species
+base_id=22000
+block=22000-36999
+last_id=22177
+next_id=22178
+generated_count=120
+updated=2026-12-10
+---
+title	Ammospermophilus leucurus (తెలుగు)
+title	Andean Tinamou (తెలుగు)
+title	Antechinus stuartii (తెలుగు)
+title	Aplodontia rufa (తెలుగు)
+title	Barred Tinamou (తెలుగు)
+title	Bartlett's Tinamou (తెలుగు)
+title	Berlepsch's Tinamou (తెలుగు)
+title	Black Tinamou (తెలుగు)
+title	Black-capped Tinamou (తెలుగు)
+title	Brazilian Tinamou (తెలుగు)
+title	Brown Tinamou (తెలుగు)
+title	Brushland Tinamou (తెలుగు)
+title	Caluromys philander (తెలుగు)
+title	Castor canadensis (తెలుగు)
+title	Category:Aplodontiidae
+title	Category:Apterygidae
+title	Category:Apterygiformes
+title	Category:Castoridae
+title	Category:Casuariidae
+title	Category:Casuariiformes
+title	Category:Cercopithecidae
+title	Category:Cracidae
+title	Category:Cricetidae
+title	Category:Dasyuridae
+title	Category:Dasyuromorphia
+title	Category:Daubentoniidae
+title	Category:Didelphidae
+title	Category:Didelphimorphia
+title	Category:Dipodidae
+title	Category:Diprotodontia
+title	Category:Dromaiidae
+title	Category:Galliformes
+title	Category:Geomyidae
+title	Category:Gliridae
+title	Category:Heteromyidae
+title	Category:Hyracoidea
+title	Category:Indriidae
+title	Category:Lemuridae
+title	Category:Lepilemuridae
+title	Category:Macropodidae
+title	Category:Myrmecophagidae
+title	Category:Peramelemorphia
+title	Category:Peramelidae
+title	Category:Petauridae
+title	Category:Phalangeridae
+title	Category:Phascolarctidae
+title	Category:Pilosa
+title	Category:Primates
+title	Category:Procaviidae
+title	Category:Rheidae
+title	Category:Rheiformes
+title	Category:Rodentia
+title	Category:Scandentia
+title	Category:SciWiki Articles
+title	Category:Sciuridae
+title	Category:Struthionidae
+title	Category:Struthioniformes
+title	Category:Tarsipedidae
+title	Category:Tinamidae
+title	Category:Tinamiformes
+title	Category:Tupaiidae
+title	Category:క్షీరదాలు
+title	Category:తక్కువ ఆందోళన కలిగిన జాతులు
+title	Category:తీవ్ర ప్రమాదంలో ఉన్న జాతులు
+title	Category:పక్షులు
+title	Category:ప్రమాదంలో ఉన్న జాతులు
+title	Category:ప్రమాదానికి చేరువలో ఉన్న జాతులు
+title	Category:హానికి గురయ్యే జాతులు
+title	Chaco Nothura (తెలుగు)
+title	Chilean Tinamou (తెలుగు)
+title	Choco Tinamou (తెలుగు)
+title	Cinereous Tinamou (తెలుగు)
+title	Curve-billed Tinamou (తెలుగు)
+title	Cynomys ludovicianus (తెలుగు)
+title	Darwin's Nothura (తెలుగు)
+title	Dasyurus geoffroii (తెలుగు)
+title	Dasyurus maculatus (తెలుగు)
+title	Dasyurus viverrinus (తెలుగు)
+title	Daubentonia madagascariensis (తెలుగు)
+title	Didelphis albiventris (తెలుగు)
+title	Didelphis marsupialis (తెలుగు)
+title	Didelphis virginiana (తెలుగు)
+title	Dipodomys spectabilis (తెలుగు)
+title	Dwarf Cassowary (తెలుగు)
+title	Dwarf Tinamou (తెలుగు)
+title	Elegant Crested-tinamou (తెలుగు)
+title	Emu (ఈము)
+title	Eulemur macaco (తెలుగు)
+title	Eulemur mongoz (తెలుగు)
+title	Glaucomys sabrinus (తెలుగు)
+title	Glaucomys volans (తెలుగు)
+title	Glis glis (తెలుగు)
+title	Great Spotted Kiwi (తెలుగు)
+title	Great Tinamou (తెలుగు)
+title	Greater Rhea (తెలుగు)
+title	Grey Tinamou (తెలుగు)
+title	Grey-headed Chachalaca (తెలుగు)
+title	Grey-legged Tinamou (తెలుగు)
+title	Gymnobelideus leadbeateri (తెలుగు)
+title	Highland Tinamou (తెలుగు)
+title	Hooded Tinamou (తెలుగు)
+title	Isoodon macrourus (తెలుగు)
+title	Isoodon obesulus (తెలుగు)
+title	Lemur catta (తెలుగు)
+title	Lepilemur leucopus (తెలుగు)
+title	Lepilemur mustelinus (తెలుగు)
+title	Lesser Nothura (తెలుగు)
+title	Lesser Rhea (తెలుగు)
+title	Little Spotted Kiwi (తెలుగు)
+title	Little Tinamou (తెలుగు)
+title	Macaca fuscata (తెలుగు)
+title	Macropus fuliginosus (తెలుగు)
+title	Macropus giganteus (తెలుగు)
+title	Macropus rufogriseus (తెలుగు)
+title	Marmosa robinsoni (తెలుగు)
+title	Marmota flaviventris (తెలుగు)
+title	Marmota monax (తెలుగు)
+title	Microtus oregoni (తెలుగు)
+title	Microtus pinetorum (తెలుగు)
+title	Myodes glareolus (తెలుగు)
+title	Myrmecophaga tridactyla (తెలుగు)
+title	Napaeozapus insignis (తెలుగు)
+title	Neotoma albigula (తెలుగు)
+title	Northern Cassowary (తెలుగు)
+title	Onychomys torridus (తెలుగు)
+title	Ornate Tinamou (తెలుగు)
+title	Ostrich (నిప్పుకోడి)
+title	Otospermophilus beecheyi (తెలుగు)
+title	Pale-browed Tinamou (తెలుగు)
+title	Patagonian Tinamou (తెలుగు)
+title	Perameles gunnii (తెలుగు)
+title	Perognathus flavus (తెలుగు)
+title	Perognathus parvus (తెలుగు)
+title	Petaurus breviceps (తెలుగు)
+title	Phascolarctos cinereus (కోలా)
+title	Plain Chachalaca (తెలుగు)
+title	Procavia capensis (తెలుగు)
+title	Propithecus verreauxi (తెలుగు)
+title	Puna Tinamou (తెలుగు)
+title	Quebracho Crested-tinamou (తెలుగు)
+title	Red-legged Tinamou (తెలుగు)
+title	Red-winged Tinamou (తెలుగు)
+title	Reithrodontomys megalotis (తెలుగు)
+title	Rusty Tinamou (తెలుగు)
+title	Sciurus carolinensis (తెలుగు)
+title	Sciurus vulgaris (తెలుగు)
+title	Slaty-breasted Tinamou (తెలుగు)
+title	Small-billed Tinamou (తెలుగు)
+title	Sminthopsis leucopus (తెలుగు)
+title	Solitary Tinamou (తెలుగు)
+title	Southern Brown Kiwi (తెలుగు)
+title	Southern Cassowary (తెలుగు)
+title	Spotted Nothura (తెలుగు)
+title	Taczanowski's Tinamou (తెలుగు)
+title	Tamias amoenus (తెలుగు)
+title	Tamias minimus (తెలుగు)
+title	Tamias townsendii (తెలుగు)
+title	Tamiasciurus hudsonicus (తెలుగు)
+title	Tarsipes rostratus (హనీ పొసమ్)
+title	Tataupa Tinamou (తెలుగు)
+title	Tawny-breasted Tinamou (తెలుగు)
+title	Tepui Tinamou (తెలుగు)
+title	Thicket Tinamou (తెలుగు)
+title	Thomomys bottae (తెలుగు)
+title	Trichosurus caninus (తెలుగు)
+title	Trichosurus vulpecula (తెలుగు)
+title	Tupaia glis (తెలుగు)
+title	Undulated Tinamou (తెలుగు)
+title	Variegated Tinamou (తెలుగు)
+title	Wallabia bicolor (తెలుగు)
+title	White-bellied Nothura (తెలుగు)
+title	White-throated Tinamou (తెలుగు)
+title	Yellow-legged Tinamou (తెలుగు)
+title	Zapus hudsonius (తెలుగు)
+title	ఈము
+title	నిప్పుకోడి
+category	Aplodontiidae
+category	Apterygidae
+category	Apterygiformes
+category	Castoridae
+category	Casuariidae
+category	Casuariiformes
+category	Cercopithecidae
+category	Cracidae
+category	Cricetidae
+category	Dasyuridae
+category	Dasyuromorphia
+category	Daubentoniidae
+category	Didelphidae
+category	Didelphimorphia
+category	Dipodidae
+category	Diprotodontia
+category	Dromaiidae
+category	Galliformes
+category	Geomyidae
+category	Gliridae
+category	Heteromyidae
+category	Hyracoidea
+category	Indriidae
+category	Lemuridae
+category	Lepilemuridae
+category	Macropodidae
+category	Myrmecophagidae
+category	Peramelemorphia
+category	Peramelidae
+category	Petauridae
+category	Phalangeridae
+category	Phascolarctidae
+category	Pilosa
+category	Primates
+category	Procaviidae
+category	Rheidae
+category	Rheiformes
+category	Rodentia
+category	Scandentia
+category	SciWiki Articles
+category	Sciuridae
+category	Struthionidae
+category	Struthioniformes
+category	Tarsipedidae
+category	Tinamidae
+category	Tinamiformes
+category	Tupaiidae
+category	క్షీరదాలు
+category	తక్కువ ఆందోళన కలిగిన జాతులు
+category	తీవ్ర ప్రమాదంలో ఉన్న జాతులు
+category	పక్షులు
+category	ప్రమాదంలో ఉన్న జాతులు
+category	ప్రమాదానికి చేరువలో ఉన్న జాతులు
+category	హానికి గురయ్యే జాతులు
+source	Q1017426
+source	Q1058507
+source	Q1067408
+source	Q1089078
+source	Q1094722
+source	Q1151428
+source	Q1262031
+source	Q1262693
+source	Q1264425
+source	Q1264439
+source	Q1265238
+source	Q1265542
+source	Q1266282
+source	Q1266435
+source	Q1267644
+source	Q1267803
+source	Q1268546
+source	Q1269697
+source	Q1270229
+source	Q1270445
+source	Q1271939
+source	Q1272591
+source	Q135415
+source	Q147128
+source	Q147267
+source	Q1497037
+source	Q17592
+source	Q1761443
+source	Q1761993
+source	Q1765289
+source	Q1765515
+source	Q1767932
+source	Q1768062
+source	Q1768984
+source	Q1769409
+source	Q1769990
+source	Q185385
+source	Q186778
+source	Q191781
+source	Q192044
+source	Q194151
+source	Q194186
+source	Q194252
+source	Q194272
+source	Q194331
+source	Q194440
+source	Q194516
+source	Q194526
+source	Q194663
+source	Q194685
+source	Q203033
+source	Q209519
+source	Q216580
+source	Q21727766
+source	Q221612
+source	Q244197
+source	Q247142
+source	Q248520
+source	Q249024
+source	Q251765
+source	Q270098
+source	Q277147
+source	Q301042
+source	Q305280
+source	Q323847
+source	Q326976
+source	Q36101
+source	Q375790
+source	Q388464
+source	Q428441
+source	Q4388
+source	Q468500
+source	Q503813
+source	Q510022
+source	Q510118
+source	Q531971
+source	Q543695
+source	Q55332
+source	Q581661
+source	Q586809
+source	Q602080
+source	Q609761
+source	Q667778
+source	Q723435
+source	Q730091
+source	Q732477
+source	Q733120
+source	Q733485
+source	Q735179
+source	Q742093
+source	Q747834
+source	Q748208
+source	Q752020
+source	Q765610
+source	Q772929
+source	Q790940
+source	Q793068
+source	Q793573
+source	Q81056
+source	Q834414
+source	Q838113
+source	Q843182
+source	Q843185
+source	Q843266
+source	Q847190
+source	Q849184
+source	Q852723
+source	Q856593
+source	Q860730
+source	Q870092
+source	Q870099
+source	Q913350
+source	Q913789
+source	Q916853
+source	Q93208
+source	Q933682
+source	Q935204
+source	Q956345
+source	Q971229
+source	Q998385

@@ -1,0 +1,31 @@
+lang: ta
+lang_name: Tamil
+inherit: en
+status: MACHINE_DRAFT_NEEDS_REVIEW
+section_titles:
+  description: விளக்கம்
+  habitat: எங்கு வாழ்கிறது
+  food: உணவு
+  reproduction: இனப்பெருக்கம்
+  conservation: பாதுகாப்பு
+  classification: வகைப்பாடு
+  references: மேற்கோள்கள்
+  other_websites: பிற இணையதளங்கள்
+terms:
+  ranks:
+    kingdom: திணை
+    phylum: தொகுதி
+    class: வகுப்பு
+    order: வரிசை
+    family: குடும்பம்
+    subfamily: துணைக்குடும்பம்
+    genus: பேரினம்
+    species: சிற்றினம்
+  authority: பெயரிட்டவர்
+  rank_header: நிலை
+  name_header: பெயர்
+  conservation_status: பாதுகாப்பு நிலை
+  binomial: இருசொற்பெயர்
+lead:
+- '''''''{{ name|cap }}'''''' என்பது {{ family or ''unknown family'' }} குடும்பத்தைச் சேர்ந்த ஒரு {{ group }} இனம் ஆகும்.{% if authority %} இதை முதலில் {{ authority }} விவரித்தார்.{% endif %}'
+- '''''''{{ name|cap }}'''''' ஒரு {{ group|indef }} ஆகும். இது {{ family or ''unknown family'' }} குடும்பத்தைச் சேர்ந்தது.{% if authority %} இந்த இனத்திற்கு {{ authority }} பெயரிட்டார்.{% endif %}'

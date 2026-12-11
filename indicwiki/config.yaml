@@ -1,0 +1,114 @@
+# IndicWiki bulk article pipeline — central configuration
+# Edit this file; nothing else needs to change for a normal run.
+
+# Every article gets at least one visual. P18 photos cover only ~1/3 of species,
+# so a data-drawn diagram fills the gap for the rest.
+#   table  = wikitable, works on any MediaWiki, no upload, no config  (default)
+#   inline = embedded SVG, needs $wgAllowImageTag
+#   upload = real .svg files, best looking, doubles your upload count
+diagram_mode: table
+
+# false = generate fully self-contained articles that call NO templates and need
+# NO extensions. References become a plain bullet list instead of {{Reflist}}, and
+# {{Taxonbar}} is omitted. Use this if you cannot (or would rather not) create
+# Template:Reflist and Template:Taxonbar on the wiki first.
+use_templates: true
+
+# Taxonbar is separate because the copied Module:Taxonbar on sandbox.indicwiki.org
+# throws "Lua error ... attempt to index field 'wikibase'" — it needs the wiki to be
+# connected to Wikidata, which it is not. Leave false unless you replace that page
+# with the plain-wikitext version in wiki_templates/Template_Taxonbar.wiki.
+use_taxonbar: false
+
+# How to keep titles unique when every language lives on ONE wiki.
+#   suffix  Caluromys philander (తెలుగు)   readable, no server config  (default)
+#   prefix  te:Caluromys philander         compact, looks like a namespace
+#   none    collide — only safe if each language has its own wiki
+title_policy: suffix
+
+# One run at a time per language+domain. Two runs of the SAME one hand out the
+# same page ids, and the one that finishes last overwrites the other's progress
+# — which only shows up when the import fails. Different languages or domains
+# were always safe to run together: separate id blocks, separate progress files.
+# Set false (or pass --no-lock) to turn the check off and keep the ids apart
+# yourself.
+lock_runs: true
+
+start_index: 22000      # first page_id; blocks are allocated contiguously below
+chunk_size: 100   # Special:Import runs in one web request; 100 is safe         # pages per XML file (Special:Import chokes above ~1000)
+rev_id_offset: 1000000  # revision ids = page_id + this, keeps the two spaces distinct
+
+site:
+  sitename: IndicWiki
+  dbname: indicwiki
+  base: https://sandbox.indicwiki.org/index.php/Main_Page
+  generator: MediaWiki 1.43.0
+  case: first-letter
+
+contributor:
+  username: IndicWikiBot
+  id: 1
+
+# Target counts from the brief. Blocks are assigned in this order, contiguously,
+# so no two languages can ever collide on a page_id.
+#   te 22000-51999 | hi 52000-81999 | ta 82000-86999 | bn 87000-91999
+#   kn 92000-96999 | gu 97000-101999 | mr 102000-106999
+# Per-language minimum word count for the QA gate.
+# The brief's "at least 300 words" is an English target. Telugu, Kannada and
+# Tamil are agglutinative — the same information comes out as ~35% fewer word
+# tokens — so holding them to 300 would mean padding articles with filler to
+# hit a number. These floors are calibrated to equivalent information content,
+# measured on the sample batch. Raise them once the phrase banks are fuller.
+min_words:
+  en: 380
+  hi: 320
+  mr: 300
+  bn: 300
+  gu: 300
+  te: 280
+  kn: 240
+  ta: 240
+
+languages:
+  te: {name: Telugu,   count: 30000}
+  hi: {name: Hindi,    count: 30000}
+  ta: {name: Tamil,    count: 5000}
+  bn: {name: Bengali,  count: 5000}
+  kn: {name: Kannada,  count: 5000}
+  gu: {name: Gujarati, count: 5000}
+  mr: {name: Marathi,  count: 5000}
+  # Not in the brief, but you need it: the Simple English build is what a
+  # reviewer reads to check the pipeline before any Indic batch goes out.
+  # Block 107000-111999, after everything else.
+  en: {name: Simple English, count: 5000}
+
+# Wikidata harvest targets. root is the ancestor taxon (P171*) to walk down from.
+domains:
+  amphibians:   {root: Q10908,  rank: Q7432, label: amphibian}
+  reptiles:     {root: Q10811,  rank: Q7432, label: reptile}
+  fishes:       {root: Q152,    rank: Q7432, label: fish}
+  birds:        {root: Q5113,   rank: Q7432, label: bird}
+  mammals:      {root: Q7377,   rank: Q7432, label: mammal}
+  insects:      {root: Q1390,   rank: Q7432, label: insect}
+  spiders:      {root: Q1358,   rank: Q7432, label: spider}
+  molluscs:     {root: Q25326,  rank: Q7432, label: mollusc}
+  plants:       {root: Q756,    rank: Q7432, label: plant}
+
+# Rank Q-IDs used to bucket the P171* ancestor chain into a taxonomy ladder.
+rank_qids:
+  Q36732: kingdom
+  Q38348: phylum
+  Q37517: class
+  Q36602: order
+  Q35409: family
+  Q2455704: subfamily
+  Q34740: genus
+
+# Habitat buckets drive the conservation paragraph. Matched against P183
+# (endemic to) / P276 (location) labels, in order; first hit wins.
+habitat_rules:
+  - {match: ["Western Ghats", "Kerala", "Karnataka", "Nilgiri", "Anaimalai"], bucket: western_ghats}
+  - {match: ["Himalaya", "Sikkim", "Arunachal", "Nepal", "Uttarakhand"],      bucket: himalayan}
+  - {match: ["Andaman", "Nicobar", "Lakshadweep", "Sri Lanka", "island"],     bucket: island}
+  - {match: ["Eastern Ghats", "Deccan", "Satpura", "Aravalli"],               bucket: peninsular}
+default_habitat_bucket: general

@@ -1,0 +1,500 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="te">
+  <siteinfo>
+    <sitename>IndicWiki</sitename>
+    <dbname>indicwiki</dbname>
+    <base>https://sandbox.indicwiki.org/index.php/Main_Page</base>
+    <generator>MediaWiki 1.43.0</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">Project</namespace>
+      <namespace key="5" case="first-letter">Project talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Dasyurus geoffroii (తెలుగు)</title>
+    <ns>0</ns>
+    <id>22027</id>
+    <revision>
+      <id>1022027</id>
+      <timestamp>2026-12-10T14:42:28Z</timestamp>
+      <contributor>
+        <username>IndicWikiBot</username>
+        <id>1</id>
+      </contributor>
+      <comment>Bot: article generated from Wikidata Q194252 (batch te-0001)</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="11642" xml:space="preserve">{| class="infobox biota" style="width:22em; float:right; clear:right; margin:0 0 1em 1em; border:1px solid #a2a9b1; background:#f8f9fa; padding:0; border-spacing:3px; font-size:90%; line-height:1.5;"
+! colspan="2" style="text-align:center; font-size:125%; background:#e3e9e3; border-bottom:1px solid #a2a9b1; padding:0.4em;" | Dasyurus geoffroii
+|-
+| colspan="2" style="text-align:center;" | [[File:Dasyurus%20geoffroii.jpg|250px]]
+|-
+! సంరక్షణ స్థితి
+| ప్రమాదానికి చేరువలో ఉన్న (NT)
+|-
+! కుటుంబం
+| [[:Category:Dasyuridae|Dasyuridae]]
+|-
+! ప్రజాతి
+| Dasyurus
+|-
+! ద్విపద నామం
+| ''Dasyurus geoffroii''
+|}
+
+'''Dasyurus geoffroii''' అనేది Dasyuridae కుటుంబానికి చెందిన ఒక క్షీరదం జాతి.&lt;ref name="col"&gt;[https://www.catalogueoflife.org/data/taxon/6CF7H Catalogue of Life]&lt;/ref&gt;
+
+== వివరణ ==
+పెద్ద జంతువు బరువు సుమారు 1 కిలోగ్రాములు ఉంటుంది.&lt;ref name="elton"&gt;Wilman, H. et al. (2014). EltonTraits 1.0: Species-level foraging attributes of the world's birds and mammals. Ecology 95:2027. [https://doi.org/10.1890/13-1917.1]&lt;/ref&gt;&lt;ref name="pantheria"&gt;Jones, K.E. et al. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant mammals. Ecology 90:2648. [https://doi.org/10.1890/08-1494.1]&lt;/ref&gt; క్షీరదాలకు వెంట్రుకలు ఉంటాయి. ఆడ జంతువులు తమ పిల్లలకు పాలు ఇస్తాయి. ఇవి వెచ్చని రక్తం కలిగినవి, వీటి గుండెలో నాలుగు గదులు ఉంటాయి, అందువల్ల శుద్ధ రక్తం, అశుద్ధ రక్తం వేరువేరుగా ప్రవహిస్తాయి. చాలా క్షీరదాలు గుడ్లు పెట్టకుండా ప్రాణంతో ఉన్న పిల్లలకు జన్మనిస్తాయి. క్షీరదాల గుంపులను పళ్ళు, పుర్రె నిర్మాణం, డీఎన్‌ఏ ఆధారంగా వేరు చేస్తారు. పళ్ళు ముఖ్యంగా ఉపయోగపడతాయి — జంతువు తినే ఆహారాన్ని బట్టి అవి అరిగే తీరు మారుతుంది, అంతేకాక శిలాజాలుగా బాగా నిలిచి ఉంటాయి. దీనివల్ల ఇప్పుడు జీవించి ఉన్న గుంపులను అంతరించిన గుంపులతో కలిపి అధ్యయనం చేయగలుగుతారు. దీనిని Dasyuridae కుటుంబంలోని ''Dasyurus'' ప్రజాతిలోని ఇతర జాతులతో కలిపి ఉంచారు. ఒకే ప్రజాతిలోని జాతులు ఇటీవలి ఉమ్మడి పూర్వీకుడిని పంచుకుంటాయని భావిస్తారు, అందుకే అవి తరచుగా ఒకేలా కనిపిస్తాయి, ఒకే రకమైన ప్రాంతాల్లో నివసిస్తాయి.
+
+== ఎక్కడ నివసిస్తుంది ==
+ఇది ఒకే ఒక రకమైన నివాస స్థలంలో నమోదైంది. దీని విస్తరణ సుమారు -35° నుండి -31° అక్షాంశాల మధ్య ఉంది. ఒక్కో జంతువు సుమారు 2.73 చదరపు కిలోమీటర్ల ప్రాంతాన్ని ఉపయోగిస్తుంది. ఇవి ఎక్కువగా ఉన్న చోట చదరపు కిలోమీటరుకు సుమారు 2.3 జంతువులు కనిపిస్తాయి.&lt;ref name="pantheria"&gt;Jones, K.E. et al. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant mammals. Ecology 90:2648. [https://doi.org/10.1890/08-1494.1]&lt;/ref&gt; ఈ జాతి నివసించే ప్రాంతం పూర్తిగా నమోదు కాలేదు. ఇది ఎక్కడ నివసిస్తుందనే సమాచారం మ్యూజియం నమూనాల నుండి, క్షేత్ర సర్వేల నుండి వచ్చింది. అందువల్ల దీని అసలు విస్తరణ నమోదైన దానికంటే పెద్దదిగా ఉండవచ్చు.
+
+== ఆహారం ==
+ఈ జాతి a carnivore - దీని ఆహారం other animals. దీని ప్రధాన ఆహారం కీటకాలు, పురుగులు, ఇది మొత్తం ఆహారంలో సుమారు 60%. దీనితో పాటు ఇది క్షీరదాలు, పక్షులు ను తింటుంది. ఇది రాత్రిపూట చురుకుగా ఉంటుంది.&lt;ref name="elton"&gt;Wilman, H. et al. (2014). EltonTraits 1.0: Species-level foraging attributes of the world's birds and mammals. Ecology 95:2027. [https://doi.org/10.1890/13-1917.1]&lt;/ref&gt;&lt;ref name="pantheria"&gt;Jones, K.E. et al. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant mammals. Ecology 90:2648. [https://doi.org/10.1890/08-1494.1]&lt;/ref&gt;
+{| class="wikitable" style="font-size:90%; border:1px solid #a2a9b1;"
+! ఆహారం !! వాటా
+|-
+| కీటకాలు, పురుగులు || &amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608; 60%
+|-
+| క్షీరదాలు, పక్షులు || &amp;#9608;&amp;#9608; 20%
+|} క్షీరదాలు వెచ్చని రక్తం కలిగినవి కాబట్టి శరీర ఉష్ణోగ్రతను నిలుపుకోవడానికి క్రమం తప్పకుండా తినాలి. చలికాలంలోనూ, పిల్లలకు పాలిచ్చే సమయంలోనూ వీటి ఆహార అవసరం పెరుగుతుంది.
+
+== పునరుత్పత్తి ==
+ఆడవాళ్లు సాధారణంగా ఒకేసారి సుమారుగా 5.5 పిల్లలకు జన్మనిస్తాయి. సంవత్సరానికి సుమారు 1.0 సార్లు పిల్లలను కంటుంది. పిల్లలు పుట్టడానికి ముందు సుమారు 18 రోజులు పాటు గర్భంలో పెరుగుతాయి. పిల్లలకు సుమారు 5 నెలలు పాటు పాలు ఇస్తారు. ఇవి సుమారు 5 సంవత్సరాలు వరకు జీవించినట్లు నమోదైంది.&lt;ref name="pantheria"&gt;Jones, K.E. et al. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant mammals. Ecology 90:2648. [https://doi.org/10.1890/08-1494.1]&lt;/ref&gt; పిల్లలు ప్రాణంతో పుడతాయి. తమకు తామే ఆహారం సంపాదించుకునే వరకు తల్లి వాటికి పాలు ఇస్తుంది. పిల్లలు తల్లి దగ్గర ఎంతకాలం ఉంటాయనేది జాతిని బట్టి చాలా మారుతుంది. ఆ సమయంలోనే అవి ఆహారం ఎక్కడ, ఎలా వెతకాలో నేర్చుకుంటాయి — అందుకే పెద్ద జంతువులకు దూరంగా పెరిగిన పిల్లలు తరచుగా ఇబ్బంది పడతాయి. ఎన్నిసార్లు, ఎన్ని పిల్లలు పుడతాయనేది దొరికే ఆహారంపై ఆధారపడి ఉంటుంది.
+
+== సంరక్షణ ==
+ఐయూసీఎన్ రెడ్ లిస్ట్ ఈ జాతిని ప్రమాదానికి చేరువలో ఉన్న జాతిగా పేర్కొంది. ఈ జాతికి ప్రత్యేకంగా వర్తించే ముప్పుల అంచనా ఇక్కడ అందుబాటులో లేదు, కాబట్టి ఈ జాతి సంఖ్య ఎలా మారుతోందనే దాని గురించి ఏమీ చెప్పలేము. కింద ఇచ్చినది సాధారణ సమాచారం మాత్రమే. మొత్తం వన్యప్రాణుల విషయంలో చూస్తే, నివాస స్థలం తగ్గిపోవడం, అది చిన్న చిన్న ముక్కలుగా విడిపోవడం — ఇవే దీర్ఘకాలంలో జాతులు తగ్గిపోవడానికి అత్యంత సాధారణ కారణాలు. నివాస స్థలాన్ని చెక్కుచెదరకుండా ఉంచడం అత్యధిక జాతులకు ఉపయోగపడే చర్య. ఇవేవైనా ఈ జాతికి వర్తిస్తాయో లేదో తెలియాలంటే క్షేత్రస్థాయి సర్వేలు అవసరం.&lt;ref name="iucn"&gt;[https://www.iucnredlist.org/species/6294/0 IUCN Red List]&lt;/ref&gt;
+
+== వర్గీకరణ ==
+''Dasyurus geoffroii'' వర్గీకరణ ఈ విధంగా ఉంది. శాస్త్రవేత్తలు జీవులను చాలా విశాలమైన గుంపుల నుండి ఒకే జాతి వరకు వరుస స్థాయిలుగా విభజిస్తారు, తద్వారా దగ్గరి సంబంధం ఉన్నవి ఒకే చోట ఉంటాయి.
+
+{| class="wikitable"
+! స్థాయి !! పేరు
+|-
+| రాజ్యం || Animalia
+|-
+| విభాగం || Chordata
+|-
+| తరగతి || [[:Category:క్షీరదాలు|Mammalia]]
+|-
+| క్రమం || [[:Category:Dasyuromorphia|Dasyuromorphia]]
+|-
+| కుటుంబం || [[:Category:Dasyuridae|Dasyuridae]]
+|-
+| ప్రజాతి || Dasyurus
+|-
+| జాతి || ''Dasyurus geoffroii''
+|}
+
+== మూలాలు ==
+{{Reflist}}
+
+== ఇతర వెబ్‌సైట్లు ==
+* [https://www.iucnredlist.org/species/6294/0 ఐయూసీఎన్ రెడ్ లిస్ట్]
+* [https://www.gbif.org/species/2435362 జీబీఐఎఫ్]
+* [https://www.catalogueoflife.org/data/taxon/6CF7H క్యాటలాగ్ ఆఫ్ లైఫ్]
+* [https://www.inaturalist.org/taxa/40169 ఐనాచురలిస్ట్]
+
+[[Category:క్షీరదాలు]]
+[[Category:Dasyuridae]]
+[[Category:Dasyuromorphia]]
+[[Category:SciWiki Articles]]
+[[Category:ప్రమాదానికి చేరువలో ఉన్న జాతులు]]
+</text>
+      <sha1>qthrm440xy8q0ia05be7o4koeuyj6vb</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Dasyurus maculatus (తెలుగు)</title>
+    <ns>0</ns>
+    <id>22028</id>
+    <revision>
+      <id>1022028</id>
+      <timestamp>2026-12-10T14:42:28Z</timestamp>
+      <contributor>
+        <username>IndicWikiBot</username>
+        <id>1</id>
+      </contributor>
+      <comment>Bot: article generated from Wikidata Q194526 (batch te-0001)</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="12297" xml:space="preserve">{| class="infobox biota" style="width:22em; float:right; clear:right; margin:0 0 1em 1em; border:1px solid #a2a9b1; background:#f8f9fa; padding:0; border-spacing:3px; font-size:90%; line-height:1.5;"
+! colspan="2" style="text-align:center; font-size:125%; background:#e3e9e3; border-bottom:1px solid #a2a9b1; padding:0.4em;" | Dasyurus maculatus
+|-
+| colspan="2" style="text-align:center;" | [[File:Tiger%20quoll%20Featherdale.jpg|250px]]
+|-
+! సంరక్షణ స్థితి
+| ప్రమాదానికి చేరువలో ఉన్న (NT)
+|-
+! కుటుంబం
+| [[:Category:Dasyuridae|Dasyuridae]]
+|-
+! ప్రజాతి
+| Dasyurus
+|-
+! ద్విపద నామం
+| ''Dasyurus maculatus''
+|}
+
+'''Dasyurus maculatus''' అనేది ఒక క్షీరదం జాతి. దీనిని Dasyuridae కుటుంబంలో ఉంచారు.&lt;ref name="col"&gt;[https://www.catalogueoflife.org/data/taxon/6CF7K Catalogue of Life]&lt;/ref&gt;
+
+== వివరణ ==
+పెద్ద జంతువు బరువు సుమారు 6 కిలోగ్రాములు ఉంటుంది.&lt;ref name="elton"&gt;Wilman, H. et al. (2014). EltonTraits 1.0: Species-level foraging attributes of the world's birds and mammals. Ecology 95:2027. [https://doi.org/10.1890/13-1917.1]&lt;/ref&gt;&lt;ref name="pantheria"&gt;Jones, K.E. et al. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant mammals. Ecology 90:2648. [https://doi.org/10.1890/08-1494.1]&lt;/ref&gt; క్షీరదాలకు వెంట్రుకలు ఉంటాయి. ఆడ జంతువులు తమ పిల్లలకు పాలు ఇస్తాయి. ఇవి వెచ్చని రక్తం కలిగినవి, వీటి గుండెలో నాలుగు గదులు ఉంటాయి, అందువల్ల శుద్ధ రక్తం, అశుద్ధ రక్తం వేరువేరుగా ప్రవహిస్తాయి. చాలా క్షీరదాలు గుడ్లు పెట్టకుండా ప్రాణంతో ఉన్న పిల్లలకు జన్మనిస్తాయి. క్షీరదాల గుంపులను పళ్ళు, పుర్రె నిర్మాణం, డీఎన్‌ఏ ఆధారంగా వేరు చేస్తారు. పళ్ళు ముఖ్యంగా ఉపయోగపడతాయి — జంతువు తినే ఆహారాన్ని బట్టి అవి అరిగే తీరు మారుతుంది, అంతేకాక శిలాజాలుగా బాగా నిలిచి ఉంటాయి. దీనివల్ల ఇప్పుడు జీవించి ఉన్న గుంపులను అంతరించిన గుంపులతో కలిపి అధ్యయనం చేయగలుగుతారు. ఈ జాతి శాస్త్రీయ నామం ''Dasyurus maculatus''. ఇది ''Dasyurus'' ప్రజాతిలో ఉంచిన జాతులలో ఒకటి. ఒకే ప్రజాతిలోని జాతులు ఇటీవలి ఉమ్మడి పూర్వీకుడిని పంచుకుంటాయని భావిస్తారు, అందుకే అవి తరచుగా ఒకేలా కనిపిస్తాయి, ఒకే రకమైన ప్రాంతాల్లో నివసిస్తాయి.
+
+== ఎక్కడ నివసిస్తుంది ==
+రికార్డులు దానిని కొన్ని రకాల నివాస స్థలాల్లో లో ఉంచుతాయి. దీని విస్తరణ సుమారు -44° నుండి -14° అక్షాంశాల మధ్య ఉంది. ఒక్కో జంతువు సుమారు 1.36 చదరపు కిలోమీటర్ల ప్రాంతాన్ని ఉపయోగిస్తుంది. ఇవి ఎక్కువగా ఉన్న చోట చదరపు కిలోమీటరుకు సుమారు 3.49 జంతువులు కనిపిస్తాయి.&lt;ref name="pantheria"&gt;Jones, K.E. et al. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant mammals. Ecology 90:2648. [https://doi.org/10.1890/08-1494.1]&lt;/ref&gt; ఇది ఎక్కడ నివసిస్తుందో పూర్తిగా తెలియదు. దాని కుటుంబంలోని చాలా జాతుల మాదిరిగానే, ఇది తనకు అలవాటైన ప్రత్యేక నివాస స్థలంతో ముడిపడి ఉంటుంది. అందువల్ల ఆ ప్రాంతమంతటా ఇది కనిపించదు. ఇది ఎక్కడ నివసిస్తుందనే సమాచారం మ్యూజియం నమూనాల నుండి, క్షేత్ర సర్వేల నుండి వచ్చింది. అందువల్ల దీని అసలు విస్తరణ నమోదైన దానికంటే పెద్దదిగా ఉండవచ్చు.
+
+== ఆహారం ==
+ఈ జాతి a carnivore - దీని ఆహారం other animals. క్షీరదాలు, పక్షులు అది తినే దానిలో దాదాపు 60% ఉంటుంది. దీనితో పాటు ఇది కీటకాలు, పురుగులు ను తింటుంది. ఇది రాత్రిపూట చురుకుగా ఉంటుంది.&lt;ref name="elton"&gt;Wilman, H. et al. (2014). EltonTraits 1.0: Species-level foraging attributes of the world's birds and mammals. Ecology 95:2027. [https://doi.org/10.1890/13-1917.1]&lt;/ref&gt;&lt;ref name="pantheria"&gt;Jones, K.E. et al. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant mammals. Ecology 90:2648. [https://doi.org/10.1890/08-1494.1]&lt;/ref&gt;
+{| class="wikitable" style="font-size:90%; border:1px solid #a2a9b1;"
+! ఆహారం !! వాటా
+|-
+| క్షీరదాలు, పక్షులు || &amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608; 60%
+|-
+| కీటకాలు, పురుగులు || &amp;#9608;&amp;#9608;&amp;#9608; 30%
+|} క్షీరదాలు వెచ్చని రక్తం కలిగినవి కాబట్టి శరీర ఉష్ణోగ్రతను నిలుపుకోవడానికి క్రమం తప్పకుండా తినాలి. చలికాలంలోనూ, పిల్లలకు పాలిచ్చే సమయంలోనూ వీటి ఆహార అవసరం పెరుగుతుంది.
+
+== పునరుత్పత్తి ==
+ఆడ జంతువు సాధారణంగా ఒకసారికి సుమారు 4.5 పిల్లలకు జన్మనిస్తుంది. సంవత్సరానికి సుమారు 1.0 సార్లు పిల్లలను కంటుంది. పిల్లలు పుట్టడానికి ముందు సుమారు 21 రోజులు పాటు గర్భంలో పెరుగుతాయి. పిల్లలకు సుమారు 4 నెలలు పాటు పాలు ఇస్తారు. ఇవి సుమారు 5 సంవత్సరాలు వరకు జీవించినట్లు నమోదైంది.&lt;ref name="pantheria"&gt;Jones, K.E. et al. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant mammals. Ecology 90:2648. [https://doi.org/10.1890/08-1494.1]&lt;/ref&gt; పిల్లలు ప్రాణంతో పుడతాయి. తమకు తామే ఆహారం సంపాదించుకునే వరకు తల్లి వాటికి పాలు ఇస్తుంది. పిల్లలు తల్లి దగ్గర ఎంతకాలం ఉంటాయనేది జాతిని బట్టి చాలా మారుతుంది. ఆ సమయంలోనే అవి ఆహారం ఎక్కడ, ఎలా వెతకాలో నేర్చుకుంటాయి — అందుకే పెద్ద జంతువులకు దూరంగా పెరిగిన పిల్లలు తరచుగా ఇబ్బంది పడతాయి. ఎన్నిసార్లు, ఎన్ని పిల్లలు పుడతాయనేది దొరికే ఆహారంపై ఆధారపడి ఉంటుంది. ఈ జాతికి సంబంధించిన వివరాలు పూర్తిగా వర్ణించబడలేదు.
+
+== సంరక్షణ ==
+ఐయూసీఎన్ రెడ్ లిస్ట్ ఈ జాతిని ప్రమాదానికి చేరువలో ఉన్న జాతిగా పేర్కొంది. ఈ జాతికి ప్రత్యేకంగా వర్తించే ముప్పుల అంచనా ఇక్కడ అందుబాటులో లేదు, కాబట్టి ఈ జాతి సంఖ్య ఎలా మారుతోందనే దాని గురించి ఏమీ చెప్పలేము. కింద ఇచ్చినది సాధారణ సమాచారం మాత్రమే. మొత్తం వన్యప్రాణుల విషయంలో చూస్తే, నివాస స్థలం తగ్గిపోవడం, అది చిన్న చిన్న ముక్కలుగా విడిపోవడం — ఇవే దీర్ఘకాలంలో జాతులు తగ్గిపోవడానికి అత్యంత సాధారణ కారణాలు. నివాస స్థలాన్ని చెక్కుచెదరకుండా ఉంచడం అత్యధిక జాతులకు ఉపయోగపడే చర్య. ఇవేవైనా ఈ జాతికి వర్తిస్తాయో లేదో తెలియాలంటే క్షేత్రస్థాయి సర్వేలు అవసరం.&lt;ref name="iucn"&gt;[https://www.iucnredlist.org/species/6300/0 IUCN Red List]&lt;/ref&gt;
+
+== వర్గీకరణ ==
+జీవుల శాస్త్రీయ వర్గీకరణలో ''Dasyurus maculatus'' ఎక్కడ ఉందో కింది పట్టిక చూపిస్తుంది. శాస్త్రవేత్తలు జీవులను చాలా విశాలమైన గుంపుల నుండి ఒకే జాతి వరకు వరుస స్థాయిలుగా విభజిస్తారు, తద్వారా దగ్గరి సంబంధం ఉన్నవి ఒకే చోట ఉంటాయి.
+
+{| class="wikitable"
+! స్థాయి !! పేరు
+|-
+| రాజ్యం || Animalia
+|-
+| విభాగం || Chordata
+|-
+| తరగతి || [[:Category:క్షీరదాలు|Mammalia]]
+|-
+| క్రమం || [[:Category:Dasyuromorphia|Dasyuromorphia]]
+|-
+| కుటుంబం || [[:Category:Dasyuridae|Dasyuridae]]
+|-
+| ప్రజాతి || Dasyurus
+|-
+| జాతి || ''Dasyurus maculatus''
+|}
+
+== మూలాలు ==
+{{Reflist}}
+
+== ఇతర వెబ్‌సైట్లు ==
+* [https://www.iucnredlist.org/species/6300/0 ఐయూసీఎన్ రెడ్ లిస్ట్]
+* [https://www.gbif.org/species/2435361 జీబీఐఎఫ్]
+* [https://www.catalogueoflife.org/data/taxon/6CF7K క్యాటలాగ్ ఆఫ్ లైఫ్]
+* [https://www.inaturalist.org/taxa/40166 ఐనాచురలిస్ట్]
+
+[[Category:క్షీరదాలు]]
+[[Category:Dasyuridae]]
+[[Category:Dasyuromorphia]]
+[[Category:SciWiki Articles]]
+[[Category:ప్రమాదానికి చేరువలో ఉన్న జాతులు]]
+</text>
+      <sha1>s4ui1dywhmy8s3acd55x465y6dz2kib</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Dwarf Cassowary (తెలుగు)</title>
+    <ns>0</ns>
+    <id>22029</id>
+    <revision>
+      <id>1022029</id>
+      <timestamp>2026-12-10T14:42:28Z</timestamp>
+      <contributor>
+        <username>IndicWikiBot</username>
+        <id>1</id>
+      </contributor>
+      <comment>Bot: article generated from Wikidata Q793068 (batch te-0001)</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="9280" xml:space="preserve">{| class="infobox biota" style="width:22em; float:right; clear:right; margin:0 0 1em 1em; border:1px solid #a2a9b1; background:#f8f9fa; padding:0; border-spacing:3px; font-size:90%; line-height:1.5;"
+! colspan="2" style="text-align:center; font-size:125%; background:#e3e9e3; border-bottom:1px solid #a2a9b1; padding:0.4em;" | Casuarius bennetti
+|-
+| colspan="2" style="text-align:center;" | [[File:Mooruk-Wolf.jpg|250px]]
+|-
+! సంరక్షణ స్థితి
+| తక్కువ ఆందోళన కలిగిన (LC)
+|-
+! కుటుంబం
+| [[:Category:Casuariidae|Casuariidae]]
+|-
+! ప్రజాతి
+| Casuarius
+|-
+! ద్విపద నామం
+| ''Casuarius bennetti''
+|}
+
+'''Casuarius bennetti''' అనేది ఒక పక్షి జాతి. దీనిని Casuariidae కుటుంబంలో ఉంచారు.&lt;ref name="col"&gt;[https://www.catalogueoflife.org/data/taxon/RQYZ Catalogue of Life]&lt;/ref&gt;
+
+== వివరణ ==
+పెద్ద జంతువు బరువు సుమారు 35 కిలోగ్రాములు ఉంటుంది.&lt;ref name="elton"&gt;Wilman, H. et al. (2014). EltonTraits 1.0: Species-level foraging attributes of the world's birds and mammals. Ecology 95:2027. [https://doi.org/10.1890/13-1917.1]&lt;/ref&gt; శాస్త్రవేత్తలు ఈ జాతిని ''Casuarius bennetti'' అని పిలుస్తారు. పక్షులకు ఈకలు, ముక్కు ఉంటాయి. వాటికి దంతాలు ఉండవు, గట్టి పెంకు ఉన్న గుడ్లు పెడతాయి. వీటి ఎముకలు తేలికగా, లోపల బోలుగా ఉంటాయి, అందువల్ల ఎగరడం సులభమవుతుంది. చాలా పక్షులు ఎగరగలవు. ఇవి వెచ్చని రక్తం కలిగినవి కాబట్టి విస్తృతమైన ఉష్ణోగ్రతల్లో చురుకుగా ఉండగలవు. పక్షుల వర్గీకరణ ప్రధానంగా అస్థిపంజరం, ముక్కు ఆకారం, ఇప్పుడు డీఎన్‌ఏ ఆధారంగా జరుగుతుంది. ఒకప్పుడు పైకి కనిపించే పోలికల ఆధారంగా ఒకే గుంపులో ఉంచిన అనేక జాతులను, జన్యువులను పోల్చిన తరువాత వేరు చేశారు. అందువల్ల ఇటీవలి దశాబ్దాల్లో పక్షి కుటుంబాల అమరిక చాలా మారింది. దీని ప్రజాతి ''Casuarius''. ఒకే ప్రజాతిలోని జాతులు ఇటీవలి ఉమ్మడి పూర్వీకుడిని పంచుకుంటాయని భావిస్తారు, అందుకే అవి తరచుగా ఒకేలా కనిపిస్తాయి, ఒకే రకమైన ప్రాంతాల్లో నివసిస్తాయి.
+
+== ఎక్కడ నివసిస్తుంది ==
+ఈ జాతి నివసించే ప్రాంతం పూర్తిగా నమోదు కాలేదు. ఇది ఎక్కడ నివసిస్తుందనే సమాచారం మ్యూజియం నమూనాల నుండి, క్షేత్ర సర్వేల నుండి వచ్చింది. అందువల్ల దీని అసలు విస్తరణ నమోదైన దానికంటే పెద్దదిగా ఉండవచ్చు.
+
+== ఆహారం ==
+ఈ జాతి a herbivore - దీని ఆహారం plants. పండ్లు అది తినే దానిలో దాదాపు 80% ఉంటుంది. ఆహారం తీసుకోవడం ప్రధానంగా నేలపై జరుగుతుంది.&lt;ref name="elton"&gt;Wilman, H. et al. (2014). EltonTraits 1.0: Species-level foraging attributes of the world's birds and mammals. Ecology 95:2027. [https://doi.org/10.1890/13-1917.1]&lt;/ref&gt;
+{| class="wikitable" style="font-size:90%; border:1px solid #a2a9b1;"
+! ఆహారం !! వాటా
+|-
+| పండ్లు || &amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608; 80%
+|} పక్షులు వెచ్చని రక్తం కలిగినవి కాబట్టి నిరంతరం ఆహారం అవసరం. దొరికే ఆహారం కాలాన్ని బట్టి మారుతుంది, పిల్లలను పెంచే సమయంలో చాలా పక్షులు ఎక్కువ కీటకాలను తీసుకుంటాయి.
+
+== పునరుత్పత్తి ==
+ఇది గూడులో గుడ్లు పెడుతుంది. తల్లిదండ్రులు ఇద్దరూ లేదా వారిలో ఒకరు గుడ్లు పొదిగే వరకు వాటిపై కూర్చుంటారు, తరువాత పిల్లలకు ఆహారం అందిస్తారు. ఎన్ని గుడ్లు పెడతాయి, ఎంత తరచుగా పెడతాయి అనేది జాతిని బట్టి, సంవత్సరాన్ని బట్టి మారుతుంది, చాలావరకు చుట్టుపక్కల ఎంత ఆహారం ఉందనే దానిపై ఆధారపడి ఉంటుంది. ఆహారం తక్కువగా ఉన్న సంవత్సరంలో కొన్ని జంటలు అసలు సంతానోత్పత్తి చేయవు. ఈ జాతికి సంబంధించిన వివరాలు పూర్తిగా వర్ణించబడలేదు.
+
+== సంరక్షణ ==
+ఐయూసీఎన్ రెడ్ లిస్ట్ ఈ జాతిని తక్కువ ఆందోళన కలిగిన జాతిగా పేర్కొంది. ఈ జాతికి ప్రత్యేకంగా వర్తించే ముప్పుల అంచనా ఇక్కడ అందుబాటులో లేదు, కాబట్టి ఈ జాతి సంఖ్య ఎలా మారుతోందనే దాని గురించి ఏమీ చెప్పలేము. కింద ఇచ్చినది సాధారణ సమాచారం మాత్రమే. మొత్తం వన్యప్రాణుల విషయంలో చూస్తే, నివాస స్థలం తగ్గిపోవడం, అది చిన్న చిన్న ముక్కలుగా విడిపోవడం — ఇవే దీర్ఘకాలంలో జాతులు తగ్గిపోవడానికి అత్యంత సాధారణ కారణాలు. నివాస స్థలాన్ని చెక్కుచెదరకుండా ఉంచడం అత్యధిక జాతులకు ఉపయోగపడే చర్య. ఇవేవైనా ఈ జాతికి వర్తిస్తాయో లేదో తెలియాలంటే క్షేత్రస్థాయి సర్వేలు అవసరం.&lt;ref name="iucn"&gt;[https://www.iucnredlist.org/species/22678111/0 IUCN Red List]&lt;/ref&gt;
+
+== వర్గీకరణ ==
+''Casuarius bennetti'' వర్గీకరణ ఈ విధంగా ఉంది. శాస్త్రవేత్తలు జీవులను చాలా విశాలమైన గుంపుల నుండి ఒకే జాతి వరకు వరుస స్థాయిలుగా విభజిస్తారు, తద్వారా దగ్గరి సంబంధం ఉన్నవి ఒకే చోట ఉంటాయి.
+
+{| class="wikitable"
+! స్థాయి !! పేరు
+|-
+| రాజ్యం || Animalia
+|-
+| విభాగం || Chordata
+|-
+| తరగతి || [[:Category:పక్షులు|Aves]]
+|-
+| క్రమం || [[:Category:Casuariiformes|Casuariiformes]]
+|-
+| కుటుంబం || [[:Category:Casuariidae|Casuariidae]]
+|-
+| ప్రజాతి || Casuarius
+|-
+| జాతి || ''Casuarius bennetti''
+|}
+
+== మూలాలు ==
+{{Reflist}}
+
+== ఇతర వెబ్‌సైట్లు ==
+* [https://www.iucnredlist.org/species/22678111/0 ఐయూసీఎన్ రెడ్ లిస్ట్]
+* [https://www.gbif.org/species/5231784 జీబీఐఎఫ్]
+* [https://www.catalogueoflife.org/data/taxon/RQYZ క్యాటలాగ్ ఆఫ్ లైఫ్]
+* [https://www.inaturalist.org/taxa/20499 ఐనాచురలిస్ట్]
+
+[[Category:పక్షులు]]
+[[Category:Casuariidae]]
+[[Category:Casuariiformes]]
+[[Category:SciWiki Articles]]
+[[Category:తక్కువ ఆందోళన కలిగిన జాతులు]]
+</text>
+      <sha1>8nx7n04wvpxo5fgviv6krxe2r4ibdcg</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Northern Cassowary (తెలుగు)</title>
+    <ns>0</ns>
+    <id>22030</id>
+    <revision>
+      <id>1022030</id>
+      <timestamp>2026-12-10T14:42:28Z</timestamp>
+      <contributor>
+        <username>IndicWikiBot</username>
+        <id>1</id>
+      </contributor>
+      <comment>Bot: article generated from Wikidata Q843182 (batch te-0001)</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="10397" xml:space="preserve">{| class="infobox biota" style="width:22em; float:right; clear:right; margin:0 0 1em 1em; border:1px solid #a2a9b1; background:#f8f9fa; padding:0; border-spacing:3px; font-size:90%; line-height:1.5;"
+! colspan="2" style="text-align:center; font-size:125%; background:#e3e9e3; border-bottom:1px solid #a2a9b1; padding:0.4em;" | Casuarius unappendiculatus
+|-
+| colspan="2" style="text-align:center;" | [[File:%D0%9E%D1%80%D0%B0%D0%BD%D0%B6%D0%B5%D0%B2%D0%BE%D1%88%D0%B5%CC%81%D0%B9%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%B0%D0%B7%D1%83%D0%B0%CC%81%D1%80%2C%20Einlappenkasuar%20%28Casuarius%20unappendiculatus%29%202H1A8321WI.jpg|250px]]
+|-
+! సంరక్షణ స్థితి
+| తక్కువ ఆందోళన కలిగిన (LC)
+|-
+! కుటుంబం
+| [[:Category:Casuariidae|Casuariidae]]
+|-
+! ప్రజాతి
+| Casuarius
+|-
+! ద్విపద నామం
+| ''Casuarius unappendiculatus''
+|}
+
+'''Casuarius unappendiculatus''' అనేది ఒక పక్షి జాతి. దీనిని Casuariidae కుటుంబంలో ఉంచారు.&lt;ref name="col"&gt;[https://www.catalogueoflife.org/data/taxon/RQZ4 Catalogue of Life]&lt;/ref&gt;
+
+== వివరణ ==
+పెద్దవాళ్లు సుమారుగా 46 కిలోగ్రాములు బరువు ఉంటారు.&lt;ref name="elton"&gt;Wilman, H. et al. (2014). EltonTraits 1.0: Species-level foraging attributes of the world's birds and mammals. Ecology 95:2027. [https://doi.org/10.1890/13-1917.1]&lt;/ref&gt; శాస్త్రవేత్తలు ఈ జాతిని ''Casuarius unappendiculatus'' అని పిలుస్తారు. పక్షులకు ఈకలు, ముక్కు ఉంటాయి. వాటికి దంతాలు ఉండవు, గట్టి పెంకు ఉన్న గుడ్లు పెడతాయి. వీటి ఎముకలు తేలికగా, లోపల బోలుగా ఉంటాయి, అందువల్ల ఎగరడం సులభమవుతుంది. చాలా పక్షులు ఎగరగలవు. ఇవి వెచ్చని రక్తం కలిగినవి కాబట్టి విస్తృతమైన ఉష్ణోగ్రతల్లో చురుకుగా ఉండగలవు. పక్షుల వర్గీకరణ ప్రధానంగా అస్థిపంజరం, ముక్కు ఆకారం, ఇప్పుడు డీఎన్‌ఏ ఆధారంగా జరుగుతుంది. ఒకప్పుడు పైకి కనిపించే పోలికల ఆధారంగా ఒకే గుంపులో ఉంచిన అనేక జాతులను, జన్యువులను పోల్చిన తరువాత వేరు చేశారు. అందువల్ల ఇటీవలి దశాబ్దాల్లో పక్షి కుటుంబాల అమరిక చాలా మారింది. దీని ప్రజాతి ''Casuarius''. ఒకే ప్రజాతిలోని జాతులు ఇటీవలి ఉమ్మడి పూర్వీకుడిని పంచుకుంటాయని భావిస్తారు, అందుకే అవి తరచుగా ఒకేలా కనిపిస్తాయి, ఒకే రకమైన ప్రాంతాల్లో నివసిస్తాయి.
+
+== ఎక్కడ నివసిస్తుంది ==
+ఇది ఎక్కడ నివసిస్తుందో పూర్తిగా తెలియదు. దాని కుటుంబంలోని చాలా జాతుల మాదిరిగానే, ఇది తనకు అలవాటైన ప్రత్యేక నివాస స్థలంతో ముడిపడి ఉంటుంది. అందువల్ల ఆ ప్రాంతమంతటా ఇది కనిపించదు. ఇది ఎక్కడ నివసిస్తుందనే సమాచారం మ్యూజియం నమూనాల నుండి, క్షేత్ర సర్వేల నుండి వచ్చింది. అందువల్ల దీని అసలు విస్తరణ నమోదైన దానికంటే పెద్దదిగా ఉండవచ్చు.
+
+== ఆహారం ==
+ఈ జాతి an omnivore - దీని ఆహారం both plants and animals. దాని ఆహారంలో సుమారుగా 70% మొక్కల పదార్థం మరియు 30% జంతువుల పదార్థం ఉంటుంది. దీని ప్రధాన ఆహారం పండ్లు, ఇది మొత్తం ఆహారంలో సుమారు 60%. దీనితో పాటు ఇది కీటకాలు, పురుగులు ను తింటుంది. ఇది ఎక్కువగా నేలపై ఆహారం వెతుకుతుంది.&lt;ref name="elton"&gt;Wilman, H. et al. (2014). EltonTraits 1.0: Species-level foraging attributes of the world's birds and mammals. Ecology 95:2027. [https://doi.org/10.1890/13-1917.1]&lt;/ref&gt;
+{| class="wikitable" style="font-size:90%; border:1px solid #a2a9b1;"
+! ఆహారం !! వాటా
+|-
+| పండ్లు || &amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608; 60%
+|-
+| కీటకాలు, పురుగులు || &amp;#9608;&amp;#9608; 20%
+|} పక్షులు వెచ్చని రక్తం కలిగినవి కాబట్టి నిరంతరం ఆహారం అవసరం. దొరికే ఆహారం కాలాన్ని బట్టి మారుతుంది, పిల్లలను పెంచే సమయంలో చాలా పక్షులు ఎక్కువ కీటకాలను తీసుకుంటాయి.
+
+== పునరుత్పత్తి ==
+ఇది గూడులో గుడ్లు పెడుతుంది. తల్లిదండ్రులు ఇద్దరూ లేదా వారిలో ఒకరు గుడ్లు పొదిగే వరకు వాటిపై కూర్చుంటారు, తరువాత పిల్లలకు ఆహారం అందిస్తారు. ఎన్ని గుడ్లు పెడతాయి, ఎంత తరచుగా పెడతాయి అనేది జాతిని బట్టి, సంవత్సరాన్ని బట్టి మారుతుంది, చాలావరకు చుట్టుపక్కల ఎంత ఆహారం ఉందనే దానిపై ఆధారపడి ఉంటుంది. ఆహారం తక్కువగా ఉన్న సంవత్సరంలో కొన్ని జంటలు అసలు సంతానోత్పత్తి చేయవు. ఈ జాతికి సంబంధించిన వివరాలు పూర్తిగా వర్ణించబడలేదు.
+
+== సంరక్షణ ==
+ఐయూసీఎన్ రెడ్ లిస్ట్ ఈ జాతిని తక్కువ ఆందోళన కలిగిన జాతిగా పేర్కొంది. ఈ జాతికి ప్రత్యేకంగా వర్తించే ముప్పుల అంచనా ఇక్కడ అందుబాటులో లేదు, కాబట్టి ఈ జాతి సంఖ్య ఎలా మారుతోందనే దాని గురించి ఏమీ చెప్పలేము. కింద ఇచ్చినది సాధారణ సమాచారం మాత్రమే. మొత్తం వన్యప్రాణుల విషయంలో చూస్తే, నివాస స్థలం తగ్గిపోవడం, అది చిన్న చిన్న ముక్కలుగా విడిపోవడం — ఇవే దీర్ఘకాలంలో జాతులు తగ్గిపోవడానికి అత్యంత సాధారణ కారణాలు. నివాస స్థలాన్ని చెక్కుచెదరకుండా ఉంచడం అత్యధిక జాతులకు ఉపయోగపడే చర్య. ఇవేవైనా ఈ జాతికి వర్తిస్తాయో లేదో తెలియాలంటే క్షేత్రస్థాయి సర్వేలు అవసరం.&lt;ref name="iucn"&gt;[https://www.iucnredlist.org/species/22678114/0 IUCN Red List]&lt;/ref&gt;
+
+== వర్గీకరణ ==
+జీవుల శాస్త్రీయ వర్గీకరణలో ''Casuarius unappendiculatus'' ఎక్కడ ఉందో కింది పట్టిక చూపిస్తుంది. శాస్త్రవేత్తలు జీవులను చాలా విశాలమైన గుంపుల నుండి ఒకే జాతి వరకు వరుస స్థాయిలుగా విభజిస్తారు, తద్వారా దగ్గరి సంబంధం ఉన్నవి ఒకే చోట ఉంటాయి.
+
+{| class="wikitable"
+! స్థాయి !! పేరు
+|-
+| రాజ్యం || Animalia
+|-
+| విభాగం || Chordata
+|-
+| తరగతి || [[:Category:పక్షులు|Aves]]
+|-
+| క్రమం || [[:Category:Casuariiformes|Casuariiformes]]
+|-
+| కుటుంబం || [[:Category:Casuariidae|Casuariidae]]
+|-
+| ప్రజాతి || Casuarius
+|-
+| జాతి || ''Casuarius unappendiculatus''
+|}
+
+== మూలాలు ==
+{{Reflist}}
+
+== ఇతర వెబ్‌సైట్లు ==
+* [https://www.iucnredlist.org/species/22678114/0 ఐయూసీఎన్ రెడ్ లిస్ట్]
+* [https://www.gbif.org/species/5231785 జీబీఐఎఫ్]
+* [https://www.catalogueoflife.org/data/taxon/RQZ4 క్యాటలాగ్ ఆఫ్ లైఫ్]
+* [https://www.inaturalist.org/taxa/20501 ఐనాచురలిస్ట్]
+
+[[Category:పక్షులు]]
+[[Category:Casuariidae]]
+[[Category:Casuariiformes]]
+[[Category:SciWiki Articles]]
+[[Category:తక్కువ ఆందోళన కలిగిన జాతులు]]
+</text>
+      <sha1>kol6njbg87d9z5s5osoogbbhldhnu9y</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Antechinus stuartii (తెలుగు)</title>
+    <ns>0</ns>
+    <id>22031</id>
+    <revision>
+      <id>1022031</id>
+      <timestamp>2026-12-10T14:42:28Z</timestamp>
+      <contributor>
+        <username>IndicWikiBot</username>
+        <id>1</id>
+      </contributor>
+      <comment>Bot: article generated from Wikidata Q194186 (batch te-0001)</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="12030" xml:space="preserve">{| class="infobox biota" style="width:22em; float:right; clear:right; margin:0 0 1em 1em; border:1px solid #a2a9b1; background:#f8f9fa; padding:0; border-spacing:3px; font-size:90%; line-height:1.5;"
+! colspan="2" style="text-align:center; font-size:125%; background:#e3e9e3; border-bottom:1px solid #a2a9b1; padding:0.4em;" | Antechinus stuartii
+|-
+| colspan="2" style="text-align:center;" | [[File:Brown%20Antechinus.jpg|250px]]
+|-
+! సంరక్షణ స్థితి
+| తక్కువ ఆందోళన కలిగిన (LC)
+|-
+! కుటుంబం
+| [[:Category:Dasyuridae|Dasyuridae]]
+|-
+! ప్రజాతి
+| Antechinus
+|-
+! ద్విపద నామం
+| ''Antechinus stuartii''
+|}
+
+'''Antechinus stuartii''' అనేది Dasyuridae కుటుంబానికి చెందిన ఒక క్షీరదం జాతి.&lt;ref name="col"&gt;[https://www.catalogueoflife.org/data/taxon/5V9SK Catalogue of Life]&lt;/ref&gt;
+
+== వివరణ ==
+పెద్ద జంతువు బరువు సుమారు 28 గ్రాములు ఉంటుంది.&lt;ref name="elton"&gt;Wilman, H. et al. (2014). EltonTraits 1.0: Species-level foraging attributes of the world's birds and mammals. Ecology 95:2027. [https://doi.org/10.1890/13-1917.1]&lt;/ref&gt;&lt;ref name="pantheria"&gt;Jones, K.E. et al. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant mammals. Ecology 90:2648. [https://doi.org/10.1890/08-1494.1]&lt;/ref&gt; క్షీరదాలకు వెంట్రుకలు ఉంటాయి. ఆడ జంతువులు తమ పిల్లలకు పాలు ఇస్తాయి. ఇవి వెచ్చని రక్తం కలిగినవి, వీటి గుండెలో నాలుగు గదులు ఉంటాయి, అందువల్ల శుద్ధ రక్తం, అశుద్ధ రక్తం వేరువేరుగా ప్రవహిస్తాయి. చాలా క్షీరదాలు గుడ్లు పెట్టకుండా ప్రాణంతో ఉన్న పిల్లలకు జన్మనిస్తాయి. క్షీరదాల గుంపులను పళ్ళు, పుర్రె నిర్మాణం, డీఎన్‌ఏ ఆధారంగా వేరు చేస్తారు. పళ్ళు ముఖ్యంగా ఉపయోగపడతాయి — జంతువు తినే ఆహారాన్ని బట్టి అవి అరిగే తీరు మారుతుంది, అంతేకాక శిలాజాలుగా బాగా నిలిచి ఉంటాయి. దీనివల్ల ఇప్పుడు జీవించి ఉన్న గుంపులను అంతరించిన గుంపులతో కలిపి అధ్యయనం చేయగలుగుతారు. దీనిని Dasyuridae కుటుంబంలోని ''Antechinus'' ప్రజాతిలోని ఇతర జాతులతో కలిపి ఉంచారు. ఒకే ప్రజాతిలోని జాతులు ఇటీవలి ఉమ్మడి పూర్వీకుడిని పంచుకుంటాయని భావిస్తారు, అందుకే అవి తరచుగా ఒకేలా కనిపిస్తాయి, ఒకే రకమైన ప్రాంతాల్లో నివసిస్తాయి.
+
+== ఎక్కడ నివసిస్తుంది ==
+రికార్డులు దానిని కొన్ని రకాల నివాస స్థలాల్లో లో ఉంచుతాయి. దీని విస్తరణ సుమారు -35° నుండి -18° అక్షాంశాల మధ్య ఉంది. ఒక్కో జంతువు సుమారు 0.01 చదరపు కిలోమీటర్ల ప్రాంతాన్ని ఉపయోగిస్తుంది. ఇవి ఎక్కువగా ఉన్న చోట చదరపు కిలోమీటరుకు సుమారు 328.78 జంతువులు కనిపిస్తాయి.&lt;ref name="pantheria"&gt;Jones, K.E. et al. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant mammals. Ecology 90:2648. [https://doi.org/10.1890/08-1494.1]&lt;/ref&gt; ఇది ఎక్కడ నివసిస్తుందో పూర్తిగా తెలియదు. దాని కుటుంబంలోని చాలా జాతుల మాదిరిగానే, ఇది తనకు అలవాటైన ప్రత్యేక నివాస స్థలంతో ముడిపడి ఉంటుంది. అందువల్ల ఆ ప్రాంతమంతటా ఇది కనిపించదు. ఇది ఎక్కడ నివసిస్తుందనే సమాచారం మ్యూజియం నమూనాల నుండి, క్షేత్ర సర్వేల నుండి వచ్చింది. అందువల్ల దీని అసలు విస్తరణ నమోదైన దానికంటే పెద్దదిగా ఉండవచ్చు.
+
+== ఆహారం ==
+ఇది a carnivore, other animals మీద ఆధారపడి ఉంది. ఇది దాదాపు పూర్తిగా కీటకాలు, పురుగులు మీదే ఆధారపడుతుంది — తినే ఆహారంలో సుమారు 90% ఇదే. ఇది రాత్రిపూట చురుకుగా ఉంటుంది.&lt;ref name="elton"&gt;Wilman, H. et al. (2014). EltonTraits 1.0: Species-level foraging attributes of the world's birds and mammals. Ecology 95:2027. [https://doi.org/10.1890/13-1917.1]&lt;/ref&gt;&lt;ref name="pantheria"&gt;Jones, K.E. et al. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant mammals. Ecology 90:2648. [https://doi.org/10.1890/08-1494.1]&lt;/ref&gt;
+{| class="wikitable" style="font-size:90%; border:1px solid #a2a9b1;"
+! ఆహారం !! వాటా
+|-
+| కీటకాలు, పురుగులు || &amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608;&amp;#9608; 90%
+|} క్షీరదాలు వెచ్చని రక్తం కలిగినవి కాబట్టి శరీర ఉష్ణోగ్రతను నిలుపుకోవడానికి క్రమం తప్పకుండా తినాలి. చలికాలంలోనూ, పిల్లలకు పాలిచ్చే సమయంలోనూ వీటి ఆహార అవసరం పెరుగుతుంది.
+
+== పునరుత్పత్తి ==
+ఆడవాళ్లు సాధారణంగా ఒకేసారి సుమారుగా 6.9 పిల్లలకు జన్మనిస్తాయి. సంవత్సరానికి సుమారు 1.0 సార్లు పిల్లలను కంటుంది. పిల్లలు పుట్టడానికి ముందు సుమారు 28 రోజులు పాటు గర్భంలో పెరుగుతాయి. పిల్లలకు సుమారు 3 నెలలు పాటు పాలు ఇస్తారు. ఇవి సుమారు 3 సంవత్సరాలు వరకు జీవించినట్లు నమోదైంది.&lt;ref name="pantheria"&gt;Jones, K.E. et al. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant mammals. Ecology 90:2648. [https://doi.org/10.1890/08-1494.1]&lt;/ref&gt; పిల్లలు ప్రాణంతో పుడతాయి. తమకు తామే ఆహారం సంపాదించుకునే వరకు తల్లి వాటికి పాలు ఇస్తుంది. పిల్లలు తల్లి దగ్గర ఎంతకాలం ఉంటాయనేది జాతిని బట్టి చాలా మారుతుంది. ఆ సమయంలోనే అవి ఆహారం ఎక్కడ, ఎలా వెతకాలో నేర్చుకుంటాయి — అందుకే పెద్ద జంతువులకు దూరంగా పెరిగిన పిల్లలు తరచుగా ఇబ్బంది పడతాయి. ఎన్నిసార్లు, ఎన్ని పిల్లలు పుడతాయనేది దొరికే ఆహారంపై ఆధారపడి ఉంటుంది. ఈ జాతికి సంబంధించిన వివరాలు పూర్తిగా వర్ణించబడలేదు.
+
+== సంరక్షణ ==
+ఐయూసీఎన్ రెడ్ లిస్ట్ ఈ జాతిని తక్కువ ఆందోళన కలిగిన జాతిగా పేర్కొంది. ఈ జాతికి ప్రత్యేకంగా వర్తించే ముప్పుల అంచనా ఇక్కడ అందుబాటులో లేదు, కాబట్టి ఈ జాతి సంఖ్య ఎలా మారుతోందనే దాని గురించి ఏమీ చెప్పలేము. కింద ఇచ్చినది సాధారణ సమాచారం మాత్రమే. మొత్తం వన్యప్రాణుల విషయంలో చూస్తే, నివాస స్థలం తగ్గిపోవడం, అది చిన్న చిన్న ముక్కలుగా విడిపోవడం — ఇవే దీర్ఘకాలంలో జాతులు తగ్గిపోవడానికి అత్యంత సాధారణ కారణాలు. నివాస స్థలాన్ని చెక్కుచెదరకుండా ఉంచడం అత్యధిక జాతులకు ఉపయోగపడే చర్య. ఇవేవైనా ఈ జాతికి వర్తిస్తాయో లేదో తెలియాలంటే క్షేత్రస్థాయి సర్వేలు అవసరం.&lt;ref name="iucn"&gt;[https://www.iucnredlist.org/species/40526/0 IUCN Red List]&lt;/ref&gt;
+
+== వర్గీకరణ ==
+''Antechinus stuartii'' వర్గీకరణ ఈ విధంగా ఉంది. శాస్త్రవేత్తలు జీవులను చాలా విశాలమైన గుంపుల నుండి ఒకే జాతి వరకు వరుస స్థాయిలుగా విభజిస్తారు, తద్వారా దగ్గరి సంబంధం ఉన్నవి ఒకే చోట ఉంటాయి.
+
+{| class="wikitable"
+! స్థాయి !! పేరు
+|-
+| రాజ్యం || Animalia
+|-
+| విభాగం || Chordata
+|-
+| తరగతి || [[:Category:క్షీరదాలు|Mammalia]]
+|-
+| క్రమం || [[:Category:Dasyuromorphia|Dasyuromorphia]]
+|-
+| కుటుంబం || [[:Category:Dasyuridae|Dasyuridae]]
+|-
+| ప్రజాతి || Antechinus
+|-
+| జాతి || ''Antechinus stuartii''
+|}
+
+== మూలాలు ==
+{{Reflist}}
+
+== ఇతర వెబ్‌సైట్లు ==
+* [https://www.iucnredlist.org/species/40526/0 ఐయూసీఎన్ రెడ్ లిస్ట్]
+* [https://www.gbif.org/species/2435370 జీబీఐఎఫ్]
+* [https://www.catalogueoflife.org/data/taxon/5V9SK క్యాటలాగ్ ఆఫ్ లైఫ్]
+* [https://www.inaturalist.org/taxa/40184 ఐనాచురలిస్ట్]
+
+[[Category:క్షీరదాలు]]
+[[Category:Dasyuridae]]
+[[Category:Dasyuromorphia]]
+[[Category:SciWiki Articles]]
+[[Category:తక్కువ ఆందోళన కలిగిన జాతులు]]
+</text>
+      <sha1>t10144aqqyly21vbz2x5ojt45sdmp2j</sha1>
+    </revision>
+  </page>
+</mediawiki>

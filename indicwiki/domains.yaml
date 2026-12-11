@@ -1,0 +1,39 @@
+# Each domain = its own sections, its own data, its own phrase banks.
+# Adding one is a config entry plus a phrase bank — no code change.
+#
+# ID blocks are carved out of each language's range in config.yaml, in the order
+# listed here, using `share`. So Telugu (22000-51999) splits:
+#     species    22000-36999   (15000)
+#     cyclones   37000-41999   (5000)
+#     exoplanets 42000-46999   (5000)
+#     galaxies   47000-51999   (5000)
+# Every language subdivides the same way, so a page_id is unique across the
+# whole project and tells you the language AND the domain it came from.
+
+species:
+  share: 15000
+  sections: [description, habitat, food, reproduction, conservation, classification]
+  source: traitsource
+  title_field: taxon_name
+  tested: true
+
+cyclones:
+  share: 5000
+  sections: [description, track, intensity, impact, naming]
+  source: ibtracs
+  title_field: name
+  tested: false          # NOAA unreachable from the sandbox this was written in
+
+exoplanets:
+  share: 5000
+  sections: [description, host_star, orbit, size, discovery]
+  source: nasa_exoplanet
+  title_field: name
+  tested: false          # NASA unreachable from the sandbox this was written in
+
+galaxies:
+  share: 5000
+  sections: [description, location, size_distance, discovery, classification]
+  source: openngc
+  title_field: name
+  tested: true

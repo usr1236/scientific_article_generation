@@ -1,0 +1,135 @@
+page_id,rev_id,lang,domain,title,qid,words,chunk_file
+22044,1022044,te,species,Perameles gunnii (తెలుగు),Q856593,423,te_batch_0001.xml
+22045,1022045,te,species,Phascolarctos cinereus (కోలా),Q36101,409,te_batch_0001.xml
+22046,1022046,te,species,కోలా,Q36101,0,te_batch_0001.xml
+22047,1022047,te,species,Trichosurus caninus (తెలుగు),Q209519,416,te_batch_0001.xml
+22048,1022048,te,species,Trichosurus vulpecula (తెలుగు),Q732477,433,te_batch_0001.xml
+22049,1022049,te,species,Gymnobelideus leadbeateri (తెలుగు),Q301042,428,te_batch_0001.xml
+22050,1022050,te,species,Petaurus breviceps (తెలుగు),Q723435,430,te_batch_0001.xml
+22051,1022051,te,species,Tarsipes rostratus (హనీ పొసమ్),Q752020,413,te_batch_0001.xml
+22052,1022052,te,species,హనీ పొసమ్,Q752020,0,te_batch_0001.xml
+22053,1022053,te,species,Macropus fuliginosus (తెలుగు),Q510022,415,te_batch_0001.xml
+22054,1022054,te,species,Macropus giganteus (తెలుగు),Q270098,408,te_batch_0001.xml
+22055,1022055,te,species,Macropus rufogriseus (తెలుగు),Q249024,397,te_batch_0001.xml
+22056,1022056,te,species,Wallabia bicolor (తెలుగు),Q735179,409,te_batch_0001.xml
+22057,1022057,te,species,Procavia capensis (తెలుగు),Q323847,405,te_batch_0001.xml
+22058,1022058,te,species,Myrmecophaga tridactyla (తెలుగు),Q203033,436,te_batch_0001.xml
+22059,1022059,te,species,Tupaia glis (తెలుగు),Q581661,421,te_batch_0001.xml
+22060,1022060,te,species,Eulemur mongoz (తెలుగు),Q543695,419,te_batch_0001.xml
+22061,1022061,te,species,Eulemur macaco (తెలుగు),Q55332,425,te_batch_0001.xml
+22062,1022062,te,species,Lemur catta (తెలుగు),Q185385,436,te_batch_0001.xml
+22063,1022063,te,species,Lepilemur leucopus (తెలుగు),Q747834,409,te_batch_0001.xml
+22064,1022064,te,species,Lepilemur mustelinus (తెలుగు),Q956345,404,te_batch_0001.xml
+22065,1022065,te,species,Propithecus verreauxi (తెలుగు),Q913789,433,te_batch_0001.xml
+22066,1022066,te,species,Daubentonia madagascariensis (తెలుగు),Q186778,445,te_batch_0001.xml
+22067,1022067,te,species,Macaca fuscata (తెలుగు),Q191781,418,te_batch_0001.xml
+22068,1022068,te,species,Aplodontia rufa (తెలుగు),Q503813,409,te_batch_0001.xml
+22069,1022069,te,species,Sciurus carolinensis (తెలుగు),Q468500,415,te_batch_0001.xml
+22070,1022070,te,species,Sciurus vulgaris (తెలుగు),Q4388,404,te_batch_0001.xml
+22071,1022071,te,species,Tamiasciurus hudsonicus (తెలుగు),Q326976,425,te_batch_0001.xml
+22072,1022072,te,species,Glaucomys volans (తెలుగు),Q913350,434,te_batch_0001.xml
+22073,1022073,te,species,Glaucomys sabrinus (తెలుగు),Q1094722,440,te_batch_0001.xml
+22074,1022074,te,species,Otospermophilus beecheyi (తెలుగు),Q21727766,427,te_batch_0001.xml
+22075,1022075,te,species,Ammospermophilus leucurus (తెలుగు),Q748208,452,te_batch_0001.xml
+22076,1022076,te,species,Cynomys ludovicianus (తెలుగు),Q247142,422,te_batch_0001.xml
+22077,1022077,te,species,Marmota monax (తెలుగు),Q221612,431,te_batch_0001.xml
+22078,1022078,te,species,Marmota flaviventris (తెలుగు),Q838113,427,te_batch_0001.xml
+22079,1022079,te,species,Tamias townsendii (తెలుగు),Q1768062,421,te_batch_0001.xml
+22080,1022080,te,species,Tamias amoenus (తెలుగు),Q1769990,414,te_batch_0001.xml
+22081,1022081,te,species,Tamias minimus (తెలుగు),Q1765515,417,te_batch_0001.xml
+22082,1022082,te,species,Glis glis (తెలుగు),Q147128,404,te_batch_0001.xml
+22083,1022083,te,species,Thomomys bottae (తెలుగు),Q1497037,416,te_batch_0001.xml
+22084,1022084,te,species,Castor canadensis (తెలుగు),Q81056,406,te_batch_0001.xml
+22085,1022085,te,species,Dipodomys spectabilis (తెలుగు),Q305280,415,te_batch_0001.xml
+22086,1022086,te,species,Perognathus flavus (తెలుగు),Q586809,415,te_batch_0001.xml
+22087,1022087,te,species,Perognathus parvus (తెలుగు),Q1768984,419,te_batch_0001.xml
+22088,1022088,te,species,Napaeozapus insignis (తెలుగు),Q1761443,431,te_batch_0001.xml
+22089,1022089,te,species,Zapus hudsonius (తెలుగు),Q1761993,393,te_batch_0001.xml
+22090,1022090,te,species,Microtus oregoni (తెలుగు),Q1767932,424,te_batch_0001.xml
+22091,1022091,te,species,Microtus pinetorum (తెలుగు),Q1765289,423,te_batch_0001.xml
+22092,1022092,te,species,Myodes glareolus (తెలుగు),Q216580,403,te_batch_0001.xml
+22093,1022093,te,species,Reithrodontomys megalotis (తెలుగు),Q531971,410,te_batch_0001.xml
+22094,1022094,te,species,Neotoma albigula (తెలుగు),Q1769409,417,te_batch_0001.xml
+22095,1022095,te,species,Onychomys torridus (తెలుగు),Q277147,422,te_batch_0001.xml
+22096,1022096,te,species,Little Spotted Kiwi (తెలుగు),Q244197,364,te_batch_0001.xml
+22097,1022097,te,species,Great Spotted Kiwi (తెలుగు),Q730091,380,te_batch_0001.xml
+22098,1022098,te,species,Grey Tinamou (తెలుగు),Q933682,372,te_batch_0001.xml
+22099,1022099,te,species,Solitary Tinamou (తెలుగు),Q602080,387,te_batch_0001.xml
+22100,1022100,te,species,Black Tinamou (తెలుగు),Q998385,363,te_batch_0001.xml
+22101,1022101,te,species,Great Tinamou (తెలుగు),Q852723,376,te_batch_0001.xml
+22102,1022102,te,species,White-throated Tinamou (తెలుగు),Q916853,382,te_batch_0001.xml
+22103,1022103,te,species,Highland Tinamou (తెలుగు),Q834414,392,te_batch_0001.xml
+22104,1022104,te,species,Tawny-breasted Tinamou (తెలుగు),Q765610,369,te_batch_0001.xml
+22105,1022105,te,species,Hooded Tinamou (తెలుగు),Q971229,355,te_batch_0001.xml
+22106,1022106,te,species,Berlepsch's Tinamou (తెలుగు),Q793573,370,te_batch_0001.xml
+22107,1022107,te,species,Cinereous Tinamou (తెలుగు),Q870092,339,te_batch_0001.xml
+22108,1022108,te,species,Little Tinamou (తెలుగు),Q609761,381,te_batch_0001.xml
+22109,1022109,te,species,Tepui Tinamou (తెలుగు),Q428441,385,te_batch_0001.xml
+22110,1022110,te,species,Brown Tinamou (తెలుగు),Q843266,368,te_batch_0001.xml
+22111,1022111,te,species,Thicket Tinamou (తెలుగు),Q1017426,391,te_batch_0001.xml
+22112,1022112,te,species,Undulated Tinamou (తెలుగు),Q510118,342,te_batch_0001.xml
+22113,1022113,te,species,Pale-browed Tinamou (తెలుగు),Q870099,382,te_batch_0001.xml
+22114,1022114,te,species,Brazilian Tinamou (తెలుగు),Q849184,376,te_batch_0001.xml
+22115,1022115,te,species,Slaty-breasted Tinamou (తెలుగు),Q1264425,363,te_batch_0001.xml
+22116,1022116,te,species,Choco Tinamou (తెలుగు),Q1265238,361,te_batch_0001.xml
+22117,1022117,te,species,Red-legged Tinamou (తెలుగు),Q1266282,393,te_batch_0001.xml
+22118,1022118,te,species,Grey-legged Tinamou (తెలుగు),Q742093,390,te_batch_0001.xml
+22119,1022119,te,species,Yellow-legged Tinamou (తెలుగు),Q1270229,392,te_batch_0001.xml
+22120,1022120,te,species,Black-capped Tinamou (తెలుగు),Q1266435,376,te_batch_0001.xml
+22121,1022121,te,species,Variegated Tinamou (తెలుగు),Q1271939,372,te_batch_0001.xml
+22122,1022122,te,species,Rusty Tinamou (తెలుగు),Q1269697,378,te_batch_0001.xml
+22123,1022123,te,species,Bartlett's Tinamou (తెలుగు),Q790940,386,te_batch_0001.xml
+22124,1022124,te,species,Small-billed Tinamou (తెలుగు),Q1265542,376,te_batch_0001.xml
+22125,1022125,te,species,Barred Tinamou (తెలుగు),Q1151428,376,te_batch_0001.xml
+22126,1022126,te,species,Tataupa Tinamou (తెలుగు),Q1264439,389,te_batch_0001.xml
+22127,1022127,te,species,Red-winged Tinamou (తెలుగు),Q733485,398,te_batch_0001.xml
+22128,1022128,te,species,Taczanowski's Tinamou (తెలుగు),Q1089078,397,te_batch_0001.xml
+22129,1022129,te,species,Ornate Tinamou (తెలుగు),Q1267803,370,te_batch_0001.xml
+22130,1022130,te,species,Andean Tinamou (తెలుగు),Q1270445,371,te_batch_0001.xml
+22131,1022131,te,species,Brushland Tinamou (తెలుగు),Q1262031,364,te_batch_0001.xml
+22132,1022132,te,species,Chilean Tinamou (తెలుగు),Q860730,399,te_batch_0001.xml
+22133,1022133,te,species,Curve-billed Tinamou (తెలుగు),Q1272591,379,te_batch_0001.xml
+22134,1022134,te,species,Darwin's Nothura (తెలుగు),Q1268546,362,te_batch_0001.xml
+22135,1022135,te,species,Chaco Nothura (తెలుగు),Q1058507,368,te_batch_0001.xml
+22136,1022136,te,species,Spotted Nothura (తెలుగు),Q847190,383,te_batch_0001.xml
+22137,1022137,te,species,Lesser Nothura (తెలుగు),Q1262693,378,te_batch_0001.xml
+22138,1022138,te,species,White-bellied Nothura (తెలుగు),Q388464,380,te_batch_0001.xml
+22139,1022139,te,species,Dwarf Tinamou (తెలుగు),Q248520,379,te_batch_0001.xml
+22140,1022140,te,species,Elegant Crested-tinamou (తెలుగు),Q843185,393,te_batch_0001.xml
+22141,1022141,te,species,Quebracho Crested-tinamou (తెలుగు),Q251765,402,te_batch_0001.xml
+22142,1022142,te,species,Puna Tinamou (తెలుగు),Q1067408,377,te_batch_0001.xml
+22143,1022143,te,species,Patagonian Tinamou (తెలుగు),Q935204,360,te_batch_0001.xml
+22144,1022144,te,species,Plain Chachalaca (తెలుగు),Q772929,376,te_batch_0002.xml
+22145,1022145,te,species,Grey-headed Chachalaca (తెలుగు),Q1267644,372,te_batch_0002.xml
+22146,1022146,te,species,Category:Aplodontiidae,,0,te_batch_0002.xml
+22147,1022147,te,species,Category:Castoridae,,0,te_batch_0002.xml
+22148,1022148,te,species,Category:Cercopithecidae,,0,te_batch_0002.xml
+22149,1022149,te,species,Category:Cracidae,,0,te_batch_0002.xml
+22150,1022150,te,species,Category:Cricetidae,,0,te_batch_0002.xml
+22151,1022151,te,species,Category:Daubentoniidae,,0,te_batch_0002.xml
+22152,1022152,te,species,Category:Dipodidae,,0,te_batch_0002.xml
+22153,1022153,te,species,Category:Diprotodontia,,0,te_batch_0002.xml
+22154,1022154,te,species,Category:Galliformes,,0,te_batch_0002.xml
+22155,1022155,te,species,Category:Geomyidae,,0,te_batch_0002.xml
+22156,1022156,te,species,Category:Gliridae,,0,te_batch_0002.xml
+22157,1022157,te,species,Category:Heteromyidae,,0,te_batch_0002.xml
+22158,1022158,te,species,Category:Hyracoidea,,0,te_batch_0002.xml
+22159,1022159,te,species,Category:Indriidae,,0,te_batch_0002.xml
+22160,1022160,te,species,Category:Lemuridae,,0,te_batch_0002.xml
+22161,1022161,te,species,Category:Lepilemuridae,,0,te_batch_0002.xml
+22162,1022162,te,species,Category:Macropodidae,,0,te_batch_0002.xml
+22163,1022163,te,species,Category:Myrmecophagidae,,0,te_batch_0002.xml
+22164,1022164,te,species,Category:Petauridae,,0,te_batch_0002.xml
+22165,1022165,te,species,Category:Phalangeridae,,0,te_batch_0002.xml
+22166,1022166,te,species,Category:Phascolarctidae,,0,te_batch_0002.xml
+22167,1022167,te,species,Category:Pilosa,,0,te_batch_0002.xml
+22168,1022168,te,species,Category:Primates,,0,te_batch_0002.xml
+22169,1022169,te,species,Category:Procaviidae,,0,te_batch_0002.xml
+22170,1022170,te,species,Category:Rodentia,,0,te_batch_0002.xml
+22171,1022171,te,species,Category:Scandentia,,0,te_batch_0002.xml
+22172,1022172,te,species,Category:Sciuridae,,0,te_batch_0002.xml
+22173,1022173,te,species,Category:Tarsipedidae,,0,te_batch_0002.xml
+22174,1022174,te,species,Category:Tinamidae,,0,te_batch_0002.xml
+22175,1022175,te,species,Category:Tinamiformes,,0,te_batch_0002.xml
+22176,1022176,te,species,Category:Tupaiidae,,0,te_batch_0002.xml
+22177,1022177,te,species,Category:తీవ్ర ప్రమాదంలో ఉన్న జాతులు,,0,te_batch_0002.xml

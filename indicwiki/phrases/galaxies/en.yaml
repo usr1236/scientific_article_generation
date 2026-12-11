@@ -1,0 +1,48 @@
+lang: en
+lang_name: English
+domain: galaxies
+section_titles:
+  description: Description
+  location: Where it is
+  size_distance: Size and brightness
+  discovery: Observing it
+  classification: Classification
+  references: References
+  other_websites: Other websites
+infobox_fields:
+  object_type: Type
+  constellation: Constellation
+  magnitude: Apparent magnitude
+  size_arcmin: Apparent size
+  messier: Messier number
+  catalogue_name: Catalogue name
+terms:
+  brightness:
+    naked_eye: can be seen with the eye alone from a dark place
+    binoculars: is within reach of binoculars
+    small_telescope: needs a small telescope
+    large_telescope: needs a large telescope
+  category_page: Articles about {name}.
+lead:
+- '''''''{{ name }}'''''' is {{ object_type|indef }} in the constellation {{ constellation }}.{% if messier %} It is also catalogued as {{ messier }}.{% endif %}'
+- '''''''{{ name }}'''''' is {{ object_type|indef }}. It lies in the constellation {{ constellation }}.{% if catalogue_name != name %} In catalogues it is listed as {{ catalogue_name }}.{% endif %}'
+- '''''''{{ name }}'''''' is {{ object_type|indef }} found in {{ constellation }}.{% if messier %} It appears in Messier''s catalogue as {{ messier }}.{% endif %}'
+description:
+- '{% if morphology %}It is {{ morphology|indef }} {{ object_type }}, which describes its shape as seen from Earth. {% endif %}A {{ object_type }} is one of the kinds of object that astronomers catalogue outside the Solar System. Objects like this are listed by position on the sky rather than by distance, because measuring distance is much harder than measuring direction. The {{ catalogue }} catalogue in which it appears was compiled to give every such object a fixed label that observers anywhere could use.'
+- This object is {{ object_type|indef }}.{% if morphology %} Its shape is classed as {{ morphology }}.{% endif %} Catalogues of these objects were built up over the nineteenth century as telescopes improved, and most entries still carry the number they were first given. The same object often has several names, one from each catalogue it was recorded in, which is why a single object can appear under more than one label.
+location:
+- 'It lies in the constellation {{ constellation }}.{% if ra and dec %} Its position on the sky is right ascension {{ ra }} and declination {{ dec }}.{% endif %} Constellations are patterns of direction, not groups of objects that are physically near one another: two things in the same constellation can be at completely different distances, and simply happen to lie along a similar line of sight from Earth.'
+- '{{ constellation }} is the constellation it appears in.{% if ra and dec %} Its coordinates are {{ ra }} ({{ dec }}).{% endif %} Which constellation an object falls in is decided by official boundaries drawn across the sky, so the answer is fixed rather than a matter of opinion. It says where to point a telescope, and nothing about how far away the object is.'
+size_distance:
+- Its apparent magnitude is about {{ magnitude }}. On this scale smaller numbers mean brighter objects, and it {{ f.brightness_word }}. It covers about {{ size_arcmin }} arcminutes across the sky{% if minor_arcmin %}, by {{ minor_arcmin }} arcminutes along its shorter axis{% endif %}. For comparison, the full Moon is about 30 arcminutes wide.
+- 'The object shines at magnitude {{ magnitude }}, so it {{ f.brightness_word }}. Its apparent width is roughly {{ size_arcmin }} arcminutes. Apparent size is not real size: a nearby small object and a distant large one can look identical, which is why distance has to be measured separately.'
+discovery:
+- '{% if f.brightness_word %}Because it {{ f.brightness_word }}, {% endif %}finding it means knowing where to look in {{ constellation }}. Observers normally work from a star chart, locating a bright star nearby and then moving across to the target. Dark skies away from town lights make far more difference than the size of the telescope.'
+- To find it, look toward {{ constellation }}. It {{ f.brightness_word }}. Objects like this one show more detail the longer the eye adapts to darkness, so observers usually wait twenty minutes or more before judging what they can see.
+classification:
+- It is catalogued as {{ object_type|indef }}{% if morphology %}, of the {{ morphology }} kind{% endif %}. Classification here is based on how the object looks through a telescope and on what its light reveals when split into a spectrum. These classes have been revised many times as instruments improved, and an object listed one way in an old catalogue may be listed differently today.
+categories:
+- '{{ object_type|title }}s'
+- Objects in {{ constellation }}
+- '{{ catalogue }} objects'
+- SciWiki Articles

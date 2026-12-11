@@ -1,0 +1,179 @@
+key,kind,english_masked,translation,placeholders,note
+section_titles.description,GLOSSARY,Description,ವಿವರಣೆ,,"established term — copy from the target-language Wikipedia, do not invent"
+section_titles.habitat,GLOSSARY,Where it lives,ಅದು ಎಲ್ಲಿ ವಾಸಿಸುತ್ತದೆ,,"established term — copy from the target-language Wikipedia, do not invent"
+section_titles.food,GLOSSARY,Food,ಆಹಾರ,,"established term — copy from the target-language Wikipedia, do not invent"
+section_titles.reproduction,GLOSSARY,Reproduction,ಸಂತಾನೋತ್ಪತ್ತಿ,,"established term — copy from the target-language Wikipedia, do not invent"
+section_titles.conservation,GLOSSARY,Conservation,ಸಂರಕ್ಷಣೆ,,"established term — copy from the target-language Wikipedia, do not invent"
+section_titles.classification,GLOSSARY,Classification,ವರ್ಗೀಕರಣ,,"established term — copy from the target-language Wikipedia, do not invent"
+section_titles.references,GLOSSARY,References,,,"established term — copy from the target-language Wikipedia, do not invent"
+section_titles.other_websites,GLOSSARY,Other websites,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.ranks.kingdom,GLOSSARY,Kingdom,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.ranks.phylum,GLOSSARY,Phylum,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.ranks.class,GLOSSARY,Class,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.ranks.order,GLOSSARY,Order,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.ranks.family,GLOSSARY,Family,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.ranks.subfamily,GLOSSARY,Subfamily,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.ranks.genus,GLOSSARY,Genus,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.ranks.species,GLOSSARY,Species,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.authority,GLOSSARY,Authority,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.rank_header,GLOSSARY,Rank,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.name_header,GLOSSARY,Name,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.scientific_name,GLOSSARY,Scientific name,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.conservation_status,GLOSSARY,Conservation status,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.binomial,GLOSSARY,Binomial name,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.groups_plural.amphibian,GLOSSARY,Amphibians,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.groups_plural.reptile,GLOSSARY,Reptiles,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.groups_plural.fish,GLOSSARY,Fish,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.groups_plural.bird,GLOSSARY,Birds,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.groups_plural.mammal,GLOSSARY,Mammals,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.groups_plural.insect,GLOSSARY,Insects,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.groups_plural.spider,GLOSSARY,Spiders,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.groups_plural.mollusc,GLOSSARY,Molluscs,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.groups_plural.plant,GLOSSARY,Plants,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.iucn.EX,GLOSSARY,extinct,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.iucn.EW,GLOSSARY,extinct in the wild,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.iucn.CR,GLOSSARY,critically endangered,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.iucn.EN,GLOSSARY,endangered,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.iucn.VU,GLOSSARY,vulnerable,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.iucn.NT,GLOSSARY,near threatened,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.iucn.LC,GLOSSARY,of least concern,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.iucn.DD,GLOSSARY,data deficient,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.iucn.NE,GLOSSARY,not evaluated,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.diet.invertebrates,GLOSSARY,invertebrates,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.diet.endotherms,GLOSSARY,mammals and birds,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.diet.ectotherms,GLOSSARY,reptiles and amphibians,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.diet.fish,GLOSSARY,fish,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.diet.carrion,GLOSSARY,carrion,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.diet.fruit,GLOSSARY,fruit,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.diet.nectar,GLOSSARY,nectar,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.diet.seeds,GLOSSARY,seeds,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.diet.plants,GLOSSARY,"leaves, grass and other plant parts",,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.diet.other animals,GLOSSARY,other animals,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.strata.underwater,GLOSSARY,under water,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.strata.watersurface,GLOSSARY,at the water surface,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.strata.ground,GLOSSARY,on the ground,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.strata.understory,GLOSSARY,in low bushes,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.strata.midtree,GLOSSARY,in the middle of trees,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.strata.canopy,GLOSSARY,high in the trees,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.strata.aerial,GLOSSARY,in the air,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.activity.night,GLOSSARY,at night,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.activity.twilight,GLOSSARY,at dawn and dusk,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.activity.day,GLOSSARY,during the day,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.activity.roundclock,GLOSSARY,at any time of day or night,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.units.g,GLOSSARY,g,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.units.kg,GLOSSARY,kg,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.units.tonnes,GLOSSARY,tonnes,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.units.days,GLOSSARY,days,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.units.months,GLOSSARY,months,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.units.years,GLOSSARY,years,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.habitat_breadth.one,GLOSSARY,only one kind of habitat,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.habitat_breadth.few,GLOSSARY,a few kinds of habitat,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.habitat_breadth.many,GLOSSARY,many kinds of habitat,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.table.food,GLOSSARY,Food,ಆಹಾರ,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.table.share,GLOSSARY,Share,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.categories.iucn_status,GLOSSARY,IUCN Red List {status} species,,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.categories.fauna_of,GLOSSARY,Fauna of {place},,,"established term — copy from the target-language Wikipedia, do not invent"
+terms.category_page,GLOSSARY,Articles about {name}.,,,"established term — copy from the target-language Wikipedia, do not invent"
+traits.Amphibia.food,prose,"Adults eat small animals such as insects, spiders, worms and other invertebrates. They usually hunt at night, when the air is cooler and damper. The young feed mostly on algae and plant material in the water, and only start taking animal food once they have changed into their adult shape. How much they eat changes with the weather, because amphibians are cold-blooded and become less active when it is cold.",,,
+traits.Amphibia.reproduction,prose,"Like other amphibians, it lays eggs. The eggs have no hard shell, so they must stay wet, and they are usually laid in or near water. The young pass through a larval stage before they change into their adult form, a process called metamorphosis. In most species the parents leave once the eggs are laid, though a few amphibians guard their eggs or carry their young. Most amphibians leave once the eggs are laid, though a few guard the eggs or carry the young. Because the eggs must stay wet, breeding is usually tied to rain or to standing water, and a dry year can mean no young at all.",,,
+traits.Amphibia.body,prose,"Amphibians have moist skin and no scales. They take in some of the oxygen they need straight through the skin, so they have to stay damp and are usually found close to water or in shaded, humid places. Many of them live part of their lives in water and part on land. Amphibians are divided into three living groups: frogs and toads, salamanders and newts, and the limbless caecilians. Many species are told apart by call, by breeding behaviour or by DNA rather than by appearance, because closely related species can look almost identical.",,,
+traits.Aves.food,prose,"Its diet depends on the season and on what is available where it lives. Birds in this group commonly take insects, seeds, fruit or small animals. Many change what they eat through the year, feeding on insects while raising chicks because young birds need more protein than adults do.",,,
+traits.Aves.reproduction,prose,"It lays eggs in a nest. Both parents, or one of them, sit on the eggs to keep them warm until they hatch, and then feed the chicks. The number of eggs and the length of the breeding season vary between species and between years, and often depend on how much food is around. How many eggs are laid, and how often, varies between species and between years, and usually tracks how much food is around. In a poor season some pairs do not breed at all.",,,
+traits.Aves.body,prose,"Birds have feathers, a beak and no teeth, and they lay hard-shelled eggs. Their bones are light, and most birds can fly. They are warm-blooded, which lets them stay active in a wide range of temperatures. Birds are classified mainly by skeleton, bill shape and, increasingly, by DNA. Many groups once placed together on appearance have been split apart once their genetics were compared, so the arrangement of bird families has changed a good deal in recent decades.",,,
+traits.Mammalia.food,prose,"What it eats depends on the habitat and the time of year. Mammals in this group feed on plants, insects or small animals. Because mammals are warm-blooded, they need a steady supply of food to keep their body temperature up, and many of them spend a large part of the day looking for it.",,,
+traits.Mammalia.reproduction,prose,"The young are born live and are fed on milk by the mother until they can find food for themselves. How long they stay with her varies widely between species, and during that time they usually also learn where and how to find food — which is why young mammals raised apart from adults often struggle.",,,
+traits.Mammalia.body,prose,"Mammals have hair and the females feed their young with milk. They are warm-blooded and have a four-chambered heart. Most of them give birth to live young rather than laying eggs. Mammal groups are separated by teeth, skull structure and DNA. Teeth are especially useful because they wear in patterns that match what an animal eats, and they survive well as fossils, which lets living groups be linked to extinct ones.",,,
+traits.Reptilia.food,prose,"It feeds on small animals such as insects, other invertebrates, or small vertebrates, depending on its size. Reptiles are cold-blooded and do not need to eat as often as birds or mammals of the same size. Some can go for long periods between meals.",,,
+traits.Reptilia.reproduction,prose,"Most reptiles in this group lay eggs, though some give birth to live young. The eggs are usually buried in soil, sand or leaf litter, where the warmth of the ground helps them develop. The parents usually do not care for the young after they are born. Eggs are usually buried in soil, sand or leaf litter, where ground warmth does the work of incubation. In several groups the temperature of the nest decides whether the young are male or female.",,,
+traits.Reptilia.body,prose,"Reptiles have dry, scaly skin and breathe with lungs. They are cold-blooded, so they depend on the sun and on warm ground to raise their body temperature. Their skin holds water in well, which lets many of them live in dry places. Reptile groups are separated by skull openings, scale patterns and DNA. Birds are now known to sit inside the reptile family tree, which is why the older idea of reptiles as a single tidy group has been revised.",,,
+traits.Chondrichthyes.food,prose,"It is a predator. Fish in this group feed on other fish and on animals living on or near the sea floor, and they find their food partly by picking up the weak electric fields that other animals give off. Larger species eat larger prey, and many of them feed at night.",,,
+traits.Chondrichthyes.reproduction,prose,"Cartilaginous fish produce few young compared with bony fish. Depending on the species, the female either lays a small number of large eggs in tough cases or gives birth to live young. Because they grow slowly and breed late in life, populations recover slowly once their numbers fall. Few young are produced compared with bony fish, and they grow slowly and breed late. This is why populations recover slowly once their numbers fall, and why overfishing hits this group hard.",,,
+traits.Chondrichthyes.body,prose,"Cartilaginous fish have a skeleton made of cartilage rather than bone, which makes it lighter and more flexible. Their skin is covered in tooth-like scales. They breathe through gill slits rather than through a single gill cover. Cartilaginous fish are an ancient group, with a fossil record stretching back hundreds of millions of years. Because cartilage rarely fossilises, much of that record is teeth.",,,
+traits.Actinopterygii.food,prose,"It feeds in the water, taking small animals, plant material or drifting particles depending on where it lives. Many fish in this group feed most at dawn and dusk. What is available changes with the season, so the diet often changes through the year.",,,
+traits.Actinopterygii.reproduction,prose,"It reproduces by spawning. The eggs are released into the water, and the young hatch and grow without much help from the parents. Large numbers of eggs are usually produced, because only a small share of the young survive to become adults. Large numbers of eggs are produced because only a small share of young survive to become adults. Some species spawn once and die; others spawn every year for many years.",,,
+traits.Actinopterygii.body,prose,"Ray-finned fish have fins held up by bony rays, and gills for breathing under water. Most of them have a swim bladder, a gas-filled sac that lets them stay at a chosen depth without effort. Their bodies are covered with overlapping scales. Ray-finned fish are the largest group of vertebrates, with more species than all land vertebrates combined. They are separated by fin structure, scale type and DNA.",,,
+traits.Insecta.food,prose,"It feeds on plant material or on other small animals, depending on the stage of its life. In many insects the larva and the adult eat completely different things, which means the two stages are not competing with each other for food.",,,
+traits.Insecta.reproduction,prose,"It lays eggs. The young hatch as larvae and change form as they grow into adults. Many insects go through a resting stage, called a pupa, in which the body is rebuilt into the adult shape. The number of generations in a year depends on temperature and on how much food is available. Many insects pass through a resting stage, the pupa, in which the body is rebuilt into the adult form. How many generations appear in a year depends on temperature and food supply.",,,
+traits.Insecta.body,prose,"Insects have six legs, a body in three parts, and a hard outer covering called an exoskeleton. Because the covering does not grow, they have to shed it as they get bigger. Most adult insects have wings. Insects are the largest group of animals on Earth. New species are still described every year, and many groups are separated only by small differences in wing veins or body parts.",,,
+traits.Arachnida.food,prose,"It is a predator and feeds on insects and other small animals that it catches. Most arachnids cannot swallow solid food, so they break their prey down outside the body first and then take in the liquid.",,,
+traits.Arachnida.reproduction,prose,"The female lays eggs, often wrapped in silk or hidden in a sheltered place. In many species she guards the eggs until they hatch. The young look much like small adults and shed their outer covering several times as they grow. In many species the female guards the eggs until they hatch. The young look much like small adults and shed their outer covering several times as they grow.",,,
+traits.Arachnida.body,prose,"Arachnids have eight legs and a body in two parts. Unlike insects, they have no antennae and no wings. Most of them have several simple eyes rather than the compound eyes insects have. Arachnids are separated by body form and by the structure of their mouthparts. Many spider species can only be told apart by close examination under a microscope.",,,
+traits.default.food,prose,"Its diet has not been studied in detail. Related species feed on the food that is common in the places where they live, and it is likely that this species does the same. More field study would be needed to say anything more exact.",,,
+traits.default.reproduction,prose,"Its breeding habits have not been studied in detail. Related species reproduce in the way that is usual for the group. Nothing more exact can be said until the species has been watched in the wild over a full breeding season. How often it breeds, and how many young are produced, follows the conditions where it lives.",,,
+traits.default.body,prose,"It shares the general body plan of others in its group. Detailed measurements and descriptions of this species are not widely published, so the account here stays at the level of the group it belongs to. Groups within it are separated by body structure and, more recently, by DNA comparison.",,,
+food_context.Aves,prose,"Birds are warm-blooded, so they need a steady supply of food to hold their body temperature up, and much of the day goes into finding it. What is available shifts through the year, and many species change what they take while raising chicks, because growing birds need more protein than adults do.",,,
+food_context.Mammalia,prose,"Mammals are warm-blooded and need to eat regularly to keep their body temperature up. How much they need rises in cold weather and while feeding young, so the time spent searching for food changes with the season.",,,
+food_context.Amphibia,prose,"Amphibians are cold-blooded, so how much they eat follows the temperature. They feed less in cool weather and may stop altogether through a cold or dry season. Young animals in the water take different food from the adults on land.",,,
+food_context.Reptilia,prose,"Reptiles are cold-blooded and do not need to eat as often as a bird or mammal of the same size. Some can go a long time between meals, and feeding slows or stops when the weather turns cold.",,,
+food_context.Actinopterygii,prose,"Feeding happens in the water, and what is available changes with depth, season and water temperature. Many fish feed most heavily at dawn and dusk.",,,
+food_context.Chondrichthyes,prose,"These fish find much of their food by sensing the weak electric fields other animals give off, which works in dark or murky water. Many feed at night.",,,
+food_context.Insecta,prose,"In many insects the larva and the adult eat different things, so the two stages are not competing with each other for the same food.",,,
+food_context.Arachnida,prose,Most arachnids cannot swallow solid food. They break prey down outside the body first and then take in the liquid.,,,
+food_context.default,prose,"What it eats follows what is available where it lives, and this changes through the year.",,,
+facts.diet_specialist[0],prose,Almost all of what it eats is __0__ — about __1__% of the diet.,,{{ f.diet.top }} | {{ f.diet.top_pct }},
+facts.diet_specialist[1],prose,Its diet is narrow: __0__ account for roughly __1__% of the total.,,{{ f.diet.top }} | {{ f.diet.top_pct }},
+facts.diet_main[0],prose,"Its main food is __0__, about __1__% of the diet.",,{{ f.diet.top }} | {{ f.diet.top_pct }},
+facts.diet_main[1],prose,__0__ make up around __1__% of what it eats.,,{{ f.diet.top|cap }} | {{ f.diet.top_pct }},
+facts.diet_generalist[0],prose,"It has a broad diet. No single food dominates, though __0__ are the largest share at about __1__%.",,{{ f.diet.top }} | {{ f.diet.top_pct }},
+facts.diet_generalist[1],prose,"It is a generalist feeder, taking a mix of foods; __0__ are the most common at roughly __1__%.",,{{ f.diet.top }} | {{ f.diet.top_pct }},
+facts.diet_others[0],prose,It also takes __0__.,,{{ f.diet.others|map(attribute=0)|join(' and ') }},
+facts.diet_others[1],prose,Alongside this it feeds on __0__.,,{{ f.diet.others|map(attribute=0)|join(' and ') }},
+facts.foraging[0],prose,It looks for food mostly __0__.,,{{ f.foraging.where }},
+facts.foraging[1],prose,Feeding happens mainly __0__.,,{{ f.foraging.where }},
+facts.mass[0],prose,An adult weighs about __0__.,,{{ f.size.mass }},
+facts.mass[1],prose,Adults weigh around __0__.,,{{ f.size.mass }},
+facts.length[0],prose,Adults reach about __0__ mm in length.,,{{ f.size.length_mm }},
+facts.activity[0],prose,It is active __0__.,,{{ f.activity.when }},
+facts.habitat_breadth[0],prose,"It is recorded from __0__, which suggests how easily it copes with change.",,{{ f.range.habitat_word }},
+facts.habitat_breadth[1],prose,Records place it in __0__.,,{{ f.range.habitat_word }},
+facts.latitude[0],prose,"Its range spans roughly __0__ degrees of latitude, between __1__° and __2__°.",,{{ f.range.lat_span }} | {{ f.range.lat_min }} | {{ f.range.lat_max }},
+facts.latitude[1],prose,It has been recorded between about __0__° and __1__° latitude.,,{{ f.range.lat_min }} | {{ f.range.lat_max }},
+facts.home_range[0],prose,An individual uses an area of about __0__ square kilometres.,,{{ f.range.home_km2 }},
+facts.density[0],prose,"Where it is common, about __0__ individuals are found per square kilometre.",,{{ f.range.density }},
+facts.gestation[0],prose,Young develop for about __0__ before birth.,,{{ f.breeding.gestation }},
+facts.weaning[0],prose,The young are fed on milk for roughly __0__.,,{{ f.breeding.weaning }},
+facts.longevity[0],prose,Individuals have been recorded living up to about __0__.,,{{ f.breeding.longevity }},
+facts.clutch_range[0],prose,A clutch holds between __0__ and __1__ eggs.,,{{ f.breeding.clutch_min }} | {{ f.breeding.clutch_max }},
+facts.clutch_range[1],prose,It lays somewhere between __0__ and __1__ eggs at a time.,,{{ f.breeding.clutch_min }} | {{ f.breeding.clutch_max }},
+facts.clutch_one[0],prose,A clutch holds about __0__ eggs.,,{{ f.breeding.clutch_one }},
+facts.per_year[0],prose,It breeds about __0__ times a year.,,{{ f.breeding.per_year }},
+facts.offspring[0],prose,Newly hatched young measure around __0__ mm.,,{{ f.breeding.offspring_mm }},
+facts.maturity[0],prose,It becomes able to breed at about __0__ years old.,,{{ f.breeding.maturity_y }},
+facts.litter_one[0],prose,A litter is usually about __0__ young.,,{{ f.breeding.clutch_one }},
+facts.litter_one[1],prose,Females normally give birth to about __0__ young at a time.,,{{ f.breeding.clutch_one }},
+facts.litter_range[0],prose,A litter holds between __0__ and __1__ young.,,{{ f.breeding.clutch_min }} | {{ f.breeding.clutch_max }},
+facts.per_year_live[0],prose,It produces about __0__ litters a year.,,{{ f.breeding.per_year }},
+facts.diet_type[0],prose,"It is __0__, feeding on __1__.",,{{ f.diet.dtype|indef }} | {{ f.diet.dword }},
+facts.diet_type[1],prose,This species is __0__ — its food is __1__.,,{{ f.diet.dtype|indef }} | {{ f.diet.dword }},
+facts.diet_split[0],prose,About __0__% of its diet is plant material and __1__% is animal.,,{{ f.diet.plant_pct }} | {{ f.diet.animal_pct }},
+lead[0],prose,'''__0__''' is a species of __1__ in the family __2__.__3__ It was first described by __4__.__5__,,{{ name|cap }} | {{ group }} | {{ family or 'unknown family' }} | {% if authority %} | {{ authority }} | {% endif %},
+lead[1],prose,'''__0__''' is __1__. It belongs to the family __2__.__3__ The species was named by __4__.__5__,,{{ name|cap }} | {{ group|indef }} | {{ family or 'unknown family' }} | {% if authority %} | {{ authority }} | {% endif %},
+lead[2],prose,'''__0__''' is a species of __1__.__2__ It is placed in the family __3__.__4____5__ It was described in __6__.__7__,,{{ name|cap }} | {{ group }} | {% if family %} | {{ family }} | {% endif %} | {% if year %} | {{ year }} | {% endif %},
+description[0],prose,"__0____1__ The scientific name of this species is ''__2__''.__3____4__ It is one of the species placed in the genus ''__5__''.__6__ Species in the same genus are thought to share a recent common ancestor, so they often look alike and live in similar places.",,{{ trait_body }} | {% if sci and common %} | {{ sci }} | {% endif %} | {% if genus %} | {{ genus }} | {% endif %},
+description[1],prose,"__0__Scientists call this species ''__1__''. __2____3____4__ Its genus is ''__5__''.__6____7__ The name was given by __8__, and that name is still the one used today.__9__",,{% if sci and common %} | {{ sci }} | {% endif %} | {{ trait_body }} | {% if genus %} | {{ genus }} | {% endif %} | {% if authority %} | {{ authority }} | {% endif %},
+description[2],prose,__0____1__ It is grouped with other members of ''__2__'' inside the family __3__.__4__,,{{ trait_body }} | {% if genus and family %} | {{ genus }} | {{ family }} | {% endif %},
+habitat[0],prose,"__0__This species is found in __1__.__2__This species has been recorded in __3__.__4__The full range of this species is not well recorded.__5____6__ Records also come from __7__.__8__ What is known about where it lives comes from museum specimens and from field surveys, so the true range may be larger than the records show. Ranges are drawn from museum specimens and from field surveys, so the true extent may be wider than the records show, especially in places few people survey. Within any range the animal is not spread evenly: it is tied to the particular conditions it is adapted to, and where those conditions have been broken into separate patches, groups can become cut off from one another.",,{% if places_str %} | {{ places_str }} | {% elif countries_str %} | {{ countries_str }} | {% else %} | {% endif %} | {% if countries_str and places_str %} | {{ countries_str }} | {% endif %},
+habitat[1],prose,"__0__It lives in __1__.__2__It has been reported from __3__.__4__Where exactly it lives is not fully known.__5__ Like most species in its family, it is tied to the particular kind of habitat it is adapted to, and it is not found everywhere inside that range. Surveys in nearby areas may still add new sites. Ranges are drawn from museum specimens and from field surveys, so the true extent may be wider than the records show, especially in places few people survey. Within any range the animal is not spread evenly: it is tied to the particular conditions it is adapted to, and where those conditions have been broken into separate patches, groups can become cut off from one another.",,{% if places_str %} | {{ places_str }} | {% elif countries_str %} | {{ countries_str }} | {% else %} | {% endif %},
+habitat[2],prose,"__0__The species occurs in __1__.__2__The species occurs in __3__.__4__Its range has not been mapped in detail.__5__ Populations are usually patchy, because suitable habitat is not continuous. Where the habitat has been broken into separate pieces, groups of animals can become cut off from one another. Ranges are drawn from museum specimens and from field surveys, so the true extent may be wider than the records show, especially in places few people survey. Within any range the animal is not spread evenly: it is tied to the particular conditions it is adapted to, and where those conditions have been broken into separate patches, groups can become cut off from one another.",,{% if places_str %} | {{ places_str }} | {% elif countries_str %} | {{ countries_str }} | {% else %} | {% endif %},
+food[0],prose,__0__,,{{ trait_food }},
+food[1],prose,__0__ The exact diet of this particular species has not been recorded in detail.,,{{ trait_food }},
+reproduction[0],prose,__0__,,{{ trait_reproduction }},
+reproduction[1],prose,__0__ The details for this species have not been fully described.,,{{ trait_reproduction }},
+conservation.western_ghats[0],prose,"__0__The IUCN Red List lists this species as __1__.__2__ It lives in the Western Ghats, a mountain range along the west coast of India that holds many species found nowhere else. Forest clearing, plantations, dams and new roads have broken the forest into smaller pieces, and this is the main problem for wildlife there. Several protected areas cover parts of the range.",,{% if iucn_label %} | {{ iucn_label }} | {% endif %},
+conservation.western_ghats[1],prose,"__0__This species is __1__ on the IUCN Red List.__2__ Its home is in the Western Ghats. The Ghats are a biodiversity hotspot, but much of the original forest has been turned into tea, coffee and rubber plantations. Losing forest and the streams inside it is the biggest threat to species in this region.",,{% if iucn_label %} | {{ iucn_label }} | {% endif %},
+conservation.himalayan[0],prose,"__0__The IUCN Red List lists this species as __1__.__2__ It lives in the Himalayan region. Species there are affected by a warming climate, because they cannot always move higher up the mountain to stay in the temperature range they need. Grazing, logging and building work also change the habitat.",,{% if iucn_label %} | {{ iucn_label }} | {% endif %},
+conservation.himalayan[1],prose,"__0__This species is __1__ on the IUCN Red List.__2__ It is found in the Himalayas. Steep ground has protected some of its habitat, but road building, grazing and a changing climate are pushing species in the region into smaller areas.",,{% if iucn_label %} | {{ iucn_label }} | {% endif %},
+conservation.island[0],prose,"__0__The IUCN Red List lists this species as __1__.__2__ It lives on islands. Island species are at extra risk because their total range is small, so a single event such as a storm, a fire, or the arrival of a new predator can affect the whole population. Animals brought in by people, such as rats and cats, are a common problem on islands.",,{% if iucn_label %} | {{ iucn_label }} | {% endif %},
+conservation.island[1],prose,"__0__This species is __1__ on the IUCN Red List.__2__ Because it is an island species, its whole population lives in one small area. This makes it more open to harm from introduced animals, from habitat clearing, and from severe weather.",,{% if iucn_label %} | {{ iucn_label }} | {% endif %},
+conservation.peninsular[0],prose,"__0__The IUCN Red List lists this species as __1__.__2__ It lives in peninsular India. Much of this region is dry forest, scrub and farmland. Habitat is being lost to farming, quarrying and growing towns, and many areas outside reserves have little protection.",,{% if iucn_label %} | {{ iucn_label }} | {% endif %},
+conservation.peninsular[1],prose,"__0__This species is __1__ on the IUCN Red List.__2__ It occurs in peninsular India, where dry forest and scrub have been heavily changed by people. Grazing, fire and the spread of farmland are the main pressures.",,{% if iucn_label %} | {{ iucn_label }} | {% endif %},
+conservation.general[0],prose,"__0__The IUCN Red List lists this species as __1__.__2__No IUCN Red List assessment for this species is recorded in the data this article was built from.__3__ No species-specific threat assessment is available here, so nothing can be said about what is happening to this particular population. What follows is general. Across wildlife as a whole, loss and fragmentation of habitat are the most common long-term causes of decline, and keeping habitat intact is the measure that helps the widest range of species. Whether any of that applies to this species would need survey work to establish.",,{% if iucn_label %} | {{ iucn_label }} | {% else %} | {% endif %},
+conservation.general[1],prose,"__0__This species is __1__ on the IUCN Red List.__2__This species has no IUCN Red List assessment recorded here.__3__ The data behind this article contains no information on threats, population trend or protection measures for it. In general terms, species decline most often because the habitat they depend on is reduced or broken into separate patches, but whether that is happening here is not known from these records. Field surveys would be needed before anything specific could be said.",,{% if iucn_label %} | {{ iucn_label }} | {% else %} | {% endif %},
+classification_intro[0],prose,"The full scientific classification of ''__0__'' is shown below. Scientists sort living things into a series of groups, from the very broad down to the single species, so that related kinds are kept together.",,{{ sci }},
+classification_intro[1],prose,"''__0__'' is classified as follows. Each level in the list below is wider than the one under it, and every species sits inside all of the groups above it.",,{{ sci }},
+classification_intro[2],prose,The table below shows where ''__0__'' sits in the scientific classification of living things. This arrangement can change as scientists learn more about how the groups are related.,,{{ sci }},
+categories[0],prose,__0__,,{{ group_plural }},
+categories[1],prose,__0__,,{{ family }},
+categories[2],prose,__0__,,{{ order }},
+categories[3],prose,Animals described in __0__,,{{ year }},
+categories[4],prose,SciWiki Articles,,,

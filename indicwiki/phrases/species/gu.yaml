@@ -1,0 +1,24 @@
+lang: gu
+lang_name: Gujarati
+inherit: en          # every key below falls back to phrases/en.yaml
+status: STUB_NOT_TRANSLATED
+
+# HOW TO FILL THIS IN
+# Copy any block from te.yaml or hi.yaml and translate it. You do NOT need to
+# translate everything at once — anything you leave out falls back to English,
+# and run.py prints a coverage percentage per language on every run.
+#
+# Fill in this order (highest impact first):
+#   1. section_titles   — 6 headings, appear in every article
+#   2. terms.ranks / terms.iucn / terms.groups — the infobox and status words
+#   3. lead             — first sentence of every article
+#   4. conservation.*   — longest section, 5 habitat buckets x 2 variants
+#   5. traits.*         — food + reproduction, keyed by class
+#   6. description / habitat / food / reproduction / classification_intro
+#
+# Keep the {{ jinja }} placeholders and the ''italics'' / '''bold''' wiki
+# markup exactly as they appear in the English file. Only the words change.
+
+section_titles: {}
+terms: {}
+traits: {}

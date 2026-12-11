@@ -1,0 +1,41 @@
+language=hi
+domain=species
+base_id=52000
+block=52000-66999
+last_id=52020
+next_id=52021
+generated_count=5
+updated=2026-12-10
+---
+title	Caluromys philander (नंगी पूंछ वाला ऊनी ओपोसम)
+title	Category:Didelphidae
+title	Category:Didelphimorphia
+title	Category:Rheidae
+title	Category:Rheiformes
+title	Category:SciWiki Articles
+title	Category:Struthionidae
+title	Category:Struthioniformes
+title	Category:कम चिंतनीय जातियाँ
+title	Category:पक्षी
+title	Category:संकट के निकट जातियाँ
+title	Category:स्तनधारी
+title	Didelphis marsupialis (सामान्य ओपोसम)
+title	Didelphis virginiana (डिडेल्फ़िस वर्जिनियाना)
+title	Greater Rhea (बड़ा रिया)
+title	Ostrich (शुतुरमुर्ग)
+category	Didelphidae
+category	Didelphimorphia
+category	Rheidae
+category	Rheiformes
+category	SciWiki Articles
+category	Struthionidae
+category	Struthioniformes
+category	कम चिंतनीय जातियाँ
+category	पक्षी
+category	संकट के निकट जातियाँ
+category	स्तनधारी
+source	Q147267
+source	Q17592
+source	Q192044
+source	Q194440
+source	Q194663

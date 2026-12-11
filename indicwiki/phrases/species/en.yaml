@@ -1,0 +1,242 @@
+lang: en
+lang_name: English
+section_titles:
+  description: Description
+  habitat: Where it lives
+  food: Food
+  reproduction: Reproduction
+  conservation: Conservation
+  classification: Classification
+  references: References
+  other_websites: Other websites
+terms:
+  ranks:
+    kingdom: Kingdom
+    phylum: Phylum
+    class: Class
+    order: Order
+    family: Family
+    subfamily: Subfamily
+    genus: Genus
+    species: Species
+  authority: Authority
+  rank_header: Rank
+  name_header: Name
+  scientific_name: Scientific name
+  conservation_status: Conservation status
+  binomial: Binomial name
+  groups_plural:
+    amphibian: Amphibians
+    reptile: Reptiles
+    fish: Fish
+    bird: Birds
+    mammal: Mammals
+    insect: Insects
+    spider: Spiders
+    mollusc: Molluscs
+    plant: Plants
+  iucn:
+    EX: extinct
+    EW: extinct in the wild
+    CR: critically endangered
+    EN: endangered
+    VU: vulnerable
+    NT: near threatened
+    LC: of least concern
+    DD: data deficient
+    NE: not evaluated
+  diet:
+    invertebrates: invertebrates
+    endotherms: mammals and birds
+    ectotherms: reptiles and amphibians
+    fish: fish
+    carrion: carrion
+    fruit: fruit
+    nectar: nectar
+    seeds: seeds
+    plants: leaves, grass and other plant parts
+    other animals: other animals
+  strata:
+    underwater: under water
+    watersurface: at the water surface
+    ground: on the ground
+    understory: in low bushes
+    midtree: in the middle of trees
+    canopy: high in the trees
+    aerial: in the air
+  activity:
+    night: at night
+    twilight: at dawn and dusk
+    day: during the day
+    roundclock: at any time of day or night
+  units:
+    g: g
+    kg: kg
+    tonnes: tonnes
+    days: days
+    months: months
+    years: years
+  habitat_breadth:
+    one: only one kind of habitat
+    few: a few kinds of habitat
+    many: many kinds of habitat
+  table:
+    food: Food
+    share: Share
+  categories:
+    iucn_status: IUCN Red List {status} species
+    fauna_of: Fauna of {place}
+  category_page: Articles about {name}.
+traits:
+  Amphibia:
+    food: Adults eat small animals such as insects, spiders, worms and other invertebrates. They usually hunt at night, when the air is cooler and damper. The young feed mostly on algae and plant material in the water, and only start taking animal food once they have changed into their adult shape. How much they eat changes with the weather, because amphibians are cold-blooded and become less active when it is cold.
+    reproduction: Like other amphibians, it lays eggs. The eggs have no hard shell, so they must stay wet, and they are usually laid in or near water. The young pass through a larval stage before they change into their adult form, a process called metamorphosis. In most species the parents leave once the eggs are laid, though a few amphibians guard their eggs or carry their young. Most amphibians leave once the eggs are laid, though a few guard the eggs or carry the young. Because the eggs must stay wet, breeding is usually tied to rain or to standing water, and a dry year can mean no young at all.
+    body: 'Amphibians have moist skin and no scales. They take in some of the oxygen they need straight through the skin, so they have to stay damp and are usually found close to water or in shaded, humid places. Many of them live part of their lives in water and part on land. Amphibians are divided into three living groups: frogs and toads, salamanders and newts, and the limbless caecilians. Many species are told apart by call, by breeding behaviour or by DNA rather than by appearance, because closely related species can look almost identical.'
+  Aves:
+    food: Its diet depends on the season and on what is available where it lives. Birds in this group commonly take insects, seeds, fruit or small animals. Many change what they eat through the year, feeding on insects while raising chicks because young birds need more protein than adults do.
+    reproduction: It lays eggs in a nest. Both parents, or one of them, sit on the eggs to keep them warm until they hatch, and then feed the chicks. The number of eggs and the length of the breeding season vary between species and between years, and often depend on how much food is around. How many eggs are laid, and how often, varies between species and between years, and usually tracks how much food is around. In a poor season some pairs do not breed at all.
+    body: Birds have feathers, a beak and no teeth, and they lay hard-shelled eggs. Their bones are light, and most birds can fly. They are warm-blooded, which lets them stay active in a wide range of temperatures. Birds are classified mainly by skeleton, bill shape and, increasingly, by DNA. Many groups once placed together on appearance have been split apart once their genetics were compared, so the arrangement of bird families has changed a good deal in recent decades.
+  Mammalia:
+    food: What it eats depends on the habitat and the time of year. Mammals in this group feed on plants, insects or small animals. Because mammals are warm-blooded, they need a steady supply of food to keep their body temperature up, and many of them spend a large part of the day looking for it.
+    reproduction: The young are born live and are fed on milk by the mother until they can find food for themselves. How long they stay with her varies widely between species, and during that time they usually also learn where and how to find food — which is why young mammals raised apart from adults often struggle.
+    body: Mammals have hair and the females feed their young with milk. They are warm-blooded and have a four-chambered heart. Most of them give birth to live young rather than laying eggs. Mammal groups are separated by teeth, skull structure and DNA. Teeth are especially useful because they wear in patterns that match what an animal eats, and they survive well as fossils, which lets living groups be linked to extinct ones.
+  Reptilia:
+    food: It feeds on small animals such as insects, other invertebrates, or small vertebrates, depending on its size. Reptiles are cold-blooded and do not need to eat as often as birds or mammals of the same size. Some can go for long periods between meals.
+    reproduction: Most reptiles in this group lay eggs, though some give birth to live young. The eggs are usually buried in soil, sand or leaf litter, where the warmth of the ground helps them develop. The parents usually do not care for the young after they are born. Eggs are usually buried in soil, sand or leaf litter, where ground warmth does the work of incubation. In several groups the temperature of the nest decides whether the young are male or female.
+    body: Reptiles have dry, scaly skin and breathe with lungs. They are cold-blooded, so they depend on the sun and on warm ground to raise their body temperature. Their skin holds water in well, which lets many of them live in dry places. Reptile groups are separated by skull openings, scale patterns and DNA. Birds are now known to sit inside the reptile family tree, which is why the older idea of reptiles as a single tidy group has been revised.
+  Chondrichthyes:
+    food: It is a predator. Fish in this group feed on other fish and on animals living on or near the sea floor, and they find their food partly by picking up the weak electric fields that other animals give off. Larger species eat larger prey, and many of them feed at night.
+    reproduction: Cartilaginous fish produce few young compared with bony fish. Depending on the species, the female either lays a small number of large eggs in tough cases or gives birth to live young. Because they grow slowly and breed late in life, populations recover slowly once their numbers fall. Few young are produced compared with bony fish, and they grow slowly and breed late. This is why populations recover slowly once their numbers fall, and why overfishing hits this group hard.
+    body: Cartilaginous fish have a skeleton made of cartilage rather than bone, which makes it lighter and more flexible. Their skin is covered in tooth-like scales. They breathe through gill slits rather than through a single gill cover. Cartilaginous fish are an ancient group, with a fossil record stretching back hundreds of millions of years. Because cartilage rarely fossilises, much of that record is teeth.
+  Actinopterygii:
+    food: It feeds in the water, taking small animals, plant material or drifting particles depending on where it lives. Many fish in this group feed most at dawn and dusk. What is available changes with the season, so the diet often changes through the year.
+    reproduction: It reproduces by spawning. The eggs are released into the water, and the young hatch and grow without much help from the parents. Large numbers of eggs are usually produced, because only a small share of the young survive to become adults. Large numbers of eggs are produced because only a small share of young survive to become adults. Some species spawn once and die; others spawn every year for many years.
+    body: Ray-finned fish have fins held up by bony rays, and gills for breathing under water. Most of them have a swim bladder, a gas-filled sac that lets them stay at a chosen depth without effort. Their bodies are covered with overlapping scales. Ray-finned fish are the largest group of vertebrates, with more species than all land vertebrates combined. They are separated by fin structure, scale type and DNA.
+  Insecta:
+    food: It feeds on plant material or on other small animals, depending on the stage of its life. In many insects the larva and the adult eat completely different things, which means the two stages are not competing with each other for food.
+    reproduction: It lays eggs. The young hatch as larvae and change form as they grow into adults. Many insects go through a resting stage, called a pupa, in which the body is rebuilt into the adult shape. The number of generations in a year depends on temperature and on how much food is available. Many insects pass through a resting stage, the pupa, in which the body is rebuilt into the adult form. How many generations appear in a year depends on temperature and food supply.
+    body: Insects have six legs, a body in three parts, and a hard outer covering called an exoskeleton. Because the covering does not grow, they have to shed it as they get bigger. Most adult insects have wings. Insects are the largest group of animals on Earth. New species are still described every year, and many groups are separated only by small differences in wing veins or body parts.
+  Arachnida:
+    food: It is a predator and feeds on insects and other small animals that it catches. Most arachnids cannot swallow solid food, so they break their prey down outside the body first and then take in the liquid.
+    reproduction: The female lays eggs, often wrapped in silk or hidden in a sheltered place. In many species she guards the eggs until they hatch. The young look much like small adults and shed their outer covering several times as they grow. In many species the female guards the eggs until they hatch. The young look much like small adults and shed their outer covering several times as they grow.
+    body: Arachnids have eight legs and a body in two parts. Unlike insects, they have no antennae and no wings. Most of them have several simple eyes rather than the compound eyes insects have. Arachnids are separated by body form and by the structure of their mouthparts. Many spider species can only be told apart by close examination under a microscope.
+  default:
+    food: Its diet has not been studied in detail. Related species feed on the food that is common in the places where they live, and it is likely that this species does the same. More field study would be needed to say anything more exact.
+    reproduction: Its breeding habits have not been studied in detail. Related species reproduce in the way that is usual for the group. Nothing more exact can be said until the species has been watched in the wild over a full breeding season. How often it breeds, and how many young are produced, follows the conditions where it lives.
+    body: It shares the general body plan of others in its group. Detailed measurements and descriptions of this species are not widely published, so the account here stays at the level of the group it belongs to. Groups within it are separated by body structure and, more recently, by DNA comparison.
+food_context:
+  Aves: Birds are warm-blooded, so they need a steady supply of food to hold their body temperature up, and much of the day goes into finding it. What is available shifts through the year, and many species change what they take while raising chicks, because growing birds need more protein than adults do.
+  Mammalia: Mammals are warm-blooded and need to eat regularly to keep their body temperature up. How much they need rises in cold weather and while feeding young, so the time spent searching for food changes with the season.
+  Amphibia: Amphibians are cold-blooded, so how much they eat follows the temperature. They feed less in cool weather and may stop altogether through a cold or dry season. Young animals in the water take different food from the adults on land.
+  Reptilia: Reptiles are cold-blooded and do not need to eat as often as a bird or mammal of the same size. Some can go a long time between meals, and feeding slows or stops when the weather turns cold.
+  Actinopterygii: Feeding happens in the water, and what is available changes with depth, season and water temperature. Many fish feed most heavily at dawn and dusk.
+  Chondrichthyes: These fish find much of their food by sensing the weak electric fields other animals give off, which works in dark or murky water. Many feed at night.
+  Insecta: In many insects the larva and the adult eat different things, so the two stages are not competing with each other for the same food.
+  Arachnida: Most arachnids cannot swallow solid food. They break prey down outside the body first and then take in the liquid.
+  default: What it eats follows what is available where it lives, and this changes through the year.
+facts:
+  diet_specialist:
+  - Almost all of what it eats is {{ f.diet.top }} — about {{ f.diet.top_pct }}% of the diet.
+  - 'Its diet is narrow: {{ f.diet.top }} account for roughly {{ f.diet.top_pct }}% of the total.'
+  diet_main:
+  - Its main food is {{ f.diet.top }}, about {{ f.diet.top_pct }}% of the diet.
+  - '{{ f.diet.top|cap }} make up around {{ f.diet.top_pct }}% of what it eats.'
+  diet_generalist:
+  - It has a broad diet. No single food dominates, though {{ f.diet.top }} are the largest share at about {{ f.diet.top_pct }}%.
+  - It is a generalist feeder, taking a mix of foods; {{ f.diet.top }} are the most common at roughly {{ f.diet.top_pct }}%.
+  diet_others:
+  - It also takes {{ f.diet.others|map(attribute=0)|join(' and ') }}.
+  - Alongside this it feeds on {{ f.diet.others|map(attribute=0)|join(' and ') }}.
+  foraging:
+  - It looks for food mostly {{ f.foraging.where }}.
+  - Feeding happens mainly {{ f.foraging.where }}.
+  mass:
+  - An adult weighs about {{ f.size.mass }}.
+  - Adults weigh around {{ f.size.mass }}.
+  length:
+  - Adults reach about {{ f.size.length_mm }} mm in length.
+  activity:
+  - It is active {{ f.activity.when }}.
+  habitat_breadth:
+  - It is recorded from {{ f.range.habitat_word }}, which suggests how easily it copes with change.
+  - Records place it in {{ f.range.habitat_word }}.
+  latitude:
+  - Its range spans roughly {{ f.range.lat_span }} degrees of latitude, between {{ f.range.lat_min }}° and {{ f.range.lat_max }}°.
+  - It has been recorded between about {{ f.range.lat_min }}° and {{ f.range.lat_max }}° latitude.
+  home_range:
+  - An individual uses an area of about {{ f.range.home_km2 }} square kilometres.
+  density:
+  - Where it is common, about {{ f.range.density }} individuals are found per square kilometre.
+  gestation:
+  - Young develop for about {{ f.breeding.gestation }} before birth.
+  weaning:
+  - The young are fed on milk for roughly {{ f.breeding.weaning }}.
+  longevity:
+  - Individuals have been recorded living up to about {{ f.breeding.longevity }}.
+  clutch_range:
+  - A clutch holds between {{ f.breeding.clutch_min }} and {{ f.breeding.clutch_max }} eggs.
+  - It lays somewhere between {{ f.breeding.clutch_min }} and {{ f.breeding.clutch_max }} eggs at a time.
+  clutch_one:
+  - A clutch holds about {{ f.breeding.clutch_one }} eggs.
+  per_year:
+  - It breeds about {{ f.breeding.per_year }} times a year.
+  offspring:
+  - Newly hatched young measure around {{ f.breeding.offspring_mm }} mm.
+  maturity:
+  - It becomes able to breed at about {{ f.breeding.maturity_y }} years old.
+  litter_one:
+  - A litter is usually about {{ f.breeding.clutch_one }} young.
+  - Females normally give birth to about {{ f.breeding.clutch_one }} young at a time.
+  litter_range:
+  - A litter holds between {{ f.breeding.clutch_min }} and {{ f.breeding.clutch_max }} young.
+  per_year_live:
+  - It produces about {{ f.breeding.per_year }} litters a year.
+  diet_type:
+  - It is {{ f.diet.dtype|indef }}, feeding on {{ f.diet.dword }}.
+  - This species is {{ f.diet.dtype|indef }} — its food is {{ f.diet.dword }}.
+  diet_split:
+  - About {{ f.diet.plant_pct }}% of its diet is plant material and {{ f.diet.animal_pct }}% is animal.
+lead:
+- '''''''{{ name|cap }}'''''' is a species of {{ group }} in the family {{ family or ''unknown family'' }}.{% if authority %} It was first described by {{ authority }}.{% endif %}'
+- '''''''{{ name|cap }}'''''' is {{ group|indef }}. It belongs to the family {{ family or ''unknown family'' }}.{% if authority %} The species was named by {{ authority }}.{% endif %}'
+- '''''''{{ name|cap }}'''''' is a species of {{ group }}.{% if family %} It is placed in the family {{ family }}.{% endif %}{% if year %} It was described in {{ year }}.{% endif %}'
+description:
+- '{{ trait_body }}{% if sci and common %} The scientific name of this species is ''''{{ sci }}''''.{% endif %}{% if genus %} It is one of the species placed in the genus ''''{{ genus }}''''.{% endif %} Species in the same genus are thought to share a recent common ancestor, so they often look alike and live in similar places.'
+- '{% if sci and common %}Scientists call this species ''''{{ sci }}''''. {% endif %}{{ trait_body }}{% if genus %} Its genus is ''''{{ genus }}''''.{% endif %}{% if authority %} The name was given by {{ authority }}, and that name is still the one used today.{% endif %}'
+- '{{ trait_body }}{% if genus and family %} It is grouped with other members of ''''{{ genus }}'''' inside the family {{ family }}.{% endif %}'
+habitat:
+- '{% if places_str %}This species is found in {{ places_str }}.{% elif countries_str %}This species has been recorded in {{ countries_str }}.{% else %}The full range of this species is not well recorded.{% endif %}{% if countries_str and places_str %} Records also come from {{ countries_str }}.{% endif %} What is known about where it lives comes from museum specimens and from field surveys, so the true range may be larger than the records show. Ranges are drawn from museum specimens and from field surveys, so the true extent may be wider than the records show, especially in places few people survey. Within any range the animal is not spread evenly: it is tied to the particular conditions it is adapted to, and where those conditions have been broken into separate patches, groups can become cut off from one another.'
+- '{% if places_str %}It lives in {{ places_str }}.{% elif countries_str %}It has been reported from {{ countries_str }}.{% else %}Where exactly it lives is not fully known.{% endif %} Like most species in its family, it is tied to the particular kind of habitat it is adapted to, and it is not found everywhere inside that range. Surveys in nearby areas may still add new sites. Ranges are drawn from museum specimens and from field surveys, so the true extent may be wider than the records show, especially in places few people survey. Within any range the animal is not spread evenly: it is tied to the particular conditions it is adapted to, and where those conditions have been broken into separate patches, groups can become cut off from one another.'
+- '{% if places_str %}The species occurs in {{ places_str }}.{% elif countries_str %}The species occurs in {{ countries_str }}.{% else %}Its range has not been mapped in detail.{% endif %} Populations are usually patchy, because suitable habitat is not continuous. Where the habitat has been broken into separate pieces, groups of animals can become cut off from one another. Ranges are drawn from museum specimens and from field surveys, so the true extent may be wider than the records show, especially in places few people survey. Within any range the animal is not spread evenly: it is tied to the particular conditions it is adapted to, and where those conditions have been broken into separate patches, groups can become cut off from one another.'
+food:
+- '{{ trait_food }}'
+- '{{ trait_food }} The exact diet of this particular species has not been recorded in detail.'
+reproduction:
+- '{{ trait_reproduction }}'
+- '{{ trait_reproduction }} The details for this species have not been fully described.'
+conservation:
+  western_ghats:
+  - '{% if iucn_label %}The IUCN Red List lists this species as {{ iucn_label }}.{% endif %} It lives in the Western Ghats, a mountain range along the west coast of India that holds many species found nowhere else. Forest clearing, plantations, dams and new roads have broken the forest into smaller pieces, and this is the main problem for wildlife there. Several protected areas cover parts of the range.'
+  - '{% if iucn_label %}This species is {{ iucn_label }} on the IUCN Red List.{% endif %} Its home is in the Western Ghats. The Ghats are a biodiversity hotspot, but much of the original forest has been turned into tea, coffee and rubber plantations. Losing forest and the streams inside it is the biggest threat to species in this region.'
+  himalayan:
+  - '{% if iucn_label %}The IUCN Red List lists this species as {{ iucn_label }}.{% endif %} It lives in the Himalayan region. Species there are affected by a warming climate, because they cannot always move higher up the mountain to stay in the temperature range they need. Grazing, logging and building work also change the habitat.'
+  - '{% if iucn_label %}This species is {{ iucn_label }} on the IUCN Red List.{% endif %} It is found in the Himalayas. Steep ground has protected some of its habitat, but road building, grazing and a changing climate are pushing species in the region into smaller areas.'
+  island:
+  - '{% if iucn_label %}The IUCN Red List lists this species as {{ iucn_label }}.{% endif %} It lives on islands. Island species are at extra risk because their total range is small, so a single event such as a storm, a fire, or the arrival of a new predator can affect the whole population. Animals brought in by people, such as rats and cats, are a common problem on islands.'
+  - '{% if iucn_label %}This species is {{ iucn_label }} on the IUCN Red List.{% endif %} Because it is an island species, its whole population lives in one small area. This makes it more open to harm from introduced animals, from habitat clearing, and from severe weather.'
+  peninsular:
+  - '{% if iucn_label %}The IUCN Red List lists this species as {{ iucn_label }}.{% endif %} It lives in peninsular India. Much of this region is dry forest, scrub and farmland. Habitat is being lost to farming, quarrying and growing towns, and many areas outside reserves have little protection.'
+  - '{% if iucn_label %}This species is {{ iucn_label }} on the IUCN Red List.{% endif %} It occurs in peninsular India, where dry forest and scrub have been heavily changed by people. Grazing, fire and the spread of farmland are the main pressures.'
+  general:
+  - '{% if iucn_label %}The IUCN Red List lists this species as {{ iucn_label }}.{% else %}No IUCN Red List assessment for this species is recorded in the data this article was built from.{% endif %} No species-specific threat assessment is available here, so nothing can be said about what is happening to this particular population. What follows is general. Across wildlife as a whole, loss and fragmentation of habitat are the most common long-term causes of decline, and keeping habitat intact is the measure that helps the widest range of species. Whether any of that applies to this species would need survey work to establish.'
+  - '{% if iucn_label %}This species is {{ iucn_label }} on the IUCN Red List.{% else %}This species has no IUCN Red List assessment recorded here.{% endif %} The data behind this article contains no information on threats, population trend or protection measures for it. In general terms, species decline most often because the habitat they depend on is reduced or broken into separate patches, but whether that is happening here is not known from these records. Field surveys would be needed before anything specific could be said.'
+classification_intro:
+- The full scientific classification of ''{{ sci }}'' is shown below. Scientists sort living things into a series of groups, from the very broad down to the single species, so that related kinds are kept together.
+- '''''{{ sci }}'''' is classified as follows. Each level in the list below is wider than the one under it, and every species sits inside all of the groups above it.'
+- The table below shows where ''{{ sci }}'' sits in the scientific classification of living things. This arrangement can change as scientists learn more about how the groups are related.
+categories:
+- '{{ group_plural }}'
+- '{{ family }}'
+- '{{ order }}'
+- Animals described in {{ year }}
+- SciWiki Articles

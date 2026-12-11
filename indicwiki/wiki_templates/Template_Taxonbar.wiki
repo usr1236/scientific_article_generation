@@ -1,0 +1,14 @@
+<!-- Create at: Template:Taxonbar  on sandbox.indicwiki.org
+
+     Called by every generated article as {{Taxonbar|from=Q12345}}.
+     The English Wikipedia version resolves dozens of external identifiers through
+     Lua and Wikidata. This stripped-down version needs no Scribunto and just links
+     back to the source item, which is enough for a sandbox.
+
+     If you later install Scribunto and Module:Taxonbar, overwrite this one page and
+     all imported articles pick up the richer version — no re-import needed. -->
+<div class="taxonbar" style="clear:both; border:1px solid #a2a9b1; padding:0.5em; margin-top:1em; font-size:90%;">
+'''Taxon identifiers''' &middot; [https://www.wikidata.org/wiki/{{{from|}}} Wikidata: {{{from|}}}]
+</div><noinclude>
+Minimal Taxonbar. Parameter: <code>from</code> = the Wikidata Q-ID.
+</noinclude>
